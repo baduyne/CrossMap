@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56df84abc062921100c143e5_nut_giao_nguyen_thai_son_3_pham_van_dong",
+  "camera_id": "56df84abc062921100c143e5",
+  "camera_name": "Nút giao Nguyễn Thái Sơn 3 (Phạm Văn Đồng)",
+  "title": "TTH 24.2",
+  "code": "TTH 24.2",
+  "district": "Quận Gò Vấp",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8142217306645,
+  "lng": 106.679236292839,
+  "ptz": false,
+  "angle": "330",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56df84abc062921100c143e5",
+  "video_url": "http://camera.thongtingiaothong.vn/s/56df84abc062921100c143e5/index.m3u8",
+  "captured_at": "2026-12-16T20:26:40.359014+07:00",
+  "byte_size": 31865,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8147,
+      "bbox_xyxy": [
+        272.89,
+        132.89,
+        320.4,
+        166.99
+      ],
+      "center_xy": [
+        296.64,
+        149.94
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6322,
+      "bbox_xyxy": [
+        207.15,
+        143.09,
+        251.22,
+        180.52
+      ],
+      "center_xy": [
+        229.19,
+        161.81
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

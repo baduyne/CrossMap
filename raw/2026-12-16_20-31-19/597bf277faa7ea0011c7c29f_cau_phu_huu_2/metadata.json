@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "597bf277faa7ea0011c7c29f_cau_phu_huu_2",
+  "camera_id": "597bf277faa7ea0011c7c29f",
+  "camera_name": "Cầu Phú Hữu 2",
+  "title": "TTH 99",
+  "code": "TTH 99",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8208924000834,
+  "lng": 106.792302131653,
+  "ptz": false,
+  "angle": "225",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/597bf277faa7ea0011c7c29f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/597bf277faa7ea0011c7c29f/index.m3u8",
+  "captured_at": "2026-12-16T20:31:28.015318+07:00",
+  "byte_size": 43426,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7956,
+      "bbox_xyxy": [
+        261.83,
+        212.58,
+        338.83,
+        284.95
+      ],
+      "center_xy": [
+        300.33,
+        248.76
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6266,
+      "bbox_xyxy": [
+        393.09,
+        200.7,
+        408.32,
+        239.65
+      ],
+      "center_xy": [
+        400.7,
+        220.18
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.544,
+      "bbox_xyxy": [
+        328.58,
+        146.45,
+        364.11,
+        179.75
+      ],
+      "center_xy": [
+        346.35,
+        163.1
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4861,
+      "bbox_xyxy": [
+        424.1,
+        194.79,
+        436.79,
+        234.29
+      ],
+      "center_xy": [
+        430.45,
+        214.54
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5d8cd542766c880017188948_vo_van_ngan_dang_van_bi",
+  "camera_id": "5d8cd542766c880017188948",
+  "camera_name": "Võ Văn Ngân - Đặng Văn Bi",
+  "title": "TTH 146",
+  "code": "TTH 146",
+  "district": "",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8511456568495,
+  "lng": 106.757980585098,
+  "ptz": false,
+  "angle": "150",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d8cd542766c880017188948",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d8cd542766c880017188948/index.m3u8",
+  "captured_at": "2026-12-16T20:31:33.093605+07:00",
+  "byte_size": 36126,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4205,
+      "bbox_xyxy": [
+        56.52,
+        213.72,
+        101.19,
+        287.97
+      ],
+      "center_xy": [
+        78.86,
+        250.85
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

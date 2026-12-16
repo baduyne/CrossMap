@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56df8108c062921100c143db_hoang_minh_giam_hong_ha",
+  "camera_id": "56df8108c062921100c143db",
+  "camera_name": "Hoàng Minh Giám - Hồng Hà",
+  "title": "TTH 23",
+  "code": "TTH 23",
+  "district": "Quận Phú Nhuận",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8090315732439,
+  "lng": 106.674022078514,
+  "ptz": false,
+  "angle": "75",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56df8108c062921100c143db",
+  "video_url": "http://camera.thongtingiaothong.vn/s/56df8108c062921100c143db/index.m3u8",
+  "captured_at": "2026-12-16T20:26:39.931712+07:00",
+  "byte_size": 88471,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6997,
+      "bbox_xyxy": [
+        320.01,
+        170.28,
+        416.03,
+        229.09
+      ],
+      "center_xy": [
+        368.02,
+        199.69
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2738,
+      "bbox_xyxy": [
+        391.77,
+        97.6,
+        403.48,
+        111.85
+      ],
+      "center_xy": [
+        397.62,
+        104.72
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

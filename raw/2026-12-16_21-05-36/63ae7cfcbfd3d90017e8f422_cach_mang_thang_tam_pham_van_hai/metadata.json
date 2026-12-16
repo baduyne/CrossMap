@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "63ae7cfcbfd3d90017e8f422_cach_mang_thang_tam_pham_van_hai",
+  "camera_id": "63ae7cfcbfd3d90017e8f422",
+  "camera_name": "Cách Mạng Tháng Tám – Phạm Văn Hai",
+  "title": "TTH 205",
+  "code": "TTH 205",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7890446772791,
+  "lng": 106.660680770874,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63ae7cfcbfd3d90017e8f422",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63ae7cfcbfd3d90017e8f422/index.m3u8",
+  "captured_at": "2026-12-16T21:05:59.863296+07:00",
+  "byte_size": 52090,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3007,
+      "bbox_xyxy": [
+        220.62,
+        233.61,
+        311.54,
+        287.54
+      ],
+      "center_xy": [
+        266.08,
+        260.58
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

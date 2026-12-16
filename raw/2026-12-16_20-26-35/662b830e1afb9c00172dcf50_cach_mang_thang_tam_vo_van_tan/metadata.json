@@ -1,0 +1,216 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662b830e1afb9c00172dcf50_cach_mang_thang_tam_vo_van_tan",
+  "camera_id": "662b830e1afb9c00172dcf50",
+  "camera_name": "Cách Mạng Tháng Tám - Võ Văn Tần",
+  "title": "TTH 391",
+  "code": "TTH 391",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7743421575788,
+  "lng": 106.688017845154,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b830e1afb9c00172dcf50",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b830e1afb9c00172dcf50/index.m3u8",
+  "captured_at": "2026-12-16T20:26:52.757799+07:00",
+  "byte_size": 48996,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 4,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 12,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6379,
+      "bbox_xyxy": [
+        201.42,
+        121.75,
+        244.3,
+        140.46
+      ],
+      "center_xy": [
+        222.86,
+        131.11
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5391,
+      "bbox_xyxy": [
+        163.74,
+        118.87,
+        190.39,
+        134.92
+      ],
+      "center_xy": [
+        177.06,
+        126.89
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.4327,
+      "bbox_xyxy": [
+        63.32,
+        244.81,
+        98.4,
+        282.34
+      ],
+      "center_xy": [
+        80.86,
+        263.57
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4252,
+      "bbox_xyxy": [
+        76.3,
+        227.87,
+        98.25,
+        266.33
+      ],
+      "center_xy": [
+        87.28,
+        247.1
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3964,
+      "bbox_xyxy": [
+        280.68,
+        231.51,
+        300.82,
+        271.74
+      ],
+      "center_xy": [
+        290.75,
+        251.62
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3948,
+      "bbox_xyxy": [
+        230.26,
+        151.51,
+        267.68,
+        177.44
+      ],
+      "center_xy": [
+        248.97,
+        164.47
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3852,
+      "bbox_xyxy": [
+        107.11,
+        201.52,
+        130.28,
+        241.12
+      ],
+      "center_xy": [
+        118.69,
+        221.32
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3634,
+      "bbox_xyxy": [
+        337.12,
+        265.27,
+        367.85,
+        288.0
+      ],
+      "center_xy": [
+        352.49,
+        276.63
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3151,
+      "bbox_xyxy": [
+        105.02,
+        206.13,
+        130.37,
+        245.57
+      ],
+      "center_xy": [
+        117.69,
+        225.85
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3125,
+      "bbox_xyxy": [
+        98.13,
+        118.18,
+        133.57,
+        133.98
+      ],
+      "center_xy": [
+        115.85,
+        126.08
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2915,
+      "bbox_xyxy": [
+        439.07,
+        213.76,
+        490.83,
+        256.62
+      ],
+      "center_xy": [
+        464.95,
+        235.19
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2733,
+      "bbox_xyxy": [
+        414.27,
+        187.29,
+        449.52,
+        214.26
+      ],
+      "center_xy": [
+        431.89,
+        200.77
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

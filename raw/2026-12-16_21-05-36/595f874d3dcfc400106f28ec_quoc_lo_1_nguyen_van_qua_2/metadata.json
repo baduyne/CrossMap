@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "595f874d3dcfc400106f28ec_quoc_lo_1_nguyen_van_qua_2",
+  "camera_id": "595f874d3dcfc400106f28ec",
+  "camera_name": "Quốc lộ 1 - Nguyễn Văn Quá 2",
+  "title": "TTH 21.76",
+  "code": "TTH 21.76",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8566669938921,
+  "lng": 106.639571785927,
+  "ptz": false,
+  "angle": "210",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/595f874d3dcfc400106f28ec",
+  "video_url": "http://camera.thongtingiaothong.vn/s/595f874d3dcfc400106f28ec/index.m3u8",
+  "captured_at": "2026-12-16T21:05:52.165415+07:00",
+  "byte_size": 37511,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 1,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.4196,
+      "bbox_xyxy": [
+        291.41,
+        44.23,
+        440.14,
+        110.84
+      ],
+      "center_xy": [
+        365.77,
+        77.53
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

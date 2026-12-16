@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "587470c2b807da0011e33ce4_nguyen_huu_canh_ngo_tat_to_cau_thu_thiem_1",
+  "camera_id": "587470c2b807da0011e33ce4",
+  "camera_name": "Nguyễn Hữu Cảnh - Ngô Tất Tố (Cầu Thủ Thiêm 1)",
+  "title": "TTH 40.2",
+  "code": "TTH 40.2",
+  "district": "Quận Bình Thạnh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7892027649838,
+  "lng": 106.715097427368,
+  "ptz": false,
+  "angle": "90",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/587470c2b807da0011e33ce4",
+  "video_url": "http://camera.thongtingiaothong.vn/s/587470c2b807da0011e33ce4/index.m3u8",
+  "captured_at": "2026-12-16T20:26:42.939044+07:00",
+  "byte_size": 58173,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.274,
+      "bbox_xyxy": [
+        1.39,
+        10.36,
+        511.07,
+        284.56
+      ],
+      "center_xy": [
+        256.23,
+        147.46
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6792f03d8c5ed4001b27f378_quoc_lo_50_cong_chao_long_an",
+  "camera_id": "6792f03d8c5ed4001b27f378",
+  "camera_name": "Quốc Lộ 50 - Cổng chào Long An",
+  "title": "TTH 0003",
+  "code": "TTH 0003",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6424723207925,
+  "lng": 106.657032966614,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6792f03d8c5ed4001b27f378",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Qu%E1%BB%91c%20l%E1%BB%99%2050%20-%20Long%20An&mp4",
+  "captured_at": "2026-12-16T20:26:52.351263+07:00",
+  "byte_size": 79036,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 4,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3631,
+      "bbox_xyxy": [
+        148.48,
+        155.51,
+        168.36,
+        198.26
+      ],
+      "center_xy": [
+        158.42,
+        176.88
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2889,
+      "bbox_xyxy": [
+        404.27,
+        138.66,
+        413.85,
+        158.71
+      ],
+      "center_xy": [
+        409.06,
+        148.69
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2559,
+      "bbox_xyxy": [
+        121.11,
+        82.11,
+        130.36,
+        105.18
+      ],
+      "center_xy": [
+        125.74,
+        93.65
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2529,
+      "bbox_xyxy": [
+        186.3,
+        104.14,
+        195.81,
+        125.9
+      ],
+      "center_xy": [
+        191.06,
+        115.02
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

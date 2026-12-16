@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "597bf277faa7ea0011c7c29f_cau_phu_huu_2",
+  "camera_id": "597bf277faa7ea0011c7c29f",
+  "camera_name": "Cầu Phú Hữu 2",
+  "title": "TTH 99",
+  "code": "TTH 99",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8208924000834,
+  "lng": 106.792302131653,
+  "ptz": false,
+  "angle": "225",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/597bf277faa7ea0011c7c29f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/597bf277faa7ea0011c7c29f/index.m3u8",
+  "captured_at": "2026-12-16T20:26:40.257268+07:00",
+  "byte_size": 40834,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8001,
+      "bbox_xyxy": [
+        326.16,
+        140.75,
+        367.27,
+        175.47
+      ],
+      "center_xy": [
+        346.72,
+        158.11
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

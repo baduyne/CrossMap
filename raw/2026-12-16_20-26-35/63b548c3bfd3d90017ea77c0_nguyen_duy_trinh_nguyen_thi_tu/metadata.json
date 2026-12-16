@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "63b548c3bfd3d90017ea77c0_nguyen_duy_trinh_nguyen_thi_tu",
+  "camera_id": "63b548c3bfd3d90017ea77c0",
+  "camera_name": "Nguyễn Duy Trinh - Nguyễn Thị Tư",
+  "title": "TTH 210",
+  "code": "TTH 210",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.792733368728,
+  "lng": 106.806946992874,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b548c3bfd3d90017ea77c0",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b548c3bfd3d90017ea77c0/index.m3u8",
+  "captured_at": "2026-12-16T20:26:54.232105+07:00",
+  "byte_size": 29509,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3201,
+      "bbox_xyxy": [
+        324.82,
+        207.84,
+        511.7,
+        264.16
+      ],
+      "center_xy": [
+        418.26,
+        236.0
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3141,
+      "bbox_xyxy": [
+        61.17,
+        111.24,
+        510.59,
+        249.89
+      ],
+      "center_xy": [
+        285.88,
+        180.56
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

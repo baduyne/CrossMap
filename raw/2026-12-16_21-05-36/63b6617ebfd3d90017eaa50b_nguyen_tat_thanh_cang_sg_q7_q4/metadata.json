@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "63b6617ebfd3d90017eaa50b_nguyen_tat_thanh_cang_sg_q7_q4",
+  "camera_id": "63b6617ebfd3d90017eaa50b",
+  "camera_name": "Nguyễn Tất Thành - Cảng SG (Q7-Q4)",
+  "title": "TTH 242.3",
+  "code": "TTH 242.3",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7592436616732,
+  "lng": 106.713917255402,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b6617ebfd3d90017eaa50b",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b6617ebfd3d90017eaa50b/index.m3u8",
+  "captured_at": "2026-12-16T21:05:57.471363+07:00",
+  "byte_size": 42386,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8519,
+      "bbox_xyxy": [
+        151.54,
+        142.42,
+        259.95,
+        231.52
+      ],
+      "center_xy": [
+        205.75,
+        186.97
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

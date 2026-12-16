@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "681889a96dfb4b0018f8f67e_tran_van_giau_cau_tan_tao",
+  "camera_id": "681889a96dfb4b0018f8f67e",
+  "camera_name": "Trần Văn Giàu - cầu Tân Tạo",
+  "title": "TTH 440",
+  "code": "TTH 440",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7590644777735,
+  "lng": 106.571368575096,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/681889a96dfb4b0018f8f67e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/681889a96dfb4b0018f8f67e/index.m3u8",
+  "captured_at": "2026-12-16T20:26:39.161003+07:00",
+  "byte_size": 39173,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5734,
+      "bbox_xyxy": [
+        95.25,
+        111.3,
+        144.49,
+        139.41
+      ],
+      "center_xy": [
+        119.87,
+        125.35
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4277,
+      "bbox_xyxy": [
+        234.21,
+        114.79,
+        285.67,
+        156.8
+      ],
+      "center_xy": [
+        259.94,
+        135.8
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.285,
+      "bbox_xyxy": [
+        229.5,
+        93.84,
+        283.32,
+        150.22
+      ],
+      "center_xy": [
+        256.41,
+        122.03
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

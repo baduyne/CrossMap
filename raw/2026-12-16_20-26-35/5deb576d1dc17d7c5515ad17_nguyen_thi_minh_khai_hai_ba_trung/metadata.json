@@ -1,0 +1,231 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5deb576d1dc17d7c5515ad17_nguyen_thi_minh_khai_hai_ba_trung",
+  "camera_id": "5deb576d1dc17d7c5515ad17",
+  "camera_name": "Nguyễn Thị Minh Khai - Hai Bà Trưng",
+  "title": "ITS 8.5",
+  "code": "ITS 8.5",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.782987,
+  "lng": 106.698076,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad17",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad17/index.m3u8",
+  "captured_at": "2026-12-16T20:26:44.818203+07:00",
+  "byte_size": 50093,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 7,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 4,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 13,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8576,
+      "bbox_xyxy": [
+        115.3,
+        130.04,
+        161.22,
+        171.34
+      ],
+      "center_xy": [
+        138.26,
+        150.69
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8244,
+      "bbox_xyxy": [
+        153.12,
+        172.26,
+        245.14,
+        269.25
+      ],
+      "center_xy": [
+        199.13,
+        220.75
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6983,
+      "bbox_xyxy": [
+        467.53,
+        161.38,
+        482.8,
+        200.27
+      ],
+      "center_xy": [
+        475.16,
+        180.82
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4717,
+      "bbox_xyxy": [
+        116.88,
+        187.14,
+        138.97,
+        236.85
+      ],
+      "center_xy": [
+        127.92,
+        212.0
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4119,
+      "bbox_xyxy": [
+        90.8,
+        181.54,
+        109.58,
+        222.33
+      ],
+      "center_xy": [
+        100.19,
+        201.94
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4064,
+      "bbox_xyxy": [
+        95.42,
+        147.05,
+        112.88,
+        188.28
+      ],
+      "center_xy": [
+        104.15,
+        167.67
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3676,
+      "bbox_xyxy": [
+        217.88,
+        169.76,
+        236.89,
+        191.13
+      ],
+      "center_xy": [
+        227.38,
+        180.44
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3498,
+      "bbox_xyxy": [
+        367.72,
+        248.33,
+        392.32,
+        287.47
+      ],
+      "center_xy": [
+        380.02,
+        267.9
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3372,
+      "bbox_xyxy": [
+        205.87,
+        129.92,
+        220.89,
+        156.36
+      ],
+      "center_xy": [
+        213.38,
+        143.14
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3125,
+      "bbox_xyxy": [
+        128.97,
+        223.7,
+        152.8,
+        279.79
+      ],
+      "center_xy": [
+        140.88,
+        251.75
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2769,
+      "bbox_xyxy": [
+        185.44,
+        106.95,
+        197.07,
+        124.81
+      ],
+      "center_xy": [
+        191.25,
+        115.88
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2708,
+      "bbox_xyxy": [
+        160.09,
+        105.96,
+        171.97,
+        125.64
+      ],
+      "center_xy": [
+        166.03,
+        115.8
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2571,
+      "bbox_xyxy": [
+        102.96,
+        98.34,
+        115.14,
+        111.04
+      ],
+      "center_xy": [
+        109.05,
+        104.69
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

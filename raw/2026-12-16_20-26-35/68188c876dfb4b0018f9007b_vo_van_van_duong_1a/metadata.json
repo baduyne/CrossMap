@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "68188c876dfb4b0018f9007b_vo_van_van_duong_1a",
+  "camera_id": "68188c876dfb4b0018f9007b",
+  "camera_name": "Võ Văn Văn - đường 1A",
+  "title": "TTH 450",
+  "code": "TTH 450",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7782523601788,
+  "lng": 106.573798656464,
+  "ptz": false,
+  "angle": "345",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68188c876dfb4b0018f9007b",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68188c876dfb4b0018f9007b/index.m3u8",
+  "captured_at": "2026-12-16T20:26:50.486543+07:00",
+  "byte_size": 40649,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6726,
+      "bbox_xyxy": [
+        299.82,
+        136.5,
+        352.02,
+        181.25
+      ],
+      "center_xy": [
+        325.92,
+        158.88
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6353,
+      "bbox_xyxy": [
+        264.05,
+        257.85,
+        365.89,
+        287.17
+      ],
+      "center_xy": [
+        314.97,
+        272.51
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3284,
+      "bbox_xyxy": [
+        212.02,
+        112.57,
+        227.19,
+        148.92
+      ],
+      "center_xy": [
+        219.61,
+        130.75
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3133,
+      "bbox_xyxy": [
+        256.91,
+        64.42,
+        265.43,
+        80.18
+      ],
+      "center_xy": [
+        261.17,
+        72.3
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

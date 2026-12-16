@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "68188c876dfb4b0018f9007b_vo_van_van_duong_1a",
+  "camera_id": "68188c876dfb4b0018f9007b",
+  "camera_name": "Võ Văn Văn - đường 1A",
+  "title": "TTH 450",
+  "code": "TTH 450",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7782523601788,
+  "lng": 106.573798656464,
+  "ptz": false,
+  "angle": "345",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68188c876dfb4b0018f9007b",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68188c876dfb4b0018f9007b/index.m3u8",
+  "captured_at": "2026-12-16T20:31:45.212875+07:00",
+  "byte_size": 37219,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.772,
+      "bbox_xyxy": [
+        221.26,
+        136.5,
+        283.38,
+        205.19
+      ],
+      "center_xy": [
+        252.32,
+        170.84
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5061,
+      "bbox_xyxy": [
+        167.36,
+        97.61,
+        213.41,
+        135.21
+      ],
+      "center_xy": [
+        190.38,
+        116.41
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

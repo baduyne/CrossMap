@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63b54c51bfd3d90017ea7aa0_duong_so_1_nguyen_van_ba",
+  "camera_id": "63b54c51bfd3d90017ea7aa0",
+  "camera_name": "Đường số 1 - Nguyễn Văn Bá",
+  "title": "TTH 223",
+  "code": "TTH 223",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8266882798502,
+  "lng": 106.760228276253,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b54c51bfd3d90017ea7aa0",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b54c51bfd3d90017ea7aa0/index.m3u8",
+  "captured_at": "2026-12-16T20:31:42.780818+07:00",
+  "byte_size": 35479,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6075,
+      "bbox_xyxy": [
+        290.57,
+        83.69,
+        340.21,
+        107.98
+      ],
+      "center_xy": [
+        315.39,
+        95.84
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2944,
+      "bbox_xyxy": [
+        497.84,
+        113.43,
+        511.8,
+        139.29
+      ],
+      "center_xy": [
+        504.82,
+        126.36
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2769,
+      "bbox_xyxy": [
+        494.32,
+        79.3,
+        511.82,
+        105.11
+      ],
+      "center_xy": [
+        503.07,
+        92.2
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

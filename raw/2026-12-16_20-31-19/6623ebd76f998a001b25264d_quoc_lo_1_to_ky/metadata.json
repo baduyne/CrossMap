@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "6623ebd76f998a001b25264d_quoc_lo_1_to_ky",
+  "camera_id": "6623ebd76f998a001b25264d",
+  "camera_name": "Quốc Lộ 1 - Tô Ký",
+  "title": "TTH 277",
+  "code": "TTH 277",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8522309658882,
+  "lng": 106.626455783844,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623ebd76f998a001b25264d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623ebd76f998a001b25264d/index.m3u8",
+  "captured_at": "2026-12-16T20:31:34.720210+07:00",
+  "byte_size": 40830,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.5855,
+      "bbox_xyxy": [
+        109.72,
+        171.89,
+        152.9,
+        212.71
+      ],
+      "center_xy": [
+        131.31,
+        192.3
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.331,
+      "bbox_xyxy": [
+        261.28,
+        121.65,
+        276.68,
+        144.9
+      ],
+      "center_xy": [
+        268.98,
+        133.28
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2697,
+      "bbox_xyxy": [
+        344.52,
+        135.54,
+        358.79,
+        159.94
+      ],
+      "center_xy": [
+        351.65,
+        147.74
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

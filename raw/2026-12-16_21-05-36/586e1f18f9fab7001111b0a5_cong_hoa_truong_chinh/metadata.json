@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "586e1f18f9fab7001111b0a5_cong_hoa_truong_chinh",
+  "camera_id": "586e1f18f9fab7001111b0a5",
+  "camera_name": "Cộng Hòa - Trường Chinh",
+  "title": "TTH 38.1",
+  "code": "TTH 38.1",
+  "district": "Quận Tân Bình",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8070661399436,
+  "lng": 106.634953022003,
+  "ptz": false,
+  "angle": "345",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/586e1f18f9fab7001111b0a5",
+  "video_url": "http://camera.thongtingiaothong.vn/s/586e1f18f9fab7001111b0a5/index.m3u8",
+  "captured_at": "2026-12-16T21:05:59.761309+07:00",
+  "byte_size": 25159,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7028,
+      "bbox_xyxy": [
+        30.81,
+        112.44,
+        66.93,
+        153.75
+      ],
+      "center_xy": [
+        48.87,
+        133.09
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5669,
+      "bbox_xyxy": [
+        33.48,
+        84.41,
+        60.81,
+        108.5
+      ],
+      "center_xy": [
+        47.14,
+        96.45
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5242,
+      "bbox_xyxy": [
+        78.46,
+        104.86,
+        119.24,
+        156.67
+      ],
+      "center_xy": [
+        98.85,
+        130.76
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

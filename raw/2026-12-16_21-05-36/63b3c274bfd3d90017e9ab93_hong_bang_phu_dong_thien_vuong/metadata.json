@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "63b3c274bfd3d90017e9ab93_hong_bang_phu_dong_thien_vuong",
+  "camera_id": "63b3c274bfd3d90017e9ab93",
+  "camera_name": "Hồng Bàng - Phù Đổng Thiên Vương",
+  "title": "TTH 10a",
+  "code": "TTH 10a",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7546955197447,
+  "lng": 106.662520766258,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b3c274bfd3d90017e9ab93",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b3c274bfd3d90017e9ab93/index.m3u8",
+  "captured_at": "2026-12-16T21:05:45.552553+07:00",
+  "byte_size": 48304,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5812,
+      "bbox_xyxy": [
+        264.78,
+        166.65,
+        284.89,
+        206.14
+      ],
+      "center_xy": [
+        274.83,
+        186.39
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3353,
+      "bbox_xyxy": [
+        302.77,
+        124.93,
+        317.21,
+        145.99
+      ],
+      "center_xy": [
+        309.99,
+        135.46
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3237,
+      "bbox_xyxy": [
+        302.95,
+        119.02,
+        316.82,
+        145.97
+      ],
+      "center_xy": [
+        309.88,
+        132.5
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

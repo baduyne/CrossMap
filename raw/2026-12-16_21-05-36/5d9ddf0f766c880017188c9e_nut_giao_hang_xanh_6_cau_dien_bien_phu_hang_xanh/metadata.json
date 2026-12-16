@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5d9ddf0f766c880017188c9e_nut_giao_hang_xanh_6_cau_dien_bien_phu_hang_xanh",
+  "camera_id": "5d9ddf0f766c880017188c9e",
+  "camera_name": "Nút giao Hàng Xanh 6 (Cầu Điện Biên Phủ - Hàng Xanh)",
+  "title": "TTH 174",
+  "code": "TTH 174",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8007429428369,
+  "lng": 106.709132194519,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d9ddf0f766c880017188c9e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d9ddf0f766c880017188c9e/index.m3u8",
+  "captured_at": "2026-12-16T21:05:57.907138+07:00",
+  "byte_size": 40039,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7082,
+      "bbox_xyxy": [
+        496.55,
+        110.2,
+        511.82,
+        137.89
+      ],
+      "center_xy": [
+        504.19,
+        124.04
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

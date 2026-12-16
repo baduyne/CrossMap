@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662a89211afb9c00172d2636_quoc_lo_1_duong_dinh_cuc",
+  "camera_id": "662a89211afb9c00172d2636",
+  "camera_name": "Quốc Lộ 1 - Dương Đình Cúc",
+  "title": "TTH 312",
+  "code": "TTH 312",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.705952846726,
+  "lng": 106.597981452942,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a89211afb9c00172d2636",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662a89211afb9c00172d2636/index.m3u8",
+  "captured_at": "2026-12-16T20:26:49.416290+07:00",
+  "byte_size": 44703,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4488,
+      "bbox_xyxy": [
+        308.55,
+        124.27,
+        428.16,
+        210.67
+      ],
+      "center_xy": [
+        368.36,
+        167.47
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.446,
+      "bbox_xyxy": [
+        90.53,
+        83.29,
+        98.08,
+        98.11
+      ],
+      "center_xy": [
+        94.31,
+        90.7
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3469,
+      "bbox_xyxy": [
+        459.45,
+        142.56,
+        488.65,
+        173.14
+      ],
+      "center_xy": [
+        474.05,
+        157.85
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2725,
+      "bbox_xyxy": [
+        216.75,
+        118.53,
+        305.3,
+        233.1
+      ],
+      "center_xy": [
+        261.02,
+        175.81
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

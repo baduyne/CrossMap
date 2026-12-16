@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "6792f1008c5ed4001b27f41f_quoc_lo_22_vo_van_dieu",
+  "camera_id": "6792f1008c5ed4001b27f41f",
+  "camera_name": "Quốc Lộ 22 - Võ Văn Điều",
+  "title": "TTH 0004",
+  "code": "TTH 0004",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.9882952554727,
+  "lng": 106.452713012695,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6792f1008c5ed4001b27f41f",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Qu%E1%BB%91c%20l%E1%BB%99%2022%20-%20T%C3%A2y%20Ninh&mp4",
+  "captured_at": "2026-12-16T20:31:44.245003+07:00",
+  "byte_size": 34481,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2636,
+      "bbox_xyxy": [
+        175.66,
+        81.53,
+        217.94,
+        122.72
+      ],
+      "center_xy": [
+        196.8,
+        102.12
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

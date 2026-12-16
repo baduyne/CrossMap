@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "68ede0cf230ee50017d04657_my_phuoc_tan_van_dien_bien_phu_1",
+  "camera_id": "68ede0cf230ee50017d04657",
+  "camera_name": "Mỹ Phước Tân Vạn - Điện Biên Phủ (1)",
+  "title": "BD 3.1",
+  "code": "BD 3.1",
+  "district": "",
+  "cam_type": "generic",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.9974791343309,
+  "lng": 106.682739257813,
+  "ptz": false,
+  "angle": "120",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68ede0cf230ee50017d04657",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68ede0cf230ee50017d04657/index.m3u8",
+  "captured_at": "2026-12-16T21:05:51.323263+07:00",
+  "byte_size": 84369,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7254,
+      "bbox_xyxy": [
+        311.73,
+        150.14,
+        392.51,
+        184.98
+      ],
+      "center_xy": [
+        352.12,
+        167.56
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.359,
+      "bbox_xyxy": [
+        569.92,
+        152.37,
+        601.01,
+        175.32
+      ],
+      "center_xy": [
+        585.46,
+        163.84
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

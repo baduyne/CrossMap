@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "58e49783d9d6200011e0b9ce_truong_chinh_phan_van_hon_2_hm_q12",
+  "camera_id": "58e49783d9d6200011e0b9ce",
+  "camera_name": "Trường Chinh - Phan Văn Hớn 2 (HM-Q12)",
+  "title": "TTH 28.10",
+  "code": "TTH 28.10",
+  "district": "Quận 12",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8274733494884,
+  "lng": 106.624760627747,
+  "ptz": false,
+  "angle": "135",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58e49783d9d6200011e0b9ce",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58e49783d9d6200011e0b9ce/index.m3u8",
+  "captured_at": "2026-12-16T20:31:31.783837+07:00",
+  "byte_size": 75043,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5164,
+      "bbox_xyxy": [
+        404.31,
+        115.49,
+        446.12,
+        137.79
+      ],
+      "center_xy": [
+        425.22,
+        126.64
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5042,
+      "bbox_xyxy": [
+        325.8,
+        83.48,
+        347.51,
+        94.8
+      ],
+      "center_xy": [
+        336.65,
+        89.14
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3879,
+      "bbox_xyxy": [
+        5.62,
+        124.19,
+        27.76,
+        146.39
+      ],
+      "center_xy": [
+        16.69,
+        135.29
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3666,
+      "bbox_xyxy": [
+        95.7,
+        108.78,
+        110.09,
+        126.28
+      ],
+      "center_xy": [
+        102.9,
+        117.53
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

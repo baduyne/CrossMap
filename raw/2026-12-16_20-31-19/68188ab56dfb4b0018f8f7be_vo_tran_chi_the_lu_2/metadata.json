@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "68188ab56dfb4b0018f8f7be_vo_tran_chi_the_lu_2",
+  "camera_id": "68188ab56dfb4b0018f8f7be",
+  "camera_name": "Võ Trần Chí - Thế Lữ 2",
+  "title": "TTH 443.2",
+  "code": "TTH 443.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7025688186824,
+  "lng": 106.571438312531,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68188ab56dfb4b0018f8f7be",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68188ab56dfb4b0018f8f7be/index.m3u8",
+  "captured_at": "2026-12-16T20:31:35.961229+07:00",
+  "byte_size": 32420,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8446,
+      "bbox_xyxy": [
+        362.32,
+        110.45,
+        511.69,
+        256.35
+      ],
+      "center_xy": [
+        437.0,
+        183.4
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

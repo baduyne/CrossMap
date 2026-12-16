@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5a823e425058170011f6eaa4_dinh_tien_hoang_vo_thi_sau_1",
+  "camera_id": "5a823e425058170011f6eaa4",
+  "camera_name": "Đinh Tiên Hoàng - Võ Thị Sáu 1",
+  "title": "TTH 102.1",
+  "code": "TTH 102.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7917743133057,
+  "lng": 106.695774793625,
+  "ptz": false,
+  "angle": "45",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a823e425058170011f6eaa4",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a823e425058170011f6eaa4/index.m3u8",
+  "captured_at": "2026-12-16T20:31:26.417086+07:00",
+  "byte_size": 38076,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8279,
+      "bbox_xyxy": [
+        419.17,
+        104.34,
+        472.21,
+        175.67
+      ],
+      "center_xy": [
+        445.69,
+        140.0
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3299,
+      "bbox_xyxy": [
+        346.68,
+        111.45,
+        366.29,
+        146.36
+      ],
+      "center_xy": [
+        356.49,
+        128.91
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3161,
+      "bbox_xyxy": [
+        395.43,
+        33.52,
+        451.94,
+        63.29
+      ],
+      "center_xy": [
+        423.69,
+        48.41
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

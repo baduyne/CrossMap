@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "662a8ddd1afb9c00172d2a0f_nguyen_van_linh_cau_tan_thuan_2",
+  "camera_id": "662a8ddd1afb9c00172d2a0f",
+  "camera_name": "Nguyễn Văn Linh - cầu Tân Thuận 2",
+  "title": "TTH 323.1",
+  "code": "TTH 323.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.752102573838,
+  "lng": 106.725064516068,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a8ddd1afb9c00172d2a0f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662a8ddd1afb9c00172d2a0f/index.m3u8",
+  "captured_at": "2026-12-16T21:05:51.423599+07:00",
+  "byte_size": 39795,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4353,
+      "bbox_xyxy": [
+        217.67,
+        83.21,
+        225.13,
+        101.42
+      ],
+      "center_xy": [
+        221.4,
+        92.31
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3513,
+      "bbox_xyxy": [
+        441.64,
+        104.71,
+        468.96,
+        128.49
+      ],
+      "center_xy": [
+        455.3,
+        116.6
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2563,
+      "bbox_xyxy": [
+        420.72,
+        153.64,
+        441.04,
+        176.97
+      ],
+      "center_xy": [
+        430.88,
+        165.31
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

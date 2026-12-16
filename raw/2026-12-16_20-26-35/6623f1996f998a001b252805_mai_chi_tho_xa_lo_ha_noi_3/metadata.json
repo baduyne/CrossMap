@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6623f1996f998a001b252805_mai_chi_tho_xa_lo_ha_noi_3",
+  "camera_id": "6623f1996f998a001b252805",
+  "camera_name": "Mai Chí Thọ - Xa Lộ Hà Nội (3)",
+  "title": "TTH 294",
+  "code": "TTH 294",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.809194919668,
+  "lng": 106.756038665771,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623f1996f998a001b252805",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623f1996f998a001b252805/index.m3u8",
+  "captured_at": "2026-12-16T20:26:54.149274+07:00",
+  "byte_size": 37461,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3439,
+      "bbox_xyxy": [
+        259.71,
+        78.67,
+        270.58,
+        86.78
+      ],
+      "center_xy": [
+        265.14,
+        82.72
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

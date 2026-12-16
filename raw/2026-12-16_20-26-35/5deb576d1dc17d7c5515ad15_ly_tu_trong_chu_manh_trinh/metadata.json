@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5deb576d1dc17d7c5515ad15_ly_tu_trong_chu_manh_trinh",
+  "camera_id": "5deb576d1dc17d7c5515ad15",
+  "camera_name": "Lý Tự Trọng - Chu Mạnh Trinh",
+  "title": "ITS 8.2",
+  "code": "ITS 8.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.781944,
+  "lng": 106.704602,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad15",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad15/index.m3u8",
+  "captured_at": "2026-12-16T20:26:39.649537+07:00",
+  "byte_size": 55477,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7572,
+      "bbox_xyxy": [
+        207.92,
+        120.53,
+        246.31,
+        158.65
+      ],
+      "center_xy": [
+        227.12,
+        139.59
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.704,
+      "bbox_xyxy": [
+        280.01,
+        142.77,
+        327.47,
+        178.41
+      ],
+      "center_xy": [
+        303.74,
+        160.59
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.5188,
+      "bbox_xyxy": [
+        452.45,
+        118.47,
+        511.96,
+        199.57
+      ],
+      "center_xy": [
+        482.2,
+        159.02
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4656,
+      "bbox_xyxy": [
+        256.87,
+        158.22,
+        279.42,
+        209.03
+      ],
+      "center_xy": [
+        268.14,
+        183.62
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

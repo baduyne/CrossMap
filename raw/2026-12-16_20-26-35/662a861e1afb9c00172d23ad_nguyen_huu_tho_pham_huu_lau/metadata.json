@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662a861e1afb9c00172d23ad_nguyen_huu_tho_pham_huu_lau",
+  "camera_id": "662a861e1afb9c00172d23ad",
+  "camera_name": "Nguyễn Hữu Thọ - Phạm Hữu Lầu",
+  "title": "TTH 303",
+  "code": "TTH 303",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6954843759884,
+  "lng": 106.718187332153,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a861e1afb9c00172d23ad",
+  "video_url": "http://125.234.133.4:1984/api/stream.m3u8?src=test3&mp4=flac",
+  "captured_at": "2026-12-16T20:26:49.947719+07:00",
+  "byte_size": 38460,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8698,
+      "bbox_xyxy": [
+        102.91,
+        193.03,
+        166.3,
+        259.24
+      ],
+      "center_xy": [
+        134.61,
+        226.13
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5203,
+      "bbox_xyxy": [
+        219.86,
+        96.0,
+        245.9,
+        113.4
+      ],
+      "center_xy": [
+        232.88,
+        104.7
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

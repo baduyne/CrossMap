@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "58abbee5bd82540010390ba2_cau_sai_gon_5_da_cau_thu_duc",
+  "camera_id": "58abbee5bd82540010390ba2",
+  "camera_name": "Cầu Sài Gòn 5 (dạ cầu Thủ Đức)",
+  "title": "TTH 49.5",
+  "code": "TTH 49.5",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7991621227557,
+  "lng": 106.729398965836,
+  "ptz": false,
+  "angle": "345",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58abbee5bd82540010390ba2",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58abbee5bd82540010390ba2/index.m3u8",
+  "captured_at": "2026-12-16T21:05:46.878026+07:00",
+  "byte_size": 29386,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5647,
+      "bbox_xyxy": [
+        188.41,
+        199.8,
+        305.42,
+        286.21
+      ],
+      "center_xy": [
+        246.92,
+        243.0
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4772,
+      "bbox_xyxy": [
+        415.69,
+        95.63,
+        466.29,
+        126.14
+      ],
+      "center_xy": [
+        440.99,
+        110.88
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2819,
+      "bbox_xyxy": [
+        291.48,
+        74.27,
+        337.12,
+        94.49
+      ],
+      "center_xy": [
+        314.3,
+        84.38
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

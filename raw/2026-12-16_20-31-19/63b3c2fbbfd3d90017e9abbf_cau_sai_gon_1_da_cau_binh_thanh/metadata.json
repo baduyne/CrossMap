@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63b3c2fbbfd3d90017e9abbf_cau_sai_gon_1_da_cau_binh_thanh",
+  "camera_id": "63b3c2fbbfd3d90017e9abbf",
+  "camera_name": "Cầu Sài Gòn 1 (dạ cầu Bình Thạnh)",
+  "title": "TTH 49.1",
+  "code": "TTH 49.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7980089972696,
+  "lng": 106.724379211664,
+  "ptz": false,
+  "angle": "240",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b3c2fbbfd3d90017e9abbf",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b3c2fbbfd3d90017e9abbf/index.m3u8",
+  "captured_at": "2026-12-16T20:31:46.373307+07:00",
+  "byte_size": 25175,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4493,
+      "bbox_xyxy": [
+        108.99,
+        84.62,
+        156.23,
+        127.7
+      ],
+      "center_xy": [
+        132.61,
+        106.16
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662a896e1afb9c00172d2674_vo_tran_chi_tran_dai_nghia",
+  "camera_id": "662a896e1afb9c00172d2674",
+  "camera_name": "Võ Trần Chí - Trần Đại Nghĩa",
+  "title": "TTH 313",
+  "code": "TTH 313",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7302724592873,
+  "lng": 106.577425003052,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a896e1afb9c00172d2674",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662a896e1afb9c00172d2674/index.m3u8",
+  "captured_at": "2026-12-16T20:26:46.095816+07:00",
+  "byte_size": 35051,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3312,
+      "bbox_xyxy": [
+        76.7,
+        122.66,
+        86.04,
+        139.01
+      ],
+      "center_xy": [
+        81.37,
+        130.83
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

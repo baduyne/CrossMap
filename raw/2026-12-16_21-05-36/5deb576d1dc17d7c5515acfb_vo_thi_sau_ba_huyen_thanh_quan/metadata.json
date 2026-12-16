@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5deb576d1dc17d7c5515acfb_vo_thi_sau_ba_huyen_thanh_quan",
+  "camera_id": "5deb576d1dc17d7c5515acfb",
+  "camera_name": "Võ Thị Sáu - Bà Huyện Thanh Quan",
+  "title": "ITS 2.6",
+  "code": "ITS 2.6",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7801863634439,
+  "lng": 106.684262752533,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515acfb",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515acfb/index.m3u8",
+  "captured_at": "2026-12-16T21:05:57.690076+07:00",
+  "byte_size": 52590,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2503,
+      "bbox_xyxy": [
+        341.73,
+        128.46,
+        353.72,
+        161.98
+      ],
+      "center_xy": [
+        347.73,
+        145.22
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

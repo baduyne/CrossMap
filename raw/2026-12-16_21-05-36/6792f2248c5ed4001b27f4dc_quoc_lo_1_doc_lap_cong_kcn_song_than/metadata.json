@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "6792f2248c5ed4001b27f4dc_quoc_lo_1_doc_lap_cong_kcn_song_than",
+  "camera_id": "6792f2248c5ed4001b27f4dc",
+  "camera_name": "Quốc Lộ 1 - Độc Lập (cổng KCN Sóng Thần)",
+  "title": "TTH 0007",
+  "code": "TTH 0007",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8756221051048,
+  "lng": 106.751575469971,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6792f2248c5ed4001b27f4dc",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Qu%E1%BB%91c%20l%E1%BB%99%201%20-%20S%C3%B3ng%20Th%E1%BA%A7n&mp4",
+  "captured_at": "2026-12-16T21:05:59.059300+07:00",
+  "byte_size": 18801,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7529,
+      "bbox_xyxy": [
+        419.39,
+        69.23,
+        477.14,
+        103.01
+      ],
+      "center_xy": [
+        448.26,
+        86.12
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

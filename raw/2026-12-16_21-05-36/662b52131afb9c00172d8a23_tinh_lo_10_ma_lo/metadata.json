@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "662b52131afb9c00172d8a23_tinh_lo_10_ma_lo",
+  "camera_id": "662b52131afb9c00172d8a23",
+  "camera_name": "Tỉnh lộ 10 - Mã Lò",
+  "title": "TTH 349",
+  "code": "TTH 349",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7581738268099,
+  "lng": 106.606982946396,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b52131afb9c00172d8a23",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b52131afb9c00172d8a23/index.m3u8",
+  "captured_at": "2026-12-16T21:05:50.656156+07:00",
+  "byte_size": 46340,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4531,
+      "bbox_xyxy": [
+        76.37,
+        260.06,
+        101.19,
+        288.0
+      ],
+      "center_xy": [
+        88.78,
+        274.03
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2862,
+      "bbox_xyxy": [
+        232.54,
+        178.49,
+        247.53,
+        211.29
+      ],
+      "center_xy": [
+        240.03,
+        194.89
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

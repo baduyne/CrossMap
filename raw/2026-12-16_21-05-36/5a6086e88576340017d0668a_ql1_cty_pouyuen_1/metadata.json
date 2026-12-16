@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5a6086e88576340017d0668a_ql1_cty_pouyuen_1",
+  "camera_id": "5a6086e88576340017d0668a",
+  "camera_name": "QL1-Cty Pouyuen (1)",
+  "title": "IDICO-QL1 30",
+  "code": "IDICO-QL1 30",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7485662234825,
+  "lng": 106.594237089157,
+  "ptz": true,
+  "angle": "150",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a6086e88576340017d0668a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a6086e88576340017d0668a/index.m3u8",
+  "captured_at": "2026-12-16T21:05:48.751048+07:00",
+  "byte_size": 50193,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.497,
+      "bbox_xyxy": [
+        152.05,
+        115.95,
+        158.92,
+        134.13
+      ],
+      "center_xy": [
+        155.49,
+        125.04
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3889,
+      "bbox_xyxy": [
+        17.17,
+        80.71,
+        28.29,
+        105.33
+      ],
+      "center_xy": [
+        22.73,
+        93.02
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

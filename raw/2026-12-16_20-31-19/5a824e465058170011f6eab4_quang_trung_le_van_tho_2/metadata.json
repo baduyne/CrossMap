@@ -1,0 +1,231 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5a824e465058170011f6eab4_quang_trung_le_van_tho_2",
+  "camera_id": "5a824e465058170011f6eab4",
+  "camera_name": "Quang Trung - Lê Văn Thọ (2)",
+  "title": "TTH 115.2",
+  "code": "TTH 115.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8366990807787,
+  "lng": 106.658325791359,
+  "ptz": false,
+  "angle": "165",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a824e465058170011f6eab4",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a824e465058170011f6eab4/index.m3u8",
+  "captured_at": "2026-12-16T20:31:41.730893+07:00",
+  "byte_size": 42967,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 4,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 13,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8784,
+      "bbox_xyxy": [
+        219.71,
+        153.01,
+        450.4,
+        286.07
+      ],
+      "center_xy": [
+        335.06,
+        219.54
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5157,
+      "bbox_xyxy": [
+        85.51,
+        135.27,
+        107.69,
+        176.05
+      ],
+      "center_xy": [
+        96.6,
+        155.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4342,
+      "bbox_xyxy": [
+        0.13,
+        211.64,
+        45.99,
+        266.68
+      ],
+      "center_xy": [
+        23.06,
+        239.16
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3817,
+      "bbox_xyxy": [
+        309.66,
+        127.88,
+        336.66,
+        170.42
+      ],
+      "center_xy": [
+        323.16,
+        149.15
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3734,
+      "bbox_xyxy": [
+        272.65,
+        135.89,
+        300.97,
+        156.35
+      ],
+      "center_xy": [
+        286.81,
+        146.12
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3729,
+      "bbox_xyxy": [
+        405.93,
+        134.86,
+        420.51,
+        171.8
+      ],
+      "center_xy": [
+        413.22,
+        153.33
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3633,
+      "bbox_xyxy": [
+        198.69,
+        140.73,
+        228.16,
+        193.67
+      ],
+      "center_xy": [
+        213.43,
+        167.2
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3461,
+      "bbox_xyxy": [
+        366.45,
+        115.62,
+        377.19,
+        159.06
+      ],
+      "center_xy": [
+        371.82,
+        137.34
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3179,
+      "bbox_xyxy": [
+        227.8,
+        94.63,
+        257.33,
+        129.54
+      ],
+      "center_xy": [
+        242.56,
+        112.08
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2975,
+      "bbox_xyxy": [
+        431.87,
+        163.45,
+        482.42,
+        202.73
+      ],
+      "center_xy": [
+        457.14,
+        183.09
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2801,
+      "bbox_xyxy": [
+        192.91,
+        121.02,
+        213.96,
+        153.22
+      ],
+      "center_xy": [
+        203.44,
+        137.12
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2749,
+      "bbox_xyxy": [
+        193.75,
+        75.58,
+        214.96,
+        103.13
+      ],
+      "center_xy": [
+        204.36,
+        89.35
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2739,
+      "bbox_xyxy": [
+        123.86,
+        130.88,
+        150.48,
+        172.48
+      ],
+      "center_xy": [
+        137.17,
+        151.68
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

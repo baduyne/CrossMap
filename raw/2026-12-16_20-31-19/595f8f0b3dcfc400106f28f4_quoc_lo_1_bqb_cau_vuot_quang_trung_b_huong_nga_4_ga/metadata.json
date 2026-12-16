@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "595f8f0b3dcfc400106f28f4_quoc_lo_1_bqb_cau_vuot_quang_trung_b_huong_nga_4_ga",
+  "camera_id": "595f8f0b3dcfc400106f28f4",
+  "camera_name": "Quốc lộ 1 - BQB Cầu vượt Quang Trung B (hướng Ngã 4 Ga)",
+  "title": "TTH 21.80",
+  "code": "TTH 21.80",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8491120089147,
+  "lng": 106.624749898911,
+  "ptz": false,
+  "angle": "240",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/595f8f0b3dcfc400106f28f4",
+  "video_url": "http://camera.thongtingiaothong.vn/s/595f8f0b3dcfc400106f28f4/index.m3u8",
+  "captured_at": "2026-12-16T20:31:41.131729+07:00",
+  "byte_size": 45743,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 0
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.8138,
+      "bbox_xyxy": [
+        348.94,
+        122.16,
+        399.61,
+        165.62
+      ],
+      "center_xy": [
+        374.27,
+        143.89
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5062,
+      "bbox_xyxy": [
+        42.44,
+        191.21,
+        100.7,
+        232.12
+      ],
+      "center_xy": [
+        71.57,
+        211.67
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2854,
+      "bbox_xyxy": [
+        392.24,
+        195.52,
+        416.67,
+        228.34
+      ],
+      "center_xy": [
+        404.46,
+        211.93
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2672,
+      "bbox_xyxy": [
+        0.0,
+        142.17,
+        27.11,
+        155.22
+      ],
+      "center_xy": [
+        13.55,
+        148.69
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2545,
+      "bbox_xyxy": [
+        471.41,
+        169.32,
+        491.56,
+        204.39
+      ],
+      "center_xy": [
+        481.49,
+        186.85
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

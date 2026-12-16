@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5d8cdb9f766c880017188968_hoang_van_thu_tran_huy_lieu",
+  "camera_id": "5d8cdb9f766c880017188968",
+  "camera_name": "Hoàng Văn Thụ - Trần Huy Liệu",
+  "title": "TTH 162",
+  "code": "TTH 162",
+  "district": "",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7993728992472,
+  "lng": 106.677471399307,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d8cdb9f766c880017188968",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d8cdb9f766c880017188968/index.m3u8",
+  "captured_at": "2026-12-16T21:06:00.900156+07:00",
+  "byte_size": 28041,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4259,
+      "bbox_xyxy": [
+        240.24,
+        229.15,
+        325.48,
+        321.65
+      ],
+      "center_xy": [
+        282.86,
+        275.4
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

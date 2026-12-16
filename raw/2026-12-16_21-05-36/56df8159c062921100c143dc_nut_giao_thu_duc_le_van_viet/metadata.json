@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "56df8159c062921100c143dc_nut_giao_thu_duc_le_van_viet",
+  "camera_id": "56df8159c062921100c143dc",
+  "camera_name": "Nút giao Thủ Đức (Lê Văn Việt)",
+  "title": "TTH 32.1",
+  "code": "TTH 32.1",
+  "district": "Quận 9",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8490751291612,
+  "lng": 106.774283051491,
+  "ptz": true,
+  "angle": "255",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56df8159c062921100c143dc",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=N%C3%BAt%20giao%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%201&mp4",
+  "captured_at": "2026-12-16T21:05:55.673265+07:00",
+  "byte_size": 39440,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3077,
+      "bbox_xyxy": [
+        255.69,
+        133.7,
+        287.01,
+        160.8
+      ],
+      "center_xy": [
+        271.35,
+        147.25
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2928,
+      "bbox_xyxy": [
+        388.39,
+        116.32,
+        416.76,
+        136.79
+      ],
+      "center_xy": [
+        402.57,
+        126.55
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2549,
+      "bbox_xyxy": [
+        311.53,
+        117.74,
+        340.17,
+        147.39
+      ],
+      "center_xy": [
+        325.85,
+        132.56
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

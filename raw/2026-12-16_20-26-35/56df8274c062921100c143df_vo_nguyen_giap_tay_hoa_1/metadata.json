@@ -1,0 +1,126 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56df8274c062921100c143df_vo_nguyen_giap_tay_hoa_1",
+  "camera_id": "56df8274c062921100c143df",
+  "camera_name": "Võ Nguyên Giáp - Tây Hòa 1",
+  "title": "TTH 33.1",
+  "code": "TTH 33.1",
+  "district": "Quận 9",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8264933293527,
+  "lng": 106.761032938957,
+  "ptz": true,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56df8274c062921100c143df",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Xa%20L%E1%BB%99%20H%C3%A0%20N%E1%BB%99i%20-%20T%C3%A2y%20H%C3%B2a%201&mp4",
+  "captured_at": "2026-12-16T20:26:45.906879+07:00",
+  "byte_size": 36808,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 6,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 6,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4586,
+      "bbox_xyxy": [
+        182.4,
+        137.51,
+        207.0,
+        163.24
+      ],
+      "center_xy": [
+        194.7,
+        150.38
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.413,
+      "bbox_xyxy": [
+        251.81,
+        143.01,
+        270.17,
+        165.98
+      ],
+      "center_xy": [
+        260.99,
+        154.5
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4,
+      "bbox_xyxy": [
+        297.84,
+        140.4,
+        312.84,
+        163.12
+      ],
+      "center_xy": [
+        305.34,
+        151.76
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3988,
+      "bbox_xyxy": [
+        226.2,
+        129.28,
+        245.83,
+        152.5
+      ],
+      "center_xy": [
+        236.01,
+        140.89
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3402,
+      "bbox_xyxy": [
+        392.04,
+        120.88,
+        400.63,
+        138.09
+      ],
+      "center_xy": [
+        396.34,
+        129.49
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2869,
+      "bbox_xyxy": [
+        335.38,
+        129.27,
+        350.26,
+        155.86
+      ],
+      "center_xy": [
+        342.82,
+        142.56
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

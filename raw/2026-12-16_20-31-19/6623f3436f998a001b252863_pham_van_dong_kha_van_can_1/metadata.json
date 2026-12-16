@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "6623f3436f998a001b252863_pham_van_dong_kha_van_can_1",
+  "camera_id": "6623f3436f998a001b252863",
+  "camera_name": "Phạm Văn Đồng - Kha Vạn Cân 1",
+  "title": "TTH 297.1",
+  "code": "TTH 297.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8664976715355,
+  "lng": 106.761660575867,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623f3436f998a001b252863",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623f3436f998a001b252863/index.m3u8",
+  "captured_at": "2026-12-16T20:31:41.210654+07:00",
+  "byte_size": 46818,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5732,
+      "bbox_xyxy": [
+        77.46,
+        155.59,
+        128.11,
+        175.79
+      ],
+      "center_xy": [
+        102.78,
+        165.69
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3878,
+      "bbox_xyxy": [
+        362.12,
+        115.65,
+        371.8,
+        135.73
+      ],
+      "center_xy": [
+        366.96,
+        125.69
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3587,
+      "bbox_xyxy": [
+        374.88,
+        113.64,
+        385.62,
+        137.86
+      ],
+      "center_xy": [
+        380.25,
+        125.75
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

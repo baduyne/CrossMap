@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5deb576d1dc17d7c5515ad04_vo_thi_sau_pasteur",
+  "camera_id": "5deb576d1dc17d7c5515ad04",
+  "camera_name": "Võ Thị Sáu - Pasteur",
+  "title": "ITS 3.51",
+  "code": "ITS 3.51",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7860304558102,
+  "lng": 106.690008044243,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad04",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad04/index.m3u8",
+  "captured_at": "2026-12-16T20:26:52.704347+07:00",
+  "byte_size": 37537,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4617,
+      "bbox_xyxy": [
+        342.43,
+        73.09,
+        384.39,
+        101.91
+      ],
+      "center_xy": [
+        363.41,
+        87.5
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3452,
+      "bbox_xyxy": [
+        399.82,
+        38.22,
+        406.03,
+        50.81
+      ],
+      "center_xy": [
+        402.92,
+        44.52
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

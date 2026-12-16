@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "6818901a6dfb4b0018f9058a_tinh_lo_10_cau_tan_tao",
+  "camera_id": "6818901a6dfb4b0018f9058a",
+  "camera_name": "Tỉnh Lộ 10 - cầu Tân Tạo",
+  "title": "TTH 456",
+  "code": "TTH 456",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7601026888897,
+  "lng": 106.574045419693,
+  "ptz": false,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6818901a6dfb4b0018f9058a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6818901a6dfb4b0018f9058a/index.m3u8",
+  "captured_at": "2026-12-16T21:05:49.997455+07:00",
+  "byte_size": 39899,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3387,
+      "bbox_xyxy": [
+        259.09,
+        158.8,
+        267.81,
+        176.55
+      ],
+      "center_xy": [
+        263.45,
+        167.68
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

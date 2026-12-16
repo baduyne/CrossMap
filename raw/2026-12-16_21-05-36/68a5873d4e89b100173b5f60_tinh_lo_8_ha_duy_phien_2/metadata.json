@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "68a5873d4e89b100173b5f60_tinh_lo_8_ha_duy_phien_2",
+  "camera_id": "68a5873d4e89b100173b5f60",
+  "camera_name": "Tỉnh Lộ 8 - Hà Duy Phiên (2)",
+  "title": "TTH 459.2",
+  "code": "TTH 459.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.973507767433,
+  "lng": 106.639952659607,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68a5873d4e89b100173b5f60",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68a5873d4e89b100173b5f60/index.m3u8",
+  "captured_at": "2026-12-16T21:06:00.537292+07:00",
+  "byte_size": 50640,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.449,
+      "bbox_xyxy": [
+        267.37,
+        98.11,
+        281.19,
+        120.65
+      ],
+      "center_xy": [
+        274.28,
+        109.38
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3053,
+      "bbox_xyxy": [
+        426.27,
+        122.19,
+        439.63,
+        152.51
+      ],
+      "center_xy": [
+        432.95,
+        137.35
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2738,
+      "bbox_xyxy": [
+        332.15,
+        46.94,
+        342.08,
+        64.38
+      ],
+      "center_xy": [
+        337.12,
+        55.66
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

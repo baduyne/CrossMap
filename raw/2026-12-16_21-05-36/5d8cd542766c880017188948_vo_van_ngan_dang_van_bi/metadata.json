@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5d8cd542766c880017188948_vo_van_ngan_dang_van_bi",
+  "camera_id": "5d8cd542766c880017188948",
+  "camera_name": "Võ Văn Ngân - Đặng Văn Bi",
+  "title": "TTH 146",
+  "code": "TTH 146",
+  "district": "",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8511456568495,
+  "lng": 106.757980585098,
+  "ptz": false,
+  "angle": "150",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d8cd542766c880017188948",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d8cd542766c880017188948/index.m3u8",
+  "captured_at": "2026-12-16T21:05:47.795337+07:00",
+  "byte_size": 39372,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.577,
+      "bbox_xyxy": [
+        0.37,
+        346.58,
+        59.55,
+        427.91
+      ],
+      "center_xy": [
+        29.96,
+        387.25
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3665,
+      "bbox_xyxy": [
+        555.66,
+        199.55,
+        620.8,
+        259.94
+      ],
+      "center_xy": [
+        588.23,
+        229.75
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

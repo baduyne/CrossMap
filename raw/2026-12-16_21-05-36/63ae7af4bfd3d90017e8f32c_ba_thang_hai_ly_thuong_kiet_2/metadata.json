@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "63ae7af4bfd3d90017e8f32c_ba_thang_hai_ly_thuong_kiet_2",
+  "camera_id": "63ae7af4bfd3d90017e8f32c",
+  "camera_name": "Ba Tháng Hai - Lý Thường Kiệt 2",
+  "title": "TTH 200.2",
+  "code": "TTH 200.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7636125538021,
+  "lng": 106.659564971924,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63ae7af4bfd3d90017e8f32c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63ae7af4bfd3d90017e8f32c/index.m3u8",
+  "captured_at": "2026-12-16T21:05:59.604752+07:00",
+  "byte_size": 49703,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.51,
+      "bbox_xyxy": [
+        62.17,
+        214.01,
+        82.05,
+        258.47
+      ],
+      "center_xy": [
+        72.11,
+        236.24
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

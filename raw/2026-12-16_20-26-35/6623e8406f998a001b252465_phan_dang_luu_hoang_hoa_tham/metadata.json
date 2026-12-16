@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6623e8406f998a001b252465_phan_dang_luu_hoang_hoa_tham",
+  "camera_id": "6623e8406f998a001b252465",
+  "camera_name": "Phan Đăng Lưu - Hoàng Hoa Thám",
+  "title": "TTH 271",
+  "code": "TTH 271",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8031773894881,
+  "lng": 106.692352294922,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623e8406f998a001b252465",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623e8406f998a001b252465/index.m3u8",
+  "captured_at": "2026-12-16T20:26:43.352909+07:00",
+  "byte_size": 39642,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3049,
+      "bbox_xyxy": [
+        126.82,
+        102.92,
+        136.28,
+        124.22
+      ],
+      "center_xy": [
+        131.55,
+        113.57
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2679,
+      "bbox_xyxy": [
+        147.33,
+        41.4,
+        164.68,
+        58.2
+      ],
+      "center_xy": [
+        156.0,
+        49.8
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2625,
+      "bbox_xyxy": [
+        306.74,
+        97.66,
+        321.25,
+        118.88
+      ],
+      "center_xy": [
+        314.0,
+        108.27
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

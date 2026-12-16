@@ -1,0 +1,201 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662b80051afb9c00172dcaf6_nguyen_trai_nguyen_cu_trinh",
+  "camera_id": "662b80051afb9c00172dcaf6",
+  "camera_name": "Nguyễn Trãi - Nguyễn Cư Trinh",
+  "title": "TTH 380",
+  "code": "TTH 380",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7625269242757,
+  "lng": 106.686580181122,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b80051afb9c00172dcaf6",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b80051afb9c00172dcaf6/index.m3u8",
+  "captured_at": "2026-12-16T20:26:41.961955+07:00",
+  "byte_size": 51095,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 8,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 11,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7864,
+      "bbox_xyxy": [
+        322.53,
+        127.51,
+        369.21,
+        174.15
+      ],
+      "center_xy": [
+        345.87,
+        150.83
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7614,
+      "bbox_xyxy": [
+        16.25,
+        70.59,
+        50.91,
+        96.14
+      ],
+      "center_xy": [
+        33.58,
+        83.37
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6537,
+      "bbox_xyxy": [
+        255.5,
+        249.02,
+        342.43,
+        287.85
+      ],
+      "center_xy": [
+        298.97,
+        268.44
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.555,
+      "bbox_xyxy": [
+        397.84,
+        234.63,
+        425.86,
+        287.8
+      ],
+      "center_xy": [
+        411.85,
+        261.22
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5362,
+      "bbox_xyxy": [
+        323.78,
+        63.06,
+        347.31,
+        84.49
+      ],
+      "center_xy": [
+        335.54,
+        73.78
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3847,
+      "bbox_xyxy": [
+        335.87,
+        93.06,
+        369.05,
+        117.69
+      ],
+      "center_xy": [
+        352.46,
+        105.38
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.35,
+      "bbox_xyxy": [
+        364.23,
+        65.06,
+        393.87,
+        85.56
+      ],
+      "center_xy": [
+        379.05,
+        75.31
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2803,
+      "bbox_xyxy": [
+        42.9,
+        95.94,
+        104.04,
+        117.66
+      ],
+      "center_xy": [
+        73.47,
+        106.8
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2756,
+      "bbox_xyxy": [
+        363.69,
+        188.56,
+        388.53,
+        224.25
+      ],
+      "center_xy": [
+        376.11,
+        206.41
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2755,
+      "bbox_xyxy": [
+        95.78,
+        85.59,
+        130.12,
+        101.17
+      ],
+      "center_xy": [
+        112.95,
+        93.38
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2562,
+      "bbox_xyxy": [
+        15.7,
+        115.77,
+        30.46,
+        144.52
+      ],
+      "center_xy": [
+        23.08,
+        130.15
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

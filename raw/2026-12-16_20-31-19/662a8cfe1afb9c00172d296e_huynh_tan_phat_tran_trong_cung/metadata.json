@@ -1,0 +1,126 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "662a8cfe1afb9c00172d296e_huynh_tan_phat_tran_trong_cung",
+  "camera_id": "662a8cfe1afb9c00172d296e",
+  "camera_name": "Huỳnh Tấn Phát - Trần Trọng Cung",
+  "title": "TTH 321",
+  "code": "TTH 321",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7433433113335,
+  "lng": 106.729581356049,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a8cfe1afb9c00172d296e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662a8cfe1afb9c00172d296e/index.m3u8",
+  "captured_at": "2026-12-16T20:31:39.283113+07:00",
+  "byte_size": 46677,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 4,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 6,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5148,
+      "bbox_xyxy": [
+        419.39,
+        172.57,
+        431.33,
+        206.34
+      ],
+      "center_xy": [
+        425.36,
+        189.45
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5085,
+      "bbox_xyxy": [
+        169.03,
+        72.13,
+        185.73,
+        84.16
+      ],
+      "center_xy": [
+        177.38,
+        78.14
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.467,
+      "bbox_xyxy": [
+        139.68,
+        79.4,
+        172.81,
+        104.09
+      ],
+      "center_xy": [
+        156.25,
+        91.75
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4234,
+      "bbox_xyxy": [
+        240.31,
+        118.98,
+        253.88,
+        140.98
+      ],
+      "center_xy": [
+        247.09,
+        129.98
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4144,
+      "bbox_xyxy": [
+        120.69,
+        127.22,
+        130.5,
+        148.07
+      ],
+      "center_xy": [
+        125.59,
+        137.64
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.39,
+      "bbox_xyxy": [
+        394.25,
+        167.43,
+        411.25,
+        194.25
+      ],
+      "center_xy": [
+        402.75,
+        180.84
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

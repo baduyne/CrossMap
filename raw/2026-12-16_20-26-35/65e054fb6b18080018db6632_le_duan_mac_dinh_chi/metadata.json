@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "65e054fb6b18080018db6632_le_duan_mac_dinh_chi",
+  "camera_id": "65e054fb6b18080018db6632",
+  "camera_name": "Lê Duẩn - Mạc Đĩnh Chi",
+  "title": "TTH 250",
+  "code": "TTH 250",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7832164525575,
+  "lng": 106.701187491417,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/65e054fb6b18080018db6632",
+  "video_url": "http://camera.thongtingiaothong.vn/s/65e054fb6b18080018db6632/index.m3u8",
+  "captured_at": "2026-12-16T20:26:40.667620+07:00",
+  "byte_size": 46435,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5295,
+      "bbox_xyxy": [
+        287.32,
+        181.67,
+        309.86,
+        225.56
+      ],
+      "center_xy": [
+        298.59,
+        203.62
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2571,
+      "bbox_xyxy": [
+        20.61,
+        68.99,
+        41.41,
+        85.88
+      ],
+      "center_xy": [
+        31.01,
+        77.44
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

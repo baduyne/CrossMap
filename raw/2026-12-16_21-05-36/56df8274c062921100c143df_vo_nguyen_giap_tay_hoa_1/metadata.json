@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "56df8274c062921100c143df_vo_nguyen_giap_tay_hoa_1",
+  "camera_id": "56df8274c062921100c143df",
+  "camera_name": "Võ Nguyên Giáp - Tây Hòa 1",
+  "title": "TTH 33.1",
+  "code": "TTH 33.1",
+  "district": "Quận 9",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8264933293527,
+  "lng": 106.761032938957,
+  "ptz": true,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56df8274c062921100c143df",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Xa%20L%E1%BB%99%20H%C3%A0%20N%E1%BB%99i%20-%20T%C3%A2y%20H%C3%B2a%201&mp4",
+  "captured_at": "2026-12-16T21:05:50.605621+07:00",
+  "byte_size": 44033,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 1,
+    "truck": 3
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.8027,
+      "bbox_xyxy": [
+        139.98,
+        109.35,
+        388.21,
+        206.66
+      ],
+      "center_xy": [
+        264.09,
+        158.0
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.6105,
+      "bbox_xyxy": [
+        0.28,
+        178.66,
+        245.45,
+        283.65
+      ],
+      "center_xy": [
+        122.86,
+        231.15
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4336,
+      "bbox_xyxy": [
+        0.0,
+        146.97,
+        20.07,
+        173.47
+      ],
+      "center_xy": [
+        10.04,
+        160.22
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3126,
+      "bbox_xyxy": [
+        381.81,
+        97.45,
+        481.25,
+        131.4
+      ],
+      "center_xy": [
+        431.53,
+        114.43
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.2923,
+      "bbox_xyxy": [
+        381.23,
+        98.62,
+        482.32,
+        130.7
+      ],
+      "center_xy": [
+        431.77,
+        114.66
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

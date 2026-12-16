@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5822b5ededeb6c0012a2d66a_mai_chi_tho_nguyen_co_thach_1",
+  "camera_id": "5822b5ededeb6c0012a2d66a",
+  "camera_name": "Mai Chí Thọ - Nguyễn Cơ Thạch 1",
+  "title": "TTH 5.1",
+  "code": "TTH 5.1",
+  "district": "Quận 2",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.7732144077704,
+  "lng": 106.722586154938,
+  "ptz": false,
+  "angle": "45",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5822b5ededeb6c0012a2d66a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5822b5ededeb6c0012a2d66a/index.m3u8",
+  "captured_at": "2026-12-16T20:31:30.705896+07:00",
+  "byte_size": 34697,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4051,
+      "bbox_xyxy": [
+        70.52,
+        58.04,
+        117.38,
+        73.74
+      ],
+      "center_xy": [
+        93.95,
+        65.89
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

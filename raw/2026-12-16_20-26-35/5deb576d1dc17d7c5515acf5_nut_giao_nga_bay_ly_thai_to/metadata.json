@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5deb576d1dc17d7c5515acf5_nut_giao_nga_bay_ly_thai_to",
+  "camera_id": "5deb576d1dc17d7c5515acf5",
+  "camera_name": "Nút giao Ngã bảy Lý Thái Tổ",
+  "title": "ITS 1.3-2",
+  "code": "ITS 1.3-2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.767428,
+  "lng": 106.674596,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515acf5",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515acf5/index.m3u8",
+  "captured_at": "2026-12-16T20:26:54.168962+07:00",
+  "byte_size": 47605,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5748,
+      "bbox_xyxy": [
+        112.56,
+        86.84,
+        144.74,
+        108.49
+      ],
+      "center_xy": [
+        128.65,
+        97.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4406,
+      "bbox_xyxy": [
+        344.22,
+        114.38,
+        400.52,
+        145.52
+      ],
+      "center_xy": [
+        372.37,
+        129.95
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3756,
+      "bbox_xyxy": [
+        232.89,
+        89.96,
+        257.76,
+        106.77
+      ],
+      "center_xy": [
+        245.32,
+        98.36
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3331,
+      "bbox_xyxy": [
+        449.6,
+        183.59,
+        503.98,
+        214.91
+      ],
+      "center_xy": [
+        476.79,
+        199.25
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2567,
+      "bbox_xyxy": [
+        395.51,
+        138.99,
+        430.87,
+        165.92
+      ],
+      "center_xy": [
+        413.19,
+        152.45
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "595f8f0b3dcfc400106f28f4_quoc_lo_1_bqb_cau_vuot_quang_trung_b_huong_nga_4_ga",
+  "camera_id": "595f8f0b3dcfc400106f28f4",
+  "camera_name": "Quốc lộ 1 - BQB Cầu vượt Quang Trung B (hướng Ngã 4 Ga)",
+  "title": "TTH 21.80",
+  "code": "TTH 21.80",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8491120089147,
+  "lng": 106.624749898911,
+  "ptz": false,
+  "angle": "240",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/595f8f0b3dcfc400106f28f4",
+  "video_url": "http://camera.thongtingiaothong.vn/s/595f8f0b3dcfc400106f28f4/index.m3u8",
+  "captured_at": "2026-12-16T21:05:51.481029+07:00",
+  "byte_size": 43287,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.546,
+      "bbox_xyxy": [
+        348.74,
+        154.55,
+        360.9,
+        178.18
+      ],
+      "center_xy": [
+        354.82,
+        166.37
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3948,
+      "bbox_xyxy": [
+        374.49,
+        158.02,
+        387.83,
+        180.06
+      ],
+      "center_xy": [
+        381.16,
+        169.04
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3934,
+      "bbox_xyxy": [
+        471.02,
+        167.36,
+        490.65,
+        203.69
+      ],
+      "center_xy": [
+        480.83,
+        185.53
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

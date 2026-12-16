@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "681885ff6dfb4b0018f8f1ee_tran_dai_nghia_kenh_a",
+  "camera_id": "681885ff6dfb4b0018f8f1ee",
+  "camera_name": "Trần Đại Nghĩa - Kênh A",
+  "title": "TTH 430",
+  "code": "TTH 430",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7541368788109,
+  "lng": 106.519575119019,
+  "ptz": false,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/681885ff6dfb4b0018f8f1ee",
+  "video_url": "http://camera.thongtingiaothong.vn/s/681885ff6dfb4b0018f8f1ee/index.m3u8",
+  "captured_at": "2026-12-16T21:05:44.510818+07:00",
+  "byte_size": 30211,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4774,
+      "bbox_xyxy": [
+        215.05,
+        126.66,
+        237.6,
+        160.67
+      ],
+      "center_xy": [
+        226.32,
+        143.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2918,
+      "bbox_xyxy": [
+        480.94,
+        59.65,
+        500.08,
+        78.4
+      ],
+      "center_xy": [
+        490.51,
+        69.03
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

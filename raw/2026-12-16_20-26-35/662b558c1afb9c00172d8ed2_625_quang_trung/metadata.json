@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662b558c1afb9c00172d8ed2_625_quang_trung",
+  "camera_id": "662b558c1afb9c00172d8ed2",
+  "camera_name": "625 Quang Trung",
+  "title": "TTH 354",
+  "code": "TTH 354",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8351289878163,
+  "lng": 106.663491725922,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b558c1afb9c00172d8ed2",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b558c1afb9c00172d8ed2/index.m3u8",
+  "captured_at": "2026-12-16T20:26:41.037669+07:00",
+  "byte_size": 41364,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.801,
+      "bbox_xyxy": [
+        245.08,
+        121.33,
+        304.22,
+        172.42
+      ],
+      "center_xy": [
+        274.65,
+        146.88
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3891,
+      "bbox_xyxy": [
+        346.39,
+        99.35,
+        400.74,
+        154.59
+      ],
+      "center_xy": [
+        373.56,
+        126.97
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3601,
+      "bbox_xyxy": [
+        346.09,
+        99.59,
+        401.08,
+        155.13
+      ],
+      "center_xy": [
+        373.58,
+        127.36
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2729,
+      "bbox_xyxy": [
+        447.34,
+        103.17,
+        477.12,
+        133.71
+      ],
+      "center_xy": [
+        462.23,
+        118.44
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

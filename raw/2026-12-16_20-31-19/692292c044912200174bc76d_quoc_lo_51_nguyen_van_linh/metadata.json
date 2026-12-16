@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "692292c044912200174bc76d_quoc_lo_51_nguyen_van_linh",
+  "camera_id": "692292c044912200174bc76d",
+  "camera_name": "Quốc Lộ 51 - Nguyễn Văn Linh",
+  "title": "BR 05",
+  "code": "BR 05",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.5993642352589,
+  "lng": 107.054386138916,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/692292c044912200174bc76d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/692292c044912200174bc76d/index.m3u8",
+  "captured_at": "2026-12-16T20:31:51.268381+07:00",
+  "byte_size": 29431,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.543,
+      "bbox_xyxy": [
+        177.28,
+        120.1,
+        206.74,
+        143.71
+      ],
+      "center_xy": [
+        192.01,
+        131.91
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4581,
+      "bbox_xyxy": [
+        191.89,
+        169.65,
+        241.3,
+        235.29
+      ],
+      "center_xy": [
+        216.59,
+        202.47
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.292,
+      "bbox_xyxy": [
+        217.65,
+        93.67,
+        248.34,
+        121.79
+      ],
+      "center_xy": [
+        233.0,
+        107.73
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

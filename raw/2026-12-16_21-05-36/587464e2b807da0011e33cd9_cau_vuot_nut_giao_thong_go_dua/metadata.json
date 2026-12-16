@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "587464e2b807da0011e33cd9_cau_vuot_nut_giao_thong_go_dua",
+  "camera_id": "587464e2b807da0011e33cd9",
+  "camera_name": "Cầu vượt nút giao thông Gò Dưa",
+  "title": "TTH 21.11",
+  "code": "TTH 21.11",
+  "district": "Quận Thủ Đức",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8699588780888,
+  "lng": 106.733132600784,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/587464e2b807da0011e33cd9",
+  "video_url": "http://camera.thongtingiaothong.vn/s/587464e2b807da0011e33cd9/index.m3u8",
+  "captured_at": "2026-12-16T21:05:53.130958+07:00",
+  "byte_size": 33405,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4142,
+      "bbox_xyxy": [
+        294.42,
+        93.58,
+        313.02,
+        107.85
+      ],
+      "center_xy": [
+        303.72,
+        100.72
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2938,
+      "bbox_xyxy": [
+        128.49,
+        114.04,
+        155.24,
+        141.34
+      ],
+      "center_xy": [
+        141.87,
+        127.69
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

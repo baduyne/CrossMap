@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "63b66035bfd3d90017eaa48e_no_trang_long_nguyen_huy_luong_benh_vien_ung_buou",
+  "camera_id": "63b66035bfd3d90017eaa48e",
+  "camera_name": "Nơ Trang Long - Nguyễn Huy Lượng (Bệnh viện Ung Bướu)",
+  "title": "TTH 239",
+  "code": "TTH 239",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8053483512381,
+  "lng": 106.695023775101,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b66035bfd3d90017eaa48e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b66035bfd3d90017eaa48e/index.m3u8",
+  "captured_at": "2026-12-16T20:26:52.556022+07:00",
+  "byte_size": 30892,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.688,
+      "bbox_xyxy": [
+        132.75,
+        127.92,
+        170.74,
+        160.98
+      ],
+      "center_xy": [
+        151.75,
+        144.45
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.4315,
+      "bbox_xyxy": [
+        244.21,
+        76.88,
+        265.28,
+        110.45
+      ],
+      "center_xy": [
+        254.75,
+        93.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3668,
+      "bbox_xyxy": [
+        440.19,
+        159.64,
+        511.92,
+        212.4
+      ],
+      "center_xy": [
+        476.06,
+        186.02
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3051,
+      "bbox_xyxy": [
+        146.11,
+        116.47,
+        159.44,
+        136.85
+      ],
+      "center_xy": [
+        152.78,
+        126.66
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

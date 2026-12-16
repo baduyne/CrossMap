@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5a8278f35058170011f6eaed_nguyen_van_linh_pham_hung_1",
+  "camera_id": "5a8278f35058170011f6eaed",
+  "camera_name": "Nguyễn Văn Linh - Phạm Hùng 1",
+  "title": "TTH 122.1",
+  "code": "TTH 122.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7284488196731,
+  "lng": 106.677117347717,
+  "ptz": false,
+  "angle": "105",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a8278f35058170011f6eaed",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a8278f35058170011f6eaed/index.m3u8",
+  "captured_at": "2026-12-16T21:05:58.134088+07:00",
+  "byte_size": 31501,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.31,
+      "bbox_xyxy": [
+        240.05,
+        94.15,
+        283.78,
+        125.8
+      ],
+      "center_xy": [
+        261.91,
+        109.97
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

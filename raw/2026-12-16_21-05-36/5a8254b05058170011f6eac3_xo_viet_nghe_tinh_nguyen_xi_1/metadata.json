@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5a8254b05058170011f6eac3_xo_viet_nghe_tinh_nguyen_xi_1",
+  "camera_id": "5a8254b05058170011f6eac3",
+  "camera_name": "Xô Viết Nghệ Tĩnh - Nguyễn Xí 1",
+  "title": "TTH 108.1",
+  "code": "TTH 108.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.809674419948,
+  "lng": 106.712254285812,
+  "ptz": false,
+  "angle": "15",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a8254b05058170011f6eac3",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a8254b05058170011f6eac3/index.m3u8",
+  "captured_at": "2026-12-16T21:05:53.935190+07:00",
+  "byte_size": 35832,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.256,
+      "bbox_xyxy": [
+        151.81,
+        206.71,
+        216.08,
+        283.59
+      ],
+      "center_xy": [
+        183.94,
+        245.15
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

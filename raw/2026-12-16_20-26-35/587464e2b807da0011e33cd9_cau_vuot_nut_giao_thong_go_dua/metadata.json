@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "587464e2b807da0011e33cd9_cau_vuot_nut_giao_thong_go_dua",
+  "camera_id": "587464e2b807da0011e33cd9",
+  "camera_name": "Cầu vượt nút giao thông Gò Dưa",
+  "title": "TTH 21.11",
+  "code": "TTH 21.11",
+  "district": "Quận Thủ Đức",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8699588780888,
+  "lng": 106.733132600784,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/587464e2b807da0011e33cd9",
+  "video_url": "http://camera.thongtingiaothong.vn/s/587464e2b807da0011e33cd9/index.m3u8",
+  "captured_at": "2026-12-16T20:26:48.244570+07:00",
+  "byte_size": 33277,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4621,
+      "bbox_xyxy": [
+        300.71,
+        87.22,
+        315.5,
+        97.93
+      ],
+      "center_xy": [
+        308.11,
+        92.58
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2814,
+      "bbox_xyxy": [
+        123.97,
+        134.42,
+        210.45,
+        222.91
+      ],
+      "center_xy": [
+        167.21,
+        178.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2719,
+      "bbox_xyxy": [
+        318.42,
+        68.64,
+        333.49,
+        80.46
+      ],
+      "center_xy": [
+        325.96,
+        74.55
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2618,
+      "bbox_xyxy": [
+        431.0,
+        187.12,
+        463.63,
+        211.32
+      ],
+      "center_xy": [
+        447.31,
+        199.22
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56de42f611f398ec0c48127d_mai_chi_tho_vo_nguyen_giap_cat_lai_cau_a",
+  "camera_id": "56de42f611f398ec0c48127d",
+  "camera_name": "Mai Chí Thọ - Võ Nguyên Giáp (Cát Lái cầu A)",
+  "title": "TTH 1.1",
+  "code": "TTH 1.1",
+  "district": "Quận 2",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8049847689326,
+  "lng": 106.752707362175,
+  "ptz": false,
+  "angle": "45",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56de42f611f398ec0c48127d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/56de42f611f398ec0c48127d/index.m3u8",
+  "captured_at": "2026-12-16T20:26:52.295254+07:00",
+  "byte_size": 44090,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.422,
+      "bbox_xyxy": [
+        99.22,
+        72.22,
+        114.63,
+        79.9
+      ],
+      "center_xy": [
+        106.92,
+        76.06
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

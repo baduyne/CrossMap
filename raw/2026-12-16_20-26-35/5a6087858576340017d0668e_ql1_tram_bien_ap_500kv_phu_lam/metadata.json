@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5a6087858576340017d0668e_ql1_tram_bien_ap_500kv_phu_lam",
+  "camera_id": "5a6087858576340017d0668e",
+  "camera_name": "QL1-Trạm Biến Áp 500Kv Phú Lâm",
+  "title": "IDICO-QL1 32",
+  "code": "IDICO-QL1 32",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7414565055181,
+  "lng": 106.598871946335,
+  "ptz": false,
+  "angle": "150",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a6087858576340017d0668e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a6087858576340017d0668e/index.m3u8",
+  "captured_at": "2026-12-16T20:26:48.198172+07:00",
+  "byte_size": 35386,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6071,
+      "bbox_xyxy": [
+        39.44,
+        111.23,
+        47.2,
+        132.25
+      ],
+      "center_xy": [
+        43.32,
+        121.74
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3204,
+      "bbox_xyxy": [
+        403.92,
+        81.13,
+        412.76,
+        94.07
+      ],
+      "center_xy": [
+        408.34,
+        87.6
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2836,
+      "bbox_xyxy": [
+        382.14,
+        77.38,
+        390.06,
+        90.55
+      ],
+      "center_xy": [
+        386.1,
+        83.97
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

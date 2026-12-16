@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5822adbbedeb6c0012a2d65f_vo_van_kiet_cau_chu_y_1",
+  "camera_id": "5822adbbedeb6c0012a2d65f",
+  "camera_name": "Võ Văn Kiệt - Cầu Chữ Y 1",
+  "title": "TTH 10.1",
+  "code": "TTH 10.1",
+  "district": "Quận 5",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.7519444666594,
+  "lng": 106.68367266655,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5822adbbedeb6c0012a2d65f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5822adbbedeb6c0012a2d65f/index.m3u8",
+  "captured_at": "2026-12-16T21:05:43.998537+07:00",
+  "byte_size": 48301,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4085,
+      "bbox_xyxy": [
+        5.32,
+        109.53,
+        95.47,
+        157.1
+      ],
+      "center_xy": [
+        50.39,
+        133.31
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2899,
+      "bbox_xyxy": [
+        206.01,
+        94.65,
+        218.18,
+        108.18
+      ],
+      "center_xy": [
+        212.09,
+        101.42
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2659,
+      "bbox_xyxy": [
+        51.09,
+        133.97,
+        81.28,
+        150.39
+      ],
+      "center_xy": [
+        66.19,
+        142.18
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2532,
+      "bbox_xyxy": [
+        298.9,
+        83.92,
+        307.38,
+        90.9
+      ],
+      "center_xy": [
+        303.14,
+        87.41
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

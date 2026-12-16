@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "58746314b807da0011e33cce_quoc_lo_1_cau_vuot_linh_xuan",
+  "camera_id": "58746314b807da0011e33cce",
+  "camera_name": "Quốc lộ 1 - Cầu vượt Linh Xuân",
+  "title": "TTH 21.6",
+  "code": "TTH 21.6",
+  "district": "Quận Thủ Đức",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8733304866588,
+  "lng": 106.765040159225,
+  "ptz": false,
+  "angle": "105",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58746314b807da0011e33cce",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58746314b807da0011e33cce/index.m3u8",
+  "captured_at": "2026-12-16T20:26:53.598386+07:00",
+  "byte_size": 67777,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3381,
+      "bbox_xyxy": [
+        266.15,
+        39.35,
+        277.95,
+        51.39
+      ],
+      "center_xy": [
+        272.05,
+        45.37
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

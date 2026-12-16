@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "662a8b9e1afb9c00172d284d_duong_dan_cao_toc_thanh_pho_ho_chi_minh_trung_luong_tan_tuc",
+  "camera_id": "662a8b9e1afb9c00172d284d",
+  "camera_name": "đường dẫn cao tốc Thành Phố Hồ Chí Minh - Trung Lương - Tân Túc 1",
+  "title": "TTH 317.1",
+  "code": "TTH 317.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6882837981823,
+  "lng": 106.585782766342,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a8b9e1afb9c00172d284d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662a8b9e1afb9c00172d284d/index.m3u8",
+  "captured_at": "2026-12-16T21:05:49.572423+07:00",
+  "byte_size": 32327,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2802,
+      "bbox_xyxy": [
+        386.65,
+        105.12,
+        396.96,
+        115.04
+      ],
+      "center_xy": [
+        391.8,
+        110.08
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2761,
+      "bbox_xyxy": [
+        181.82,
+        91.25,
+        195.15,
+        101.87
+      ],
+      "center_xy": [
+        188.49,
+        96.56
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

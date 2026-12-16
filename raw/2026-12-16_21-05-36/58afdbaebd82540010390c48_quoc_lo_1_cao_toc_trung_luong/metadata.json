@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "58afdbaebd82540010390c48_quoc_lo_1_cao_toc_trung_luong",
+  "camera_id": "58afdbaebd82540010390c48",
+  "camera_name": "Quốc lộ 1 - Cao tốc Trung Lương",
+  "title": "TTH 21.42",
+  "code": "TTH 21.42",
+  "district": "Huyện Bình Chánh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.689411864849,
+  "lng": 106.592531204224,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58afdbaebd82540010390c48",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58afdbaebd82540010390c48/index.m3u8",
+  "captured_at": "2026-12-16T21:05:53.192523+07:00",
+  "byte_size": 41223,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.7518,
+      "bbox_xyxy": [
+        235.37,
+        58.59,
+        478.44,
+        249.75
+      ],
+      "center_xy": [
+        356.9,
+        154.17
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2684,
+      "bbox_xyxy": [
+        492.49,
+        241.2,
+        511.81,
+        287.61
+      ],
+      "center_xy": [
+        502.15,
+        264.4
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "585b2baec3f96200127dc508_nguyen_van_linh_huynh_tan_phat_2",
+  "camera_id": "585b2baec3f96200127dc508",
+  "camera_name": "Nguyễn Văn Linh - Huỳnh Tấn Phát 2",
+  "title": "TTH 37.4",
+  "code": "TTH 37.4",
+  "district": "Quận 7",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7525452734972,
+  "lng": 106.728331446648,
+  "ptz": false,
+  "angle": "285",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/585b2baec3f96200127dc508",
+  "video_url": "http://camera.thongtingiaothong.vn/s/585b2baec3f96200127dc508/index.m3u8",
+  "captured_at": "2026-12-16T20:26:41.902376+07:00",
+  "byte_size": 41305,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.6838,
+      "bbox_xyxy": [
+        375.61,
+        154.97,
+        511.64,
+        287.05
+      ],
+      "center_xy": [
+        443.62,
+        221.01
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4995,
+      "bbox_xyxy": [
+        228.63,
+        99.02,
+        427.97,
+        284.47
+      ],
+      "center_xy": [
+        328.3,
+        191.75
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4129,
+      "bbox_xyxy": [
+        12.65,
+        99.55,
+        38.8,
+        125.44
+      ],
+      "center_xy": [
+        25.72,
+        112.5
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3625,
+      "bbox_xyxy": [
+        30.6,
+        113.46,
+        73.97,
+        146.06
+      ],
+      "center_xy": [
+        52.28,
+        129.76
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2722,
+      "bbox_xyxy": [
+        272.02,
+        94.5,
+        296.41,
+        107.24
+      ],
+      "center_xy": [
+        284.22,
+        100.87
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

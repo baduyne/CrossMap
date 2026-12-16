@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5a82602c5058170011f6ead9_vinh_loc_nguyen_thi_tu_1",
+  "camera_id": "5a82602c5058170011f6ead9",
+  "camera_name": "Vĩnh Lộc - Nguyễn Thị Tú 1",
+  "title": "TTH 119.1",
+  "code": "TTH 119.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8135788937036,
+  "lng": 106.579173803329,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a82602c5058170011f6ead9",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a82602c5058170011f6ead9/index.m3u8",
+  "captured_at": "2026-12-16T20:26:44.625278+07:00",
+  "byte_size": 46369,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5303,
+      "bbox_xyxy": [
+        196.69,
+        126.74,
+        207.44,
+        152.57
+      ],
+      "center_xy": [
+        202.06,
+        139.66
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4135,
+      "bbox_xyxy": [
+        423.3,
+        161.36,
+        437.17,
+        201.83
+      ],
+      "center_xy": [
+        430.24,
+        181.6
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3175,
+      "bbox_xyxy": [
+        218.79,
+        79.6,
+        257.26,
+        95.4
+      ],
+      "center_xy": [
+        238.02,
+        87.5
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2991,
+      "bbox_xyxy": [
+        130.63,
+        142.02,
+        143.36,
+        171.87
+      ],
+      "center_xy": [
+        137.0,
+        156.94
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

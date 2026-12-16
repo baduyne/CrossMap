@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5a6065c58576340017d06615_to_ngoc_van_tx25",
+  "camera_id": "5a6065c58576340017d06615",
+  "camera_name": "Tô Ngọc Vân - TX25",
+  "title": "TTH 21.84",
+  "code": "TTH 21.84",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8797100979598,
+  "lng": 106.677986383438,
+  "ptz": false,
+  "angle": "210",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a6065c58576340017d06615",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a6065c58576340017d06615/index.m3u8",
+  "captured_at": "2026-12-16T21:05:37.937127+07:00",
+  "byte_size": 42487,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.668,
+      "bbox_xyxy": [
+        318.77,
+        245.08,
+        511.72,
+        286.78
+      ],
+      "center_xy": [
+        415.25,
+        265.93
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.491,
+      "bbox_xyxy": [
+        286.83,
+        124.65,
+        301.64,
+        152.58
+      ],
+      "center_xy": [
+        294.24,
+        138.62
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3084,
+      "bbox_xyxy": [
+        187.03,
+        105.02,
+        197.57,
+        129.61
+      ],
+      "center_xy": [
+        192.3,
+        117.31
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

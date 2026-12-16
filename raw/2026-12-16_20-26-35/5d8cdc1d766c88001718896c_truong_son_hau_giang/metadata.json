@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5d8cdc1d766c88001718896c_truong_son_hau_giang",
+  "camera_id": "5d8cdc1d766c88001718896c",
+  "camera_name": "Trường Sơn - Hậu Giang",
+  "title": "TTH 164",
+  "code": "TTH 164",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8076721060064,
+  "lng": 106.664478778839,
+  "ptz": false,
+  "angle": "15",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d8cdc1d766c88001718896c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d8cdc1d766c88001718896c/index.m3u8",
+  "captured_at": "2026-12-16T20:26:53.372644+07:00",
+  "byte_size": 36467,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5946,
+      "bbox_xyxy": [
+        105.09,
+        100.87,
+        131.56,
+        120.35
+      ],
+      "center_xy": [
+        118.33,
+        110.61
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4587,
+      "bbox_xyxy": [
+        196.53,
+        206.75,
+        218.61,
+        252.05
+      ],
+      "center_xy": [
+        207.57,
+        229.4
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3569,
+      "bbox_xyxy": [
+        195.52,
+        227.52,
+        219.26,
+        266.06
+      ],
+      "center_xy": [
+        207.39,
+        246.79
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "589b3ceeb3bf7600110283c3_ql_22_nguyen_van_bua_1",
+  "camera_id": "589b3ceeb3bf7600110283c3",
+  "camera_name": "QL 22 - Nguyễn Văn Bứa 1",
+  "title": "TTH 47.3",
+  "code": "TTH 47.3",
+  "district": "Huyện Hóc Môn",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8837348196645,
+  "lng": 106.587172150612,
+  "ptz": false,
+  "angle": "315",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/589b3ceeb3bf7600110283c3",
+  "video_url": "http://camera.thongtingiaothong.vn/s/589b3ceeb3bf7600110283c3/index.m3u8",
+  "captured_at": "2026-12-16T20:26:49.365369+07:00",
+  "byte_size": 30980,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2504,
+      "bbox_xyxy": [
+        80.2,
+        120.66,
+        102.62,
+        144.17
+      ],
+      "center_xy": [
+        91.41,
+        132.41
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

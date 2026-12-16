@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "6792f3058c5ed4001b27f58e_tran_van_giau_cau_doi",
+  "camera_id": "6792f3058c5ed4001b27f58e",
+  "camera_name": "Trần Văn Giàu - Cầu Đôi",
+  "title": "TTH 0009",
+  "code": "TTH 0009",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7937661942221,
+  "lng": 106.505670547485,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6792f3058c5ed4001b27f58e",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Tr%E1%BA%A7n%20V%C4%83n%20Gi%C3%A0u%20-%20c%E1%BA%A7u%20%C4%90%C3%B4i&mp4",
+  "captured_at": "2026-12-16T21:05:44.654638+07:00",
+  "byte_size": 28617,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3405,
+      "bbox_xyxy": [
+        63.01,
+        187.27,
+        103.57,
+        238.35
+      ],
+      "center_xy": [
+        83.29,
+        212.81
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

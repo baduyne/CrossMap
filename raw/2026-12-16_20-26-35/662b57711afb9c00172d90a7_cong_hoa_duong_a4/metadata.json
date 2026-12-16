@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662b57711afb9c00172d90a7_cong_hoa_duong_a4",
+  "camera_id": "662b57711afb9c00172d90a7",
+  "camera_name": "Cộng Hòa - Đường A4",
+  "title": "TTH 358",
+  "code": "TTH 358",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8017125083701,
+  "lng": 106.649898290634,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b57711afb9c00172d90a7",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b57711afb9c00172d90a7/index.m3u8",
+  "captured_at": "2026-12-16T20:26:46.704207+07:00",
+  "byte_size": 34111,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 4,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7392,
+      "bbox_xyxy": [
+        199.17,
+        106.08,
+        228.1,
+        127.1
+      ],
+      "center_xy": [
+        213.63,
+        116.59
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6994,
+      "bbox_xyxy": [
+        424.97,
+        150.0,
+        503.24,
+        187.96
+      ],
+      "center_xy": [
+        464.11,
+        168.98
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6748,
+      "bbox_xyxy": [
+        221.81,
+        190.47,
+        296.56,
+        264.37
+      ],
+      "center_xy": [
+        259.19,
+        227.42
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2813,
+      "bbox_xyxy": [
+        460.75,
+        242.36,
+        494.49,
+        262.2
+      ],
+      "center_xy": [
+        477.62,
+        252.28
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

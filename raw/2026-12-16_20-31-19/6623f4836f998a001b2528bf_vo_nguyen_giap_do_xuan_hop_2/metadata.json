@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "6623f4836f998a001b2528bf_vo_nguyen_giap_do_xuan_hop_2",
+  "camera_id": "6623f4836f998a001b2528bf",
+  "camera_name": "Võ Nguyên Giáp - Đỗ Xuân Hợp (2)",
+  "title": "TTH 299.2",
+  "code": "TTH 299.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8354978023394,
+  "lng": 106.765801906586,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623f4836f998a001b2528bf",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623f4836f998a001b2528bf/index.m3u8",
+  "captured_at": "2026-12-16T20:31:29.992581+07:00",
+  "byte_size": 33740,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2788,
+      "bbox_xyxy": [
+        227.6,
+        58.27,
+        247.06,
+        75.77
+      ],
+      "center_xy": [
+        237.33,
+        67.02
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2501,
+      "bbox_xyxy": [
+        227.48,
+        54.63,
+        269.03,
+        75.71
+      ],
+      "center_xy": [
+        248.25,
+        65.17
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

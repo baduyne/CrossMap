@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5d8cdc1d766c88001718896c_truong_son_hau_giang",
+  "camera_id": "5d8cdc1d766c88001718896c",
+  "camera_name": "Trường Sơn - Hậu Giang",
+  "title": "TTH 164",
+  "code": "TTH 164",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8076721060064,
+  "lng": 106.664478778839,
+  "ptz": false,
+  "angle": "15",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d8cdc1d766c88001718896c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d8cdc1d766c88001718896c/index.m3u8",
+  "captured_at": "2026-12-16T21:05:58.908990+07:00",
+  "byte_size": 40447,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 5,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7955,
+      "bbox_xyxy": [
+        133.6,
+        127.22,
+        178.97,
+        174.92
+      ],
+      "center_xy": [
+        156.28,
+        151.07
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5616,
+      "bbox_xyxy": [
+        225.3,
+        107.61,
+        271.23,
+        145.23
+      ],
+      "center_xy": [
+        248.27,
+        126.42
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5003,
+      "bbox_xyxy": [
+        178.66,
+        107.49,
+        221.76,
+        147.94
+      ],
+      "center_xy": [
+        200.21,
+        127.72
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4516,
+      "bbox_xyxy": [
+        98.27,
+        89.01,
+        126.47,
+        110.43
+      ],
+      "center_xy": [
+        112.37,
+        99.72
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3851,
+      "bbox_xyxy": [
+        153.43,
+        74.71,
+        180.23,
+        96.99
+      ],
+      "center_xy": [
+        166.83,
+        85.85
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

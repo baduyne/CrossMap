@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5d9dde1f766c880017188c98_nut_giao_hang_xanh_3_cau_thi_nghe_hang_xanh",
+  "camera_id": "5d9dde1f766c880017188c98",
+  "camera_name": "Nút giao Hàng Xanh 3 (Cầu Thị Nghè - Hàng Xanh)",
+  "title": "TTH 171",
+  "code": "TTH 171",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8001422321862,
+  "lng": 106.711294054985,
+  "ptz": false,
+  "angle": "90",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d9dde1f766c880017188c98",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d9dde1f766c880017188c98/index.m3u8",
+  "captured_at": "2026-12-16T21:06:00.624409+07:00",
+  "byte_size": 48015,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5218,
+      "bbox_xyxy": [
+        177.87,
+        79.9,
+        207.73,
+        110.41
+      ],
+      "center_xy": [
+        192.8,
+        95.16
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3436,
+      "bbox_xyxy": [
+        105.95,
+        111.5,
+        138.78,
+        135.6
+      ],
+      "center_xy": [
+        122.37,
+        123.55
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3401,
+      "bbox_xyxy": [
+        156.09,
+        123.2,
+        171.69,
+        156.49
+      ],
+      "center_xy": [
+        163.89,
+        139.84
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

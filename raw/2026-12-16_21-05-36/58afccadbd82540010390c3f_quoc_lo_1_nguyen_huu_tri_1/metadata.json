@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "58afccadbd82540010390c3f_quoc_lo_1_nguyen_huu_tri_1",
+  "camera_id": "58afccadbd82540010390c3f",
+  "camera_name": "Quốc lộ 1 - Nguyễn Hữu Trí 1",
+  "title": "TTH 21.40",
+  "code": "TTH 21.40",
+  "district": "Huyện Bình Chánh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6966335007055,
+  "lng": 106.596463322639,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58afccadbd82540010390c3f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58afccadbd82540010390c3f/index.m3u8",
+  "captured_at": "2026-12-16T21:05:56.600128+07:00",
+  "byte_size": 30360,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7504,
+      "bbox_xyxy": [
+        243.04,
+        184.88,
+        339.26,
+        284.62
+      ],
+      "center_xy": [
+        291.15,
+        234.75
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7363,
+      "bbox_xyxy": [
+        19.44,
+        242.98,
+        52.51,
+        287.74
+      ],
+      "center_xy": [
+        35.98,
+        265.36
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

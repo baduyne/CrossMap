@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662b80e81afb9c00172dcbec_cach_mang_thang_tam_suong_nguyet_anh",
+  "camera_id": "662b80e81afb9c00172dcbec",
+  "camera_name": "Cách Mạng Tháng Tám - Sương Nguyệt Anh",
+  "title": "TTH 383",
+  "code": "TTH 383",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7730352321784,
+  "lng": 106.690050959587,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b80e81afb9c00172dcbec",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b80e81afb9c00172dcbec/index.m3u8",
+  "captured_at": "2026-12-16T20:26:40.427726+07:00",
+  "byte_size": 45733,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6967,
+      "bbox_xyxy": [
+        283.44,
+        125.41,
+        312.38,
+        154.12
+      ],
+      "center_xy": [
+        297.91,
+        139.76
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5984,
+      "bbox_xyxy": [
+        238.94,
+        82.18,
+        255.83,
+        97.14
+      ],
+      "center_xy": [
+        247.38,
+        89.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4737,
+      "bbox_xyxy": [
+        258.73,
+        64.38,
+        269.89,
+        73.35
+      ],
+      "center_xy": [
+        264.31,
+        68.86
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,126 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63b54898bfd3d90017ea77ae_nguyen_duy_trinh_bung_ong_thoan",
+  "camera_id": "63b54898bfd3d90017ea77ae",
+  "camera_name": "Nguyễn Duy Trinh - Bưng Ông Thoàn",
+  "title": "TTH 209",
+  "code": "TTH 209",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7912052020479,
+  "lng": 106.796894073486,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b54898bfd3d90017ea77ae",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b54898bfd3d90017ea77ae/index.m3u8",
+  "captured_at": "2026-12-16T20:31:36.767138+07:00",
+  "byte_size": 43624,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 4,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 1,
+    "truck": 1
+  },
+  "traffic_participant_count": 6,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5484,
+      "bbox_xyxy": [
+        311.37,
+        111.25,
+        322.01,
+        134.98
+      ],
+      "center_xy": [
+        316.69,
+        123.11
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4144,
+      "bbox_xyxy": [
+        293.35,
+        108.83,
+        301.51,
+        128.24
+      ],
+      "center_xy": [
+        297.43,
+        118.53
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.311,
+      "bbox_xyxy": [
+        221.64,
+        144.85,
+        310.31,
+        242.45
+      ],
+      "center_xy": [
+        265.98,
+        193.65
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2675,
+      "bbox_xyxy": [
+        397.45,
+        259.66,
+        409.93,
+        288.0
+      ],
+      "center_xy": [
+        403.69,
+        273.83
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2663,
+      "bbox_xyxy": [
+        191.87,
+        144.93,
+        321.4,
+        287.31
+      ],
+      "center_xy": [
+        256.63,
+        216.12
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.264,
+      "bbox_xyxy": [
+        406.01,
+        223.56,
+        420.65,
+        248.63
+      ],
+      "center_xy": [
+        413.33,
+        236.09
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

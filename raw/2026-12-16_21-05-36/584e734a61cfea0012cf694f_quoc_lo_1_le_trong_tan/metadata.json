@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "584e734a61cfea0012cf694f_quoc_lo_1_le_trong_tan",
+  "camera_id": "584e734a61cfea0012cf694f",
+  "camera_name": "Quốc lộ 1 - Lê Trọng Tấn",
+  "title": "TTH 21.37",
+  "code": "TTH 21.37",
+  "district": "Quận Bình Tân",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "MCST",
+  "lat": 10.8162345391232,
+  "lng": 106.60130739212,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/584e734a61cfea0012cf694f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/584e734a61cfea0012cf694f/index.m3u8",
+  "captured_at": "2026-12-16T21:05:47.495493+07:00",
+  "byte_size": 76486,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3039,
+      "bbox_xyxy": [
+        109.11,
+        73.67,
+        126.46,
+        94.17
+      ],
+      "center_xy": [
+        117.78,
+        83.92
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

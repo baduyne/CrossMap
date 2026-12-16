@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5a825ded5058170011f6ead7_quoc_lo_50_cau_ong_thin_2",
+  "camera_id": "5a825ded5058170011f6ead7",
+  "camera_name": "Quốc lộ 50 - Cầu Ông Thìn (2)",
+  "title": "TTH 118.2",
+  "code": "TTH 118.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6484508725221,
+  "lng": 106.655831336975,
+  "ptz": false,
+  "angle": "345",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a825ded5058170011f6ead7",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a825ded5058170011f6ead7/index.m3u8",
+  "captured_at": "2026-12-16T20:26:40.700143+07:00",
+  "byte_size": 35296,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.5463,
+      "bbox_xyxy": [
+        336.44,
+        174.12,
+        408.11,
+        253.48
+      ],
+      "center_xy": [
+        372.27,
+        213.8
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3806,
+      "bbox_xyxy": [
+        326.32,
+        88.78,
+        338.39,
+        105.15
+      ],
+      "center_xy": [
+        332.36,
+        96.97
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3132,
+      "bbox_xyxy": [
+        74.01,
+        135.19,
+        92.46,
+        160.64
+      ],
+      "center_xy": [
+        83.23,
+        147.91
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2556,
+      "bbox_xyxy": [
+        164.66,
+        50.32,
+        262.47,
+        128.64
+      ],
+      "center_xy": [
+        213.56,
+        89.48
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

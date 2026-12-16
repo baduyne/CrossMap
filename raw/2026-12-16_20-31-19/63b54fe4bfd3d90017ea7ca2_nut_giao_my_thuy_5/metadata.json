@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63b54fe4bfd3d90017ea7ca2_nut_giao_my_thuy_5",
+  "camera_id": "63b54fe4bfd3d90017ea7ca2",
+  "camera_name": "Nút giao Mỹ Thủy (5)",
+  "title": "TTH 231.1",
+  "code": "TTH 231.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7681342114135,
+  "lng": 106.773290634155,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b54fe4bfd3d90017ea7ca2",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b54fe4bfd3d90017ea7ca2/index.m3u8",
+  "captured_at": "2026-12-16T20:31:35.086771+07:00",
+  "byte_size": 33155,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4197,
+      "bbox_xyxy": [
+        73.77,
+        75.47,
+        100.65,
+        95.33
+      ],
+      "center_xy": [
+        87.21,
+        85.4
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

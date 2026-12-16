@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "662a88a01afb9c00172d25d1_tran_van_giau_duong_thanh_nien",
+  "camera_id": "662a88a01afb9c00172d25d1",
+  "camera_name": "Trần Văn Giàu - Đường Thanh Niên",
+  "title": "TTH 311",
+  "code": "TTH 311",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.788032914001,
+  "lng": 106.517043113709,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a88a01afb9c00172d25d1",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662a88a01afb9c00172d25d1/index.m3u8",
+  "captured_at": "2026-12-16T20:31:44.541678+07:00",
+  "byte_size": 33338,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4492,
+      "bbox_xyxy": [
+        276.95,
+        103.92,
+        293.42,
+        142.91
+      ],
+      "center_xy": [
+        285.19,
+        123.41
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4269,
+      "bbox_xyxy": [
+        193.59,
+        63.49,
+        205.86,
+        78.69
+      ],
+      "center_xy": [
+        199.73,
+        71.09
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

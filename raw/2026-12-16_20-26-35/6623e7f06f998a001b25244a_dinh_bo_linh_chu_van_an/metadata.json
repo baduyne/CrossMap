@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6623e7f06f998a001b25244a_dinh_bo_linh_chu_van_an",
+  "camera_id": "6623e7f06f998a001b25244a",
+  "camera_name": "Đinh Bộ Lĩnh - Chu Văn An",
+  "title": "TTH 270",
+  "code": "TTH 270",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8105965337175,
+  "lng": 106.709175109863,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623e7f06f998a001b25244a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623e7f06f998a001b25244a/index.m3u8",
+  "captured_at": "2026-12-16T20:26:54.054648+07:00",
+  "byte_size": 41807,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.398,
+      "bbox_xyxy": [
+        304.3,
+        165.28,
+        333.68,
+        216.06
+      ],
+      "center_xy": [
+        318.99,
+        190.67
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3543,
+      "bbox_xyxy": [
+        421.41,
+        164.77,
+        462.4,
+        216.37
+      ],
+      "center_xy": [
+        441.9,
+        190.57
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2591,
+      "bbox_xyxy": [
+        188.79,
+        104.74,
+        198.98,
+        130.9
+      ],
+      "center_xy": [
+        193.88,
+        117.82
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

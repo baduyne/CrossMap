@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "681888b66dfb4b0018f8f58c_vx_tran_van_giau_tinh_lo_10",
+  "camera_id": "681888b66dfb4b0018f8f58c",
+  "camera_name": "VX Trần Văn Giàu - Tỉnh Lộ 10",
+  "title": "TTH 439",
+  "code": "TTH 439",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7617627652255,
+  "lng": 106.5702688694,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/681888b66dfb4b0018f8f58c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/681888b66dfb4b0018f8f58c/index.m3u8",
+  "captured_at": "2026-12-16T21:05:48.776155+07:00",
+  "byte_size": 28160,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 1
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4477,
+      "bbox_xyxy": [
+        283.93,
+        63.26,
+        376.57,
+        121.73
+      ],
+      "center_xy": [
+        330.25,
+        92.5
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.4363,
+      "bbox_xyxy": [
+        283.83,
+        64.08,
+        376.16,
+        121.37
+      ],
+      "center_xy": [
+        330.0,
+        92.72
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3559,
+      "bbox_xyxy": [
+        177.52,
+        110.27,
+        212.49,
+        136.13
+      ],
+      "center_xy": [
+        195.0,
+        123.2
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

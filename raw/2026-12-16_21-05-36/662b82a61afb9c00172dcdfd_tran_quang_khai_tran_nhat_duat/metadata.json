@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "662b82a61afb9c00172dcdfd_tran_quang_khai_tran_nhat_duat",
+  "camera_id": "662b82a61afb9c00172dcdfd",
+  "camera_name": "Trần Quang Khải - Trần Nhật Duật",
+  "title": "TTH 389",
+  "code": "TTH 389",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7916478442304,
+  "lng": 106.689380407333,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b82a61afb9c00172dcdfd",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b82a61afb9c00172dcdfd/index.m3u8",
+  "captured_at": "2026-12-16T21:05:52.648255+07:00",
+  "byte_size": 39058,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 1,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3455,
+      "bbox_xyxy": [
+        215.12,
+        201.43,
+        236.46,
+        247.15
+      ],
+      "center_xy": [
+        225.79,
+        224.29
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3102,
+      "bbox_xyxy": [
+        224.42,
+        155.26,
+        240.53,
+        188.38
+      ],
+      "center_xy": [
+        232.47,
+        171.82
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "bicycle",
+      "confidence": 0.2539,
+      "bbox_xyxy": [
+        216.16,
+        242.03,
+        233.91,
+        268.4
+      ],
+      "center_xy": [
+        225.03,
+        255.21
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

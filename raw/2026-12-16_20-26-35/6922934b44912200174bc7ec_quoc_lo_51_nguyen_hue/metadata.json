@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6922934b44912200174bc7ec_quoc_lo_51_nguyen_hue",
+  "camera_id": "6922934b44912200174bc7ec",
+  "camera_name": "Quốc Lộ 51 - Nguyễn Huệ",
+  "title": "BR 07",
+  "code": "BR 07",
+  "district": "",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.5777657286059,
+  "lng": 107.055587768555,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6922934b44912200174bc7ec",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6922934b44912200174bc7ec/index.m3u8",
+  "captured_at": "2026-12-16T20:26:39.410333+07:00",
+  "byte_size": 37578,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 1,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "bicycle",
+      "confidence": 0.3568,
+      "bbox_xyxy": [
+        416.96,
+        297.06,
+        572.04,
+        434.09
+      ],
+      "center_xy": [
+        494.5,
+        365.57
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

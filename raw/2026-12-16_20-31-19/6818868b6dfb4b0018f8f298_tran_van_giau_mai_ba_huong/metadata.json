@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "6818868b6dfb4b0018f8f298_tran_van_giau_mai_ba_huong",
+  "camera_id": "6818868b6dfb4b0018f8f298",
+  "camera_name": "Trần Văn Giàu - Mai Bá Hương",
+  "title": "TTH 432",
+  "code": "TTH 432",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7888760503025,
+  "lng": 106.514360904694,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6818868b6dfb4b0018f8f298",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6818868b6dfb4b0018f8f298/index.m3u8",
+  "captured_at": "2026-12-16T20:31:41.188076+07:00",
+  "byte_size": 35486,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4307,
+      "bbox_xyxy": [
+        47.14,
+        19.15,
+        84.25,
+        71.35
+      ],
+      "center_xy": [
+        65.69,
+        45.25
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

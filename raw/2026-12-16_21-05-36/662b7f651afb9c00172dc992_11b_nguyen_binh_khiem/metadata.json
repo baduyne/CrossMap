@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "662b7f651afb9c00172dc992_11b_nguyen_binh_khiem",
+  "camera_id": "662b7f651afb9c00172dc992",
+  "camera_name": "11B Nguyễn Bỉnh Khiêm",
+  "title": "TTH 378",
+  "code": "TTH 378",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7857353555811,
+  "lng": 106.706600189209,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b7f651afb9c00172dc992",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b7f651afb9c00172dc992/index.m3u8",
+  "captured_at": "2026-12-16T21:05:46.027605+07:00",
+  "byte_size": 47319,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 3,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7121,
+      "bbox_xyxy": [
+        244.3,
+        165.87,
+        260.23,
+        201.93
+      ],
+      "center_xy": [
+        252.27,
+        183.9
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3754,
+      "bbox_xyxy": [
+        288.7,
+        167.12,
+        304.82,
+        193.07
+      ],
+      "center_xy": [
+        296.76,
+        180.09
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3361,
+      "bbox_xyxy": [
+        288.86,
+        169.06,
+        297.34,
+        191.98
+      ],
+      "center_xy": [
+        293.1,
+        180.52
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "63b664edbfd3d90017eaaa24_ct_trung_luong_vo_tran_chi_2",
+  "camera_id": "63b664edbfd3d90017eaaa24",
+  "camera_name": "CT Trung Lương - Võ Trần Chí 2",
+  "title": "TTH 243.2",
+  "code": "TTH 243.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6846307310993,
+  "lng": 106.566883921623,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b664edbfd3d90017eaaa24",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=TTH%20243.2%20CT%20Trung%20L%C6%B0%C6%A1ng%20-%20V%C3%B5%20Tr%E1%BA%A7n%20Ch%C3%AD%202&mp4",
+  "captured_at": "2026-12-16T20:26:50.315935+07:00",
+  "byte_size": 30774,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.5317,
+      "bbox_xyxy": [
+        120.4,
+        100.12,
+        271.9,
+        169.35
+      ],
+      "center_xy": [
+        196.15,
+        134.74
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5306,
+      "bbox_xyxy": [
+        330.93,
+        91.62,
+        511.55,
+        239.55
+      ],
+      "center_xy": [
+        421.24,
+        165.59
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5deb576d1dc17d7c5515ad16_nguyen_thi_minh_khai_pasteur",
+  "camera_id": "5deb576d1dc17d7c5515ad16",
+  "camera_name": "Nguyễn Thị Minh Khai - Pasteur",
+  "title": "ITS 8.4",
+  "code": "ITS 8.4",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.780518,
+  "lng": 106.695957,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad16",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad16/index.m3u8",
+  "captured_at": "2026-12-16T20:31:45.341174+07:00",
+  "byte_size": 36091,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5605,
+      "bbox_xyxy": [
+        208.41,
+        35.78,
+        227.19,
+        84.43
+      ],
+      "center_xy": [
+        217.8,
+        60.11
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3535,
+      "bbox_xyxy": [
+        133.19,
+        55.99,
+        193.7,
+        94.57
+      ],
+      "center_xy": [
+        163.44,
+        75.28
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

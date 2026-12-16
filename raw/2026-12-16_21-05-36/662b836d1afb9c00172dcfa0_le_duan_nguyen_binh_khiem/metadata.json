@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "662b836d1afb9c00172dcfa0_le_duan_nguyen_binh_khiem",
+  "camera_id": "662b836d1afb9c00172dcfa0",
+  "camera_name": "Lê Duẩn - Nguyễn Bỉnh Khiêm",
+  "title": "TTH 393",
+  "code": "TTH 393",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7873373247725,
+  "lng": 106.704819202423,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b836d1afb9c00172dcfa0",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b836d1afb9c00172dcfa0/index.m3u8",
+  "captured_at": "2026-12-16T21:05:53.921147+07:00",
+  "byte_size": 28788,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3329,
+      "bbox_xyxy": [
+        319.89,
+        210.48,
+        342.8,
+        246.7
+      ],
+      "center_xy": [
+        331.35,
+        228.59
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3153,
+      "bbox_xyxy": [
+        318.91,
+        211.29,
+        343.55,
+        247.59
+      ],
+      "center_xy": [
+        331.23,
+        229.44
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

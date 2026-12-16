@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "587c782db807da0011e33d3b_vo_nguyen_giap_thao_dien",
+  "camera_id": "587c782db807da0011e33d3b",
+  "camera_name": "Võ Nguyên Giáp - Thảo Điền",
+  "title": "TTH 33.3",
+  "code": "TTH 33.3",
+  "district": "Quận 2",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8010116814233,
+  "lng": 106.738277077675,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/587c782db807da0011e33d3b",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Xa%20L%E1%BB%99%20H%C3%A0%20N%E1%BB%99i%20-%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n&mp4",
+  "captured_at": "2026-12-16T21:06:00.999037+07:00",
+  "byte_size": 46728,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5416,
+      "bbox_xyxy": [
+        184.96,
+        96.89,
+        205.21,
+        113.51
+      ],
+      "center_xy": [
+        195.09,
+        105.2
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3211,
+      "bbox_xyxy": [
+        351.12,
+        84.63,
+        372.59,
+        97.12
+      ],
+      "center_xy": [
+        361.86,
+        90.88
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.262,
+      "bbox_xyxy": [
+        315.55,
+        203.01,
+        331.97,
+        223.27
+      ],
+      "center_xy": [
+        323.76,
+        213.14
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2556,
+      "bbox_xyxy": [
+        389.42,
+        230.75,
+        417.95,
+        272.51
+      ],
+      "center_xy": [
+        403.69,
+        251.63
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

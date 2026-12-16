@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5b0b835b0e517b00119fd80d_tam_binh_so_81",
+  "camera_id": "5b0b835b0e517b00119fd80d",
+  "camera_name": "Tam Bình (Số 81)",
+  "title": "TTH 128",
+  "code": "TTH 128",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8530844585776,
+  "lng": 106.73014998436,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5b0b835b0e517b00119fd80d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5b0b835b0e517b00119fd80d/index.m3u8",
+  "captured_at": "2026-12-16T20:31:49.557866+07:00",
+  "byte_size": 40740,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4288,
+      "bbox_xyxy": [
+        225.43,
+        94.54,
+        236.58,
+        121.32
+      ],
+      "center_xy": [
+        231.0,
+        107.93
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

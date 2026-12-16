@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "68188b786dfb4b0018f8face_lang_le_bau_co_thich_thien_hoa",
+  "camera_id": "68188b786dfb4b0018f8face",
+  "camera_name": "Láng Le Bàu Cò - Thích Thiện Hòa",
+  "title": "TTH 445",
+  "code": "TTH 445",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7326336873021,
+  "lng": 106.516485214233,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68188b786dfb4b0018f8face",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68188b786dfb4b0018f8face/index.m3u8",
+  "captured_at": "2026-12-16T20:26:45.960992+07:00",
+  "byte_size": 36033,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3693,
+      "bbox_xyxy": [
+        11.42,
+        207.18,
+        49.28,
+        255.97
+      ],
+      "center_xy": [
+        30.35,
+        231.57
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3285,
+      "bbox_xyxy": [
+        282.02,
+        209.41,
+        303.64,
+        254.29
+      ],
+      "center_xy": [
+        292.83,
+        231.85
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

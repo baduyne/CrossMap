@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "68188af96dfb4b0018f8f8e4_vo_tran_chi_kenh_10_1",
+  "camera_id": "68188af96dfb4b0018f8f8e4",
+  "camera_name": "Võ Trần Chí - Kênh 10 (1)",
+  "title": "TTH 444.1",
+  "code": "TTH 444.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7087675702381,
+  "lng": 106.572275161743,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68188af96dfb4b0018f8f8e4",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68188af96dfb4b0018f8f8e4/index.m3u8",
+  "captured_at": "2026-12-16T20:26:42.208831+07:00",
+  "byte_size": 35257,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3272,
+      "bbox_xyxy": [
+        21.44,
+        138.43,
+        55.63,
+        178.77
+      ],
+      "center_xy": [
+        38.54,
+        158.6
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

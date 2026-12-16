@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5d9ddf0f766c880017188c9e_nut_giao_hang_xanh_6_cau_dien_bien_phu_hang_xanh",
+  "camera_id": "5d9ddf0f766c880017188c9e",
+  "camera_name": "Nút giao Hàng Xanh 6 (Cầu Điện Biên Phủ - Hàng Xanh)",
+  "title": "TTH 174",
+  "code": "TTH 174",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8007429428369,
+  "lng": 106.709132194519,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d9ddf0f766c880017188c9e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d9ddf0f766c880017188c9e/index.m3u8",
+  "captured_at": "2026-12-16T20:26:52.528518+07:00",
+  "byte_size": 41927,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6833,
+      "bbox_xyxy": [
+        496.65,
+        110.08,
+        511.81,
+        138.11
+      ],
+      "center_xy": [
+        504.23,
+        124.09
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4623,
+      "bbox_xyxy": [
+        278.04,
+        265.08,
+        294.28,
+        287.8
+      ],
+      "center_xy": [
+        286.16,
+        276.44
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2906,
+      "bbox_xyxy": [
+        298.93,
+        205.43,
+        326.34,
+        239.5
+      ],
+      "center_xy": [
+        312.63,
+        222.47
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2576,
+      "bbox_xyxy": [
+        373.64,
+        134.74,
+        386.98,
+        162.33
+      ],
+      "center_xy": [
+        380.31,
+        148.54
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

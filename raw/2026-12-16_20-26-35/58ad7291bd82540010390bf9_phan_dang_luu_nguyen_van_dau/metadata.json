@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "58ad7291bd82540010390bf9_phan_dang_luu_nguyen_van_dau",
+  "camera_id": "58ad7291bd82540010390bf9",
+  "camera_name": "Phan Đăng Lưu - Nguyễn Văn Đậu",
+  "title": "TTH 44.3",
+  "code": "TTH 44.3",
+  "district": "Quận Bình Thạnh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8038413260585,
+  "lng": 106.687197089195,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58ad7291bd82540010390bf9",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58ad7291bd82540010390bf9/index.m3u8",
+  "captured_at": "2026-12-16T20:26:49.390181+07:00",
+  "byte_size": 68906,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.7425,
+      "bbox_xyxy": [
+        388.66,
+        19.0,
+        511.75,
+        135.05
+      ],
+      "center_xy": [
+        450.21,
+        77.03
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5367,
+      "bbox_xyxy": [
+        342.53,
+        129.16,
+        353.49,
+        154.79
+      ],
+      "center_xy": [
+        348.01,
+        141.97
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4508,
+      "bbox_xyxy": [
+        290.77,
+        62.09,
+        303.52,
+        72.74
+      ],
+      "center_xy": [
+        297.14,
+        67.41
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.4063,
+      "bbox_xyxy": [
+        108.97,
+        95.57,
+        158.57,
+        127.66
+      ],
+      "center_xy": [
+        133.77,
+        111.61
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

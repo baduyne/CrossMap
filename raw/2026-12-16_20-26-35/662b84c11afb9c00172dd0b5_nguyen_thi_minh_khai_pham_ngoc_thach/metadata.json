@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662b84c11afb9c00172dd0b5_nguyen_thi_minh_khai_pham_ngoc_thach",
+  "camera_id": "662b84c11afb9c00172dd0b5",
+  "camera_name": "Nguyễn Thị Minh Khai - Phạm Ngọc Thạch",
+  "title": "TTH 397",
+  "code": "TTH 397",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7817830924671,
+  "lng": 106.696933507919,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662b84c11afb9c00172dd0b5",
+  "video_url": "http://camera.thongtingiaothong.vn/s/662b84c11afb9c00172dd0b5/index.m3u8",
+  "captured_at": "2026-12-16T20:26:44.365192+07:00",
+  "byte_size": 51664,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3035,
+      "bbox_xyxy": [
+        292.92,
+        115.68,
+        308.3,
+        124.73
+      ],
+      "center_xy": [
+        300.61,
+        120.21
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2764,
+      "bbox_xyxy": [
+        293.25,
+        88.82,
+        301.03,
+        104.86
+      ],
+      "center_xy": [
+        297.14,
+        96.84
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

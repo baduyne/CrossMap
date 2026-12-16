@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5deb576d1dc17d7c5515ad1f_hung_vuong_ngo_gia_tu",
+  "camera_id": "5deb576d1dc17d7c5515ad1f",
+  "camera_name": "Hùng Vương - Ngô Gia Tự",
+  "title": "ITS 9.51",
+  "code": "ITS 9.51",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7563292750288,
+  "lng": 106.666474342346,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad1f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad1f/index.m3u8",
+  "captured_at": "2026-12-16T20:31:51.298771+07:00",
+  "byte_size": 35280,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2965,
+      "bbox_xyxy": [
+        79.43,
+        135.59,
+        107.95,
+        187.38
+      ],
+      "center_xy": [
+        93.69,
+        161.49
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

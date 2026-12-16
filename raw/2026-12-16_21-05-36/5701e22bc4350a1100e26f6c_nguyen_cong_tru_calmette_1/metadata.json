@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5701e22bc4350a1100e26f6c_nguyen_cong_tru_calmette_1",
+  "camera_id": "5701e22bc4350a1100e26f6c",
+  "camera_name": "Nguyễn Công Trứ - Calmette 1",
+  "title": "TTH 1a",
+  "code": "TTH 1a",
+  "district": "Quận 1",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Khu quản lý giao thông đô thị số 1",
+  "lat": 10.7671171078657,
+  "lng": 106.699680089951,
+  "ptz": false,
+  "angle": "30",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5701e22bc4350a1100e26f6c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5701e22bc4350a1100e26f6c/index.m3u8",
+  "captured_at": "2026-12-16T21:05:47.735595+07:00",
+  "byte_size": 35321,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2701,
+      "bbox_xyxy": [
+        490.61,
+        40.43,
+        498.93,
+        61.88
+      ],
+      "center_xy": [
+        494.77,
+        51.16
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.263,
+      "bbox_xyxy": [
+        293.88,
+        85.8,
+        305.64,
+        105.27
+      ],
+      "center_xy": [
+        299.76,
+        95.53
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "583f976361cfea0012cf68f9_nguyen_thi_dinh_le_phung_hieu",
+  "camera_id": "583f976361cfea0012cf68f9",
+  "camera_name": "Nguyễn Thị Định - Lê Phụng Hiểu",
+  "title": "TTH 22.8",
+  "code": "TTH 22.8",
+  "district": "Quận 2",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7619577577189,
+  "lng": 106.784512996674,
+  "ptz": false,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/583f976361cfea0012cf68f9",
+  "video_url": "http://camera.thongtingiaothong.vn/s/583f976361cfea0012cf68f9/index.m3u8",
+  "captured_at": "2026-12-16T20:26:53.846183+07:00",
+  "byte_size": 37025,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7314,
+      "bbox_xyxy": [
+        352.54,
+        98.04,
+        364.21,
+        127.64
+      ],
+      "center_xy": [
+        358.38,
+        112.84
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4762,
+      "bbox_xyxy": [
+        256.77,
+        52.07,
+        292.48,
+        102.62
+      ],
+      "center_xy": [
+        274.62,
+        77.34
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.279,
+      "bbox_xyxy": [
+        77.47,
+        88.92,
+        100.11,
+        108.21
+      ],
+      "center_xy": [
+        88.79,
+        98.56
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

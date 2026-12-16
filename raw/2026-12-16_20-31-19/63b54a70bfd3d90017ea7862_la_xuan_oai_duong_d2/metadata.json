@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63b54a70bfd3d90017ea7862_la_xuan_oai_duong_d2",
+  "camera_id": "63b54a70bfd3d90017ea7862",
+  "camera_name": "Lã Xuân Oai - Đường D2",
+  "title": "TTH 218",
+  "code": "TTH 218",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.830049838744,
+  "lng": 106.804490089417,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b54a70bfd3d90017ea7862",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b54a70bfd3d90017ea7862/index.m3u8",
+  "captured_at": "2026-12-16T20:31:30.736333+07:00",
+  "byte_size": 37238,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 4,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6026,
+      "bbox_xyxy": [
+        164.28,
+        61.49,
+        200.52,
+        78.96
+      ],
+      "center_xy": [
+        182.4,
+        70.22
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.502,
+      "bbox_xyxy": [
+        84.8,
+        56.51,
+        122.74,
+        72.9
+      ],
+      "center_xy": [
+        103.77,
+        64.7
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4146,
+      "bbox_xyxy": [
+        34.96,
+        57.18,
+        71.43,
+        70.93
+      ],
+      "center_xy": [
+        53.2,
+        64.06
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4141,
+      "bbox_xyxy": [
+        317.57,
+        75.22,
+        378.7,
+        148.68
+      ],
+      "center_xy": [
+        348.13,
+        111.95
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3305,
+      "bbox_xyxy": [
+        371.72,
+        66.14,
+        402.95,
+        93.7
+      ],
+      "center_xy": [
+        387.34,
+        79.92
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

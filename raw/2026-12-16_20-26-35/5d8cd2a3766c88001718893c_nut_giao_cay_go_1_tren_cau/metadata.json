@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5d8cd2a3766c88001718893c_nut_giao_cay_go_1_tren_cau",
+  "camera_id": "5d8cd2a3766c88001718893c",
+  "camera_name": "Nút giao Cây Gõ 1 (trên cầu)",
+  "title": "TTH 140",
+  "code": "TTH 140",
+  "district": "",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7544425503934,
+  "lng": 106.642913818359,
+  "ptz": false,
+  "angle": "255",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d8cd2a3766c88001718893c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d8cd2a3766c88001718893c/index.m3u8",
+  "captured_at": "2026-12-16T20:26:53.715716+07:00",
+  "byte_size": 33080,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.387,
+      "bbox_xyxy": [
+        737.14,
+        303.23,
+        762.37,
+        341.46
+      ],
+      "center_xy": [
+        749.75,
+        322.35
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

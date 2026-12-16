@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "681883b46dfb4b0018f8ef39_le_chinh_dang_1",
+  "camera_id": "681883b46dfb4b0018f8ef39",
+  "camera_name": "Lê Chính Đang 1",
+  "title": "TTH 425",
+  "code": "TTH 425",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7801916331905,
+  "lng": 106.516485214233,
+  "ptz": false,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/681883b46dfb4b0018f8ef39",
+  "video_url": "http://camera.thongtingiaothong.vn/s/681883b46dfb4b0018f8ef39/index.m3u8",
+  "captured_at": "2026-12-16T20:31:44.055857+07:00",
+  "byte_size": 38531,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2616,
+      "bbox_xyxy": [
+        131.4,
+        55.2,
+        181.52,
+        73.07
+      ],
+      "center_xy": [
+        156.46,
+        64.13
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

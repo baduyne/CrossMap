@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "68ae7ee47d735d00173c7492_cau_binh_trieu_2_huong_vong_xoay",
+  "camera_id": "68ae7ee47d735d00173c7492",
+  "camera_name": "Cầu Bình Triệu (2) hướng vòng xoay",
+  "title": "TTH 464.1",
+  "code": "TTH 464.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8239589613426,
+  "lng": 106.713756322861,
+  "ptz": false,
+  "angle": "0",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68ae7ee47d735d00173c7492",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68ae7ee47d735d00173c7492/index.m3u8",
+  "captured_at": "2026-12-16T21:06:01.067981+07:00",
+  "byte_size": 28056,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3644,
+      "bbox_xyxy": [
+        406.52,
+        227.98,
+        438.22,
+        262.37
+      ],
+      "center_xy": [
+        422.37,
+        245.18
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2946,
+      "bbox_xyxy": [
+        414.65,
+        99.24,
+        446.1,
+        120.59
+      ],
+      "center_xy": [
+        430.38,
+        109.91
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

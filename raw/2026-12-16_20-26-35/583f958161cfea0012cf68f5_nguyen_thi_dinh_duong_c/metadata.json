@@ -1,0 +1,126 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "583f958161cfea0012cf68f5_nguyen_thi_dinh_duong_c",
+  "camera_id": "583f958161cfea0012cf68f5",
+  "camera_name": "Nguyễn Thị Định - Đường C",
+  "title": "TTH 22.6",
+  "code": "TTH 22.6",
+  "district": "Quận 2",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Khu quản lý giao thông đô thị số 2",
+  "lat": 10.7660209509751,
+  "lng": 106.779872775078,
+  "ptz": false,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/583f958161cfea0012cf68f5",
+  "video_url": "http://camera.thongtingiaothong.vn/s/583f958161cfea0012cf68f5/index.m3u8",
+  "captured_at": "2026-12-16T20:26:54.322272+07:00",
+  "byte_size": 43598,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 2,
+    "truck": 4
+  },
+  "traffic_participant_count": 6,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.7942,
+      "bbox_xyxy": [
+        318.18,
+        17.97,
+        431.63,
+        99.69
+      ],
+      "center_xy": [
+        374.9,
+        58.83
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.6498,
+      "bbox_xyxy": [
+        406.06,
+        143.24,
+        511.68,
+        253.51
+      ],
+      "center_xy": [
+        458.87,
+        198.38
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4477,
+      "bbox_xyxy": [
+        441.45,
+        17.51,
+        511.92,
+        92.86
+      ],
+      "center_xy": [
+        476.69,
+        55.19
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.3679,
+      "bbox_xyxy": [
+        441.62,
+        17.54,
+        511.81,
+        92.93
+      ],
+      "center_xy": [
+        476.72,
+        55.23
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.3638,
+      "bbox_xyxy": [
+        0.18,
+        81.68,
+        101.88,
+        244.92
+      ],
+      "center_xy": [
+        51.03,
+        163.3
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2924,
+      "bbox_xyxy": [
+        0.14,
+        81.59,
+        101.77,
+        244.43
+      ],
+      "center_xy": [
+        50.95,
+        163.01
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

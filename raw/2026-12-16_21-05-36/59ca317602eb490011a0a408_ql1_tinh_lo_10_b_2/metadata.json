@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "59ca317602eb490011a0a408_ql1_tinh_lo_10_b_2",
+  "camera_id": "59ca317602eb490011a0a408",
+  "camera_name": "QL1 - Tỉnh lộ 10 B (2)",
+  "title": "IDICO-QL1 29",
+  "code": "IDICO-QL1 29",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7492355507977,
+  "lng": 106.593974232674,
+  "ptz": false,
+  "angle": "330",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/59ca317602eb490011a0a408",
+  "video_url": "http://camera.thongtingiaothong.vn/s/59ca317602eb490011a0a408/index.m3u8",
+  "captured_at": "2026-12-16T21:05:39.640433+07:00",
+  "byte_size": 35201,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3154,
+      "bbox_xyxy": [
+        426.54,
+        71.86,
+        437.58,
+        91.26
+      ],
+      "center_xy": [
+        432.06,
+        81.56
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2691,
+      "bbox_xyxy": [
+        352.88,
+        76.72,
+        361.59,
+        91.73
+      ],
+      "center_xy": [
+        357.24,
+        84.22
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2595,
+      "bbox_xyxy": [
+        255.41,
+        56.83,
+        268.98,
+        65.45
+      ],
+      "center_xy": [
+        262.19,
+        61.14
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

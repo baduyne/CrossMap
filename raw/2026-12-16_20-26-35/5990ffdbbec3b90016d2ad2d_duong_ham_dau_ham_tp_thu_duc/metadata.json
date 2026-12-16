@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5990ffdbbec3b90016d2ad2d_duong_ham_dau_ham_tp_thu_duc",
+  "camera_id": "5990ffdbbec3b90016d2ad2d",
+  "camera_name": "Đường hầm (Đầu hầm Tp Thủ Đức)",
+  "title": "TTH 60.2",
+  "code": "TTH 60.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7705847317646,
+  "lng": 106.713402271271,
+  "ptz": false,
+  "angle": "255",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5990ffdbbec3b90016d2ad2d",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=TTH%2060.2%20%C4%90%C6%B0%E1%BB%9Dng%20h%E1%BA%A7m%20(%C4%90%E1%BA%A7u%20h%E1%BA%A7m%20Tp%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c)",
+  "captured_at": "2026-12-16T20:26:44.035210+07:00",
+  "byte_size": 40408,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2825,
+      "bbox_xyxy": [
+        146.67,
+        96.76,
+        162.91,
+        110.84
+      ],
+      "center_xy": [
+        154.79,
+        103.8
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2575,
+      "bbox_xyxy": [
+        21.57,
+        162.89,
+        34.06,
+        172.15
+      ],
+      "center_xy": [
+        27.82,
+        167.52
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

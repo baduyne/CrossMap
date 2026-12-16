@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6818833d6dfb4b0018f8ee9d_mai_ba_huong_kenh_4",
+  "camera_id": "6818833d6dfb4b0018f8ee9d",
+  "camera_name": "Mai Bá Hương - Kênh 4",
+  "title": "TTH 423",
+  "code": "TTH 423",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7736992353084,
+  "lng": 106.509790420532,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6818833d6dfb4b0018f8ee9d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6818833d6dfb4b0018f8ee9d/index.m3u8",
+  "captured_at": "2026-12-16T20:26:39.022371+07:00",
+  "byte_size": 37493,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2569,
+      "bbox_xyxy": [
+        400.94,
+        83.06,
+        493.36,
+        144.13
+      ],
+      "center_xy": [
+        447.15,
+        113.59
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

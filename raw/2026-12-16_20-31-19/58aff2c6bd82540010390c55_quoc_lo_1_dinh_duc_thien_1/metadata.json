@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "58aff2c6bd82540010390c55_quoc_lo_1_dinh_duc_thien_1",
+  "camera_id": "58aff2c6bd82540010390c55",
+  "camera_name": "Quốc lộ 1 - Đinh Đức Thiện 1",
+  "title": "TTH 21.45",
+  "code": "TTH 21.45",
+  "district": "Huyện Bình Chánh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6647884855642,
+  "lng": 106.569807529449,
+  "ptz": false,
+  "angle": "150",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58aff2c6bd82540010390c55",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58aff2c6bd82540010390c55/index.m3u8",
+  "captured_at": "2026-12-16T20:31:49.298482+07:00",
+  "byte_size": 64844,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7577,
+      "bbox_xyxy": [
+        162.39,
+        129.53,
+        224.12,
+        202.36
+      ],
+      "center_xy": [
+        193.25,
+        165.94
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

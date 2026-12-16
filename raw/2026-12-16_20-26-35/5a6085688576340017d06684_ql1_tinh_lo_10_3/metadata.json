@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5a6085688576340017d06684_ql1_tinh_lo_10_3",
+  "camera_id": "5a6085688576340017d06684",
+  "camera_name": "QL1-Tỉnh lộ 10 (3)",
+  "title": "IDICO-QL1 27",
+  "code": "IDICO-QL1 27",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.756524271036,
+  "lng": 106.591758728027,
+  "ptz": false,
+  "angle": "90",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a6085688576340017d06684",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a6085688576340017d06684/index.m3u8",
+  "captured_at": "2026-12-16T20:26:45.725575+07:00",
+  "byte_size": 38250,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6506,
+      "bbox_xyxy": [
+        124.4,
+        120.42,
+        142.88,
+        161.76
+      ],
+      "center_xy": [
+        133.64,
+        141.09
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5873,
+      "bbox_xyxy": [
+        171.33,
+        81.11,
+        197.85,
+        104.47
+      ],
+      "center_xy": [
+        184.59,
+        92.79
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4796,
+      "bbox_xyxy": [
+        248.4,
+        69.25,
+        267.76,
+        82.53
+      ],
+      "center_xy": [
+        258.08,
+        75.89
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3741,
+      "bbox_xyxy": [
+        0.04,
+        149.0,
+        12.46,
+        163.61
+      ],
+      "center_xy": [
+        6.25,
+        156.31
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

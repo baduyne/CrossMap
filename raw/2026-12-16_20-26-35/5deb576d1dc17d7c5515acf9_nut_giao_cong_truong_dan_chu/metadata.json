@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "5deb576d1dc17d7c5515acf9_nut_giao_cong_truong_dan_chu",
+  "camera_id": "5deb576d1dc17d7c5515acf9",
+  "camera_name": "Nút giao Công Trường Dân Chủ",
+  "title": "ITS 2.1-1",
+  "code": "ITS 2.1-1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.777768,
+  "lng": 106.68202,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515acf9",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515acf9/index.m3u8",
+  "captured_at": "2026-12-16T20:26:42.910284+07:00",
+  "byte_size": 43613,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.326,
+      "bbox_xyxy": [
+        322.39,
+        55.77,
+        333.6,
+        72.44
+      ],
+      "center_xy": [
+        328.0,
+        64.11
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3259,
+      "bbox_xyxy": [
+        153.24,
+        111.21,
+        186.54,
+        134.39
+      ],
+      "center_xy": [
+        169.89,
+        122.8
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3108,
+      "bbox_xyxy": [
+        266.0,
+        91.67,
+        294.12,
+        111.88
+      ],
+      "center_xy": [
+        280.06,
+        101.78
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,201 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "69047bfa10c1b90017c62ccc_my_phuoc_tan_van_huynh_van_luy_1",
+  "camera_id": "69047bfa10c1b90017c62ccc",
+  "camera_name": "Mỹ Phước - Tân Vận - Huỳnh Văn Lũy (1)",
+  "title": "BD 2.1",
+  "code": "BD 2.1",
+  "district": "",
+  "cam_type": "generic",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 11.0027871174418,
+  "lng": 106.675293445587,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/69047bfa10c1b90017c62ccc",
+  "video_url": "http://camera.thongtingiaothong.vn/s/69047bfa10c1b90017c62ccc/index.m3u8",
+  "captured_at": "2026-12-16T20:31:45.538100+07:00",
+  "byte_size": 75975,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 11,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 11,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6008,
+      "bbox_xyxy": [
+        454.13,
+        397.32,
+        497.68,
+        450.0
+      ],
+      "center_xy": [
+        475.9,
+        423.66
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5681,
+      "bbox_xyxy": [
+        505.78,
+        241.77,
+        532.51,
+        295.12
+      ],
+      "center_xy": [
+        519.14,
+        268.44
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5408,
+      "bbox_xyxy": [
+        541.59,
+        211.15,
+        560.71,
+        251.59
+      ],
+      "center_xy": [
+        551.15,
+        231.37
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5202,
+      "bbox_xyxy": [
+        461.66,
+        315.93,
+        500.65,
+        389.26
+      ],
+      "center_xy": [
+        481.15,
+        352.6
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5015,
+      "bbox_xyxy": [
+        521.35,
+        352.24,
+        562.37,
+        447.73
+      ],
+      "center_xy": [
+        541.86,
+        399.99
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.443,
+      "bbox_xyxy": [
+        501.48,
+        164.65,
+        518.54,
+        197.1
+      ],
+      "center_xy": [
+        510.01,
+        180.88
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4115,
+      "bbox_xyxy": [
+        353.74,
+        308.23,
+        394.11,
+        394.8
+      ],
+      "center_xy": [
+        373.93,
+        351.51
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4102,
+      "bbox_xyxy": [
+        390.42,
+        353.12,
+        437.65,
+        429.22
+      ],
+      "center_xy": [
+        414.03,
+        391.17
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3713,
+      "bbox_xyxy": [
+        717.35,
+        170.93,
+        738.43,
+        221.71
+      ],
+      "center_xy": [
+        727.89,
+        196.32
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3149,
+      "bbox_xyxy": [
+        636.76,
+        166.31,
+        653.27,
+        198.36
+      ],
+      "center_xy": [
+        645.01,
+        182.34
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3069,
+      "bbox_xyxy": [
+        227.61,
+        115.64,
+        242.14,
+        145.27
+      ],
+      "center_xy": [
+        234.88,
+        130.46
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

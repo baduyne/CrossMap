@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "6623e31e6f998a001b252250_ky_dong_ba_huyen_thanh_quan",
+  "camera_id": "6623e31e6f998a001b252250",
+  "camera_name": "Kỳ Đồng - Bà Huyện Thanh Quan",
+  "title": "TTH 255",
+  "code": "TTH 255",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7816671586319,
+  "lng": 106.681677103043,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6623e31e6f998a001b252250",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6623e31e6f998a001b252250/index.m3u8",
+  "captured_at": "2026-12-16T21:05:47.023926+07:00",
+  "byte_size": 42019,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5552,
+      "bbox_xyxy": [
+        73.93,
+        126.3,
+        84.18,
+        154.46
+      ],
+      "center_xy": [
+        79.06,
+        140.38
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

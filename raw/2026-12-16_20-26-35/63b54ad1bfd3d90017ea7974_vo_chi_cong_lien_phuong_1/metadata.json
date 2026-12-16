@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "63b54ad1bfd3d90017ea7974_vo_chi_cong_lien_phuong_1",
+  "camera_id": "63b54ad1bfd3d90017ea7974",
+  "camera_name": "Võ Chí Công - Liên Phường 1",
+  "title": "TTH 220.1",
+  "code": "TTH 220.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8045368770814,
+  "lng": 106.792543530464,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63b54ad1bfd3d90017ea7974",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63b54ad1bfd3d90017ea7974/index.m3u8",
+  "captured_at": "2026-12-16T20:26:51.501401+07:00",
+  "byte_size": 41277,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 5,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6564,
+      "bbox_xyxy": [
+        210.46,
+        79.97,
+        246.52,
+        108.83
+      ],
+      "center_xy": [
+        228.49,
+        94.4
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6208,
+      "bbox_xyxy": [
+        297.13,
+        101.7,
+        337.45,
+        132.55
+      ],
+      "center_xy": [
+        317.29,
+        117.12
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4519,
+      "bbox_xyxy": [
+        0.55,
+        166.55,
+        202.31,
+        286.13
+      ],
+      "center_xy": [
+        101.43,
+        226.34
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3927,
+      "bbox_xyxy": [
+        3.61,
+        107.43,
+        94.36,
+        144.34
+      ],
+      "center_xy": [
+        48.98,
+        125.89
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2916,
+      "bbox_xyxy": [
+        89.48,
+        61.25,
+        184.26,
+        130.5
+      ],
+      "center_xy": [
+        136.87,
+        95.88
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

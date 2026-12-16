@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5d9de4de766c880017188cbb_cao_toc_ltdg_vo_chi_cong",
+  "camera_id": "5d9de4de766c880017188cbb",
+  "camera_name": "Cao tốc LTDG - Võ Chí Công",
+  "title": "TTH 1.8",
+  "code": "TTH 1.8",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.796827763223,
+  "lng": 106.790762543678,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5d9de4de766c880017188cbb",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5d9de4de766c880017188cbb/index.m3u8",
+  "captured_at": "2026-12-16T20:31:23.917297+07:00",
+  "byte_size": 41032,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2636,
+      "bbox_xyxy": [
+        308.92,
+        66.73,
+        360.22,
+        91.24
+      ],
+      "center_xy": [
+        334.57,
+        78.98
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

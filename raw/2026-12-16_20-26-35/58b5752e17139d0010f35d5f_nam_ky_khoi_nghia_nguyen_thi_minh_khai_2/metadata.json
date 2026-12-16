@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "58b5752e17139d0010f35d5f_nam_ky_khoi_nghia_nguyen_thi_minh_khai_2",
+  "camera_id": "58b5752e17139d0010f35d5f",
+  "camera_name": "Nam Kỳ Khởi Nghĩa -Nguyễn Thị Minh Khai 2",
+  "title": "TTH 35.7",
+  "code": "TTH 35.7",
+  "district": "Quận 1",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7794696770349,
+  "lng": 106.695173978806,
+  "ptz": false,
+  "angle": "315",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58b5752e17139d0010f35d5f",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58b5752e17139d0010f35d5f/index.m3u8",
+  "captured_at": "2026-12-16T20:26:53.025669+07:00",
+  "byte_size": 34527,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7464,
+      "bbox_xyxy": [
+        267.15,
+        300.87,
+        412.55,
+        446.62
+      ],
+      "center_xy": [
+        339.85,
+        373.75
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

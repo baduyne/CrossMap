@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "5deb576d1dc17d7c5515ad15_ly_tu_trong_chu_manh_trinh",
+  "camera_id": "5deb576d1dc17d7c5515ad15",
+  "camera_name": "Lý Tự Trọng - Chu Mạnh Trinh",
+  "title": "ITS 8.2",
+  "code": "ITS 8.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.781944,
+  "lng": 106.704602,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad15",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad15/index.m3u8",
+  "captured_at": "2026-12-16T20:31:26.368861+07:00",
+  "byte_size": 55088,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4522,
+      "bbox_xyxy": [
+        453.28,
+        119.73,
+        511.85,
+        199.75
+      ],
+      "center_xy": [
+        482.56,
+        159.74
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4297,
+      "bbox_xyxy": [
+        279.28,
+        137.49,
+        295.94,
+        165.9
+      ],
+      "center_xy": [
+        287.61,
+        151.69
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "68188a226dfb4b0018f8f70a_tran_dai_nghia_vo_tran_chi",
+  "camera_id": "68188a226dfb4b0018f8f70a",
+  "camera_name": "Trần Đại Nghĩa - Võ Trần Chí",
+  "title": "TTH 442",
+  "code": "TTH 442",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7304200365785,
+  "lng": 106.577017307281,
+  "ptz": false,
+  "angle": "255",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68188a226dfb4b0018f8f70a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68188a226dfb4b0018f8f70a/index.m3u8",
+  "captured_at": "2026-12-16T21:05:43.977351+07:00",
+  "byte_size": 35579,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3679,
+      "bbox_xyxy": [
+        0.0,
+        128.03,
+        62.66,
+        226.06
+      ],
+      "center_xy": [
+        31.33,
+        177.05
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3288,
+      "bbox_xyxy": [
+        490.38,
+        11.17,
+        496.9,
+        26.3
+      ],
+      "center_xy": [
+        493.64,
+        18.73
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

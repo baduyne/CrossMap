@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "662a881a1afb9c00172d2559_kinh_duong_vuong_ten_lua",
+  "camera_id": "662a881a1afb9c00172d2559",
+  "camera_name": "Kinh Dương Vương - Tên Lửa",
+  "title": "TTH 308",
+  "code": "TTH 308",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7380517925754,
+  "lng": 106.61497592926,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/662a881a1afb9c00172d2559",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Kinh%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%20-%20T%C3%AAn%20L%E1%BB%ADa&mp4",
+  "captured_at": "2026-12-16T20:26:38.896870+07:00",
+  "byte_size": 40894,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5256,
+      "bbox_xyxy": [
+        107.85,
+        233.66,
+        196.03,
+        287.59
+      ],
+      "center_xy": [
+        151.94,
+        260.62
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3502,
+      "bbox_xyxy": [
+        224.99,
+        93.67,
+        258.59,
+        107.57
+      ],
+      "center_xy": [
+        241.79,
+        100.62
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

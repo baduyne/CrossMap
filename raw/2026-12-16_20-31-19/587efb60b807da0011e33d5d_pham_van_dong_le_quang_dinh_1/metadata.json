@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "587efb60b807da0011e33d5d_pham_van_dong_le_quang_dinh_1",
+  "camera_id": "587efb60b807da0011e33d5d",
+  "camera_name": "Phạm Văn Đồng - Lê Quang Định 1",
+  "title": "TTH 45.2",
+  "code": "TTH 45.2",
+  "district": "Quận Gò Vấp",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8192748027252,
+  "lng": 106.689192652702,
+  "ptz": false,
+  "angle": "75",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/587efb60b807da0011e33d5d",
+  "video_url": "http://camera.thongtingiaothong.vn/s/587efb60b807da0011e33d5d/index.m3u8",
+  "captured_at": "2026-12-16T20:31:33.681050+07:00",
+  "byte_size": 44856,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.701,
+      "bbox_xyxy": [
+        317.66,
+        151.79,
+        353.02,
+        172.55
+      ],
+      "center_xy": [
+        335.34,
+        162.17
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4615,
+      "bbox_xyxy": [
+        345.94,
+        139.89,
+        361.51,
+        153.22
+      ],
+      "center_xy": [
+        353.73,
+        146.56
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4337,
+      "bbox_xyxy": [
+        375.35,
+        133.89,
+        422.49,
+        173.79
+      ],
+      "center_xy": [
+        398.92,
+        153.84
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3002,
+      "bbox_xyxy": [
+        291.97,
+        130.25,
+        324.9,
+        156.38
+      ],
+      "center_xy": [
+        308.44,
+        143.31
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56de42f611f398ec0c481299_vo_van_kiet_an_duong_vuong_2",
+  "camera_id": "56de42f611f398ec0c481299",
+  "camera_name": "Võ Văn Kiệt - An Dương Vương 2",
+  "title": "TTH 18.2",
+  "code": "TTH 18.2",
+  "district": "Quận Bình Tân",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.7265671915496,
+  "lng": 106.620351076126,
+  "ptz": true,
+  "angle": "255",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56de42f611f398ec0c481299",
+  "video_url": "http://camera.thongtingiaothong.vn/s/56de42f611f398ec0c481299/index.m3u8",
+  "captured_at": "2026-12-16T20:26:37.605103+07:00",
+  "byte_size": 32405,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6168,
+      "bbox_xyxy": [
+        65.23,
+        62.86,
+        91.16,
+        77.86
+      ],
+      "center_xy": [
+        78.19,
+        70.36
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.4011,
+      "bbox_xyxy": [
+        49.93,
+        134.66,
+        86.52,
+        157.4
+      ],
+      "center_xy": [
+        68.22,
+        146.03
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3478,
+      "bbox_xyxy": [
+        64.12,
+        126.83,
+        77.36,
+        150.95
+      ],
+      "center_xy": [
+        70.74,
+        138.89
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3059,
+      "bbox_xyxy": [
+        151.49,
+        73.57,
+        163.29,
+        88.41
+      ],
+      "center_xy": [
+        157.39,
+        80.99
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

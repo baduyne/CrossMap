@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "68ede60a230ee50017d04c69_dai_lo_binh_duong_nga_5_phuoc_kien_2",
+  "camera_id": "68ede60a230ee50017d04c69",
+  "camera_name": "Đại lộ Bình Dương - ngã 5 Phước Kiến (2)",
+  "title": "BD 6.2",
+  "code": "BD 6.2",
+  "district": "",
+  "cam_type": "generic",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.9929293585276,
+  "lng": 106.655960083008,
+  "ptz": false,
+  "angle": "300",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68ede60a230ee50017d04c69",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68ede60a230ee50017d04c69/index.m3u8",
+  "captured_at": "2026-12-16T20:31:40.157487+07:00",
+  "byte_size": 69535,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.808,
+      "bbox_xyxy": [
+        230.6,
+        294.9,
+        341.88,
+        358.95
+      ],
+      "center_xy": [
+        286.24,
+        326.92
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6116,
+      "bbox_xyxy": [
+        714.04,
+        257.81,
+        782.42,
+        297.46
+      ],
+      "center_xy": [
+        748.23,
+        277.63
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

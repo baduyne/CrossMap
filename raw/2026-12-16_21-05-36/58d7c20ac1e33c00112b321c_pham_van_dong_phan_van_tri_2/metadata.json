@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "58d7c20ac1e33c00112b321c_pham_van_dong_phan_van_tri_2",
+  "camera_id": "58d7c20ac1e33c00112b321c",
+  "camera_name": "Phạm Văn Đồng - Phan Văn Trị 2",
+  "title": "TTH 45.4",
+  "code": "TTH 45.4",
+  "district": "Quận Bình Thạnh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8207659432755,
+  "lng": 106.69480919838,
+  "ptz": false,
+  "angle": "255",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58d7c20ac1e33c00112b321c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58d7c20ac1e33c00112b321c/index.m3u8",
+  "captured_at": "2026-12-16T21:05:52.536334+07:00",
+  "byte_size": 26296,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7275,
+      "bbox_xyxy": [
+        365.42,
+        138.15,
+        406.54,
+        169.17
+      ],
+      "center_xy": [
+        385.98,
+        153.66
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7182,
+      "bbox_xyxy": [
+        459.01,
+        150.59,
+        511.75,
+        200.09
+      ],
+      "center_xy": [
+        485.38,
+        175.34
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4088,
+      "bbox_xyxy": [
+        405.34,
+        136.41,
+        473.83,
+        178.26
+      ],
+      "center_xy": [
+        439.58,
+        157.33
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

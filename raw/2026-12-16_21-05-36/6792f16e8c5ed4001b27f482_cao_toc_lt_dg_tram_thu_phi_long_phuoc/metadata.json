@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "6792f16e8c5ed4001b27f482_cao_toc_lt_dg_tram_thu_phi_long_phuoc",
+  "camera_id": "6792f16e8c5ed4001b27f482",
+  "camera_name": "Cao tốc LT-DG - Trạm thu phí Long Phước",
+  "title": "TTH 0005",
+  "code": "TTH 0005",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7858829057319,
+  "lng": 106.850624084473,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6792f16e8c5ed4001b27f482",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=Cao%20T%E1%BB%91c%20Long%20Th%C3%A0nh%20-%20D%E1%BA%A7u%20Gi%C3%A2y&mp4",
+  "captured_at": "2026-12-16T21:05:56.723377+07:00",
+  "byte_size": 29489,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6831,
+      "bbox_xyxy": [
+        90.94,
+        140.56,
+        138.98,
+        161.94
+      ],
+      "center_xy": [
+        114.96,
+        151.25
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4136,
+      "bbox_xyxy": [
+        323.06,
+        151.88,
+        378.94,
+        215.47
+      ],
+      "center_xy": [
+        351.0,
+        183.68
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3315,
+      "bbox_xyxy": [
+        155.66,
+        122.63,
+        180.29,
+        135.79
+      ],
+      "center_xy": [
+        167.97,
+        129.21
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.305,
+      "bbox_xyxy": [
+        0.11,
+        114.57,
+        19.51,
+        154.79
+      ],
+      "center_xy": [
+        9.81,
+        134.68
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

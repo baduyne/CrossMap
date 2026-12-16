@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "586e266ef9fab7001111b0b0_truong_chinh_pham_van_bach_1",
+  "camera_id": "586e266ef9fab7001111b0b0",
+  "camera_name": "Trường Chinh - Phạm Văn Bạch 1",
+  "title": "TTH 28.5",
+  "code": "TTH 28.5",
+  "district": "Quận Tân Bình",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8140847327392,
+  "lng": 106.633150577545,
+  "ptz": false,
+  "angle": "240",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/586e266ef9fab7001111b0b0",
+  "video_url": "http://camera.thongtingiaothong.vn/s/586e266ef9fab7001111b0b0/index.m3u8",
+  "captured_at": "2026-12-16T20:31:42.328538+07:00",
+  "byte_size": 46095,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4658,
+      "bbox_xyxy": [
+        82.75,
+        168.34,
+        103.67,
+        220.44
+      ],
+      "center_xy": [
+        93.21,
+        194.39
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

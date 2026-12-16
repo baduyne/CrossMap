@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63ae7c53bfd3d90017e8f3d8_ly_thuong_kiet_to_hien_thanh_1",
+  "camera_id": "63ae7c53bfd3d90017e8f3d8",
+  "camera_name": "Lý Thường Kiệt - Tô Hiến Thành 1",
+  "title": "TTH 203.1",
+  "code": "TTH 203.1",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7704951431996,
+  "lng": 106.658336520195,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63ae7c53bfd3d90017e8f3d8",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63ae7c53bfd3d90017e8f3d8/index.m3u8",
+  "captured_at": "2026-12-16T20:31:45.630633+07:00",
+  "byte_size": 29396,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2761,
+      "bbox_xyxy": [
+        258.9,
+        218.4,
+        271.7,
+        240.7
+      ],
+      "center_xy": [
+        265.3,
+        229.55
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2639,
+      "bbox_xyxy": [
+        272.62,
+        166.86,
+        288.19,
+        199.12
+      ],
+      "center_xy": [
+        280.4,
+        182.99
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "595f89323dcfc400106f28ee_quoc_lo_1_bqb_cau_vuot_quang_trung_a_huong_an_suong",
+  "camera_id": "595f89323dcfc400106f28ee",
+  "camera_name": "Quốc lộ 1 - BQB Cầu vượt Quang Trung A (hướng An Sương)",
+  "title": "TTH 21.77",
+  "code": "TTH 21.77",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8532003648042,
+  "lng": 106.633172035217,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/595f89323dcfc400106f28ee",
+  "video_url": "http://camera.thongtingiaothong.vn/s/595f89323dcfc400106f28ee/index.m3u8",
+  "captured_at": "2026-12-16T21:05:45.423180+07:00",
+  "byte_size": 38527,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.604,
+      "bbox_xyxy": [
+        356.62,
+        156.13,
+        484.84,
+        276.53
+      ],
+      "center_xy": [
+        420.73,
+        216.33
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3878,
+      "bbox_xyxy": [
+        338.2,
+        133.36,
+        384.98,
+        199.79
+      ],
+      "center_xy": [
+        361.59,
+        166.57
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

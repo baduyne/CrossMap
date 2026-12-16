@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56df81d8c062921100c143de_nut_giao_thu_duc_tren_cau",
+  "camera_id": "56df81d8c062921100c143de",
+  "camera_name": "Nút giao Thủ Đức (trên cầu)",
+  "title": "TTH 32.2",
+  "code": "TTH 32.2",
+  "district": "Quận Thủ Đức",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.8491804998734,
+  "lng": 106.774009466171,
+  "ptz": true,
+  "angle": "45",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56df81d8c062921100c143de",
+  "video_url": "http://125.234.114.126:11984/api/stream.m3u8?src=N%C3%BAt%20giao%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%202&mp4",
+  "captured_at": "2026-12-16T20:26:46.355479+07:00",
+  "byte_size": 42239,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8645,
+      "bbox_xyxy": [
+        383.26,
+        162.71,
+        436.14,
+        197.11
+      ],
+      "center_xy": [
+        409.7,
+        179.91
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4064,
+      "bbox_xyxy": [
+        173.82,
+        128.41,
+        193.61,
+        140.84
+      ],
+      "center_xy": [
+        183.72,
+        134.62
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2979,
+      "bbox_xyxy": [
+        130.72,
+        129.14,
+        173.77,
+        163.45
+      ],
+      "center_xy": [
+        152.25,
+        146.29
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2962,
+      "bbox_xyxy": [
+        291.52,
+        70.33,
+        304.31,
+        79.09
+      ],
+      "center_xy": [
+        297.91,
+        74.71
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

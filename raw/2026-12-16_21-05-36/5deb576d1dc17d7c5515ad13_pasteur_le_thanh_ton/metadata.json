@@ -1,0 +1,216 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5deb576d1dc17d7c5515ad13_pasteur_le_thanh_ton",
+  "camera_id": "5deb576d1dc17d7c5515ad13",
+  "camera_name": "Pasteur - Lê Thánh Tôn",
+  "title": "ITS 7.52",
+  "code": "ITS 7.52",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.775708,
+  "lng": 106.700359,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5deb576d1dc17d7c5515ad13",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5deb576d1dc17d7c5515ad13/index.m3u8",
+  "captured_at": "2026-12-16T21:05:51.971755+07:00",
+  "byte_size": 46057,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 5,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 7,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 12,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7923,
+      "bbox_xyxy": [
+        195.41,
+        197.22,
+        287.66,
+        288.0
+      ],
+      "center_xy": [
+        241.54,
+        242.61
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7751,
+      "bbox_xyxy": [
+        496.71,
+        208.01,
+        511.87,
+        259.62
+      ],
+      "center_xy": [
+        504.29,
+        233.81
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7459,
+      "bbox_xyxy": [
+        281.3,
+        130.88,
+        317.81,
+        174.21
+      ],
+      "center_xy": [
+        299.56,
+        152.55
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.72,
+      "bbox_xyxy": [
+        12.12,
+        112.75,
+        65.13,
+        143.82
+      ],
+      "center_xy": [
+        38.62,
+        128.28
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7061,
+      "bbox_xyxy": [
+        248.72,
+        98.36,
+        282.13,
+        120.39
+      ],
+      "center_xy": [
+        265.43,
+        109.38
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.61,
+      "bbox_xyxy": [
+        358.92,
+        135.57,
+        374.87,
+        166.34
+      ],
+      "center_xy": [
+        366.89,
+        150.95
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4784,
+      "bbox_xyxy": [
+        75.33,
+        106.62,
+        145.17,
+        128.26
+      ],
+      "center_xy": [
+        110.25,
+        117.44
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.452,
+      "bbox_xyxy": [
+        285.94,
+        89.03,
+        304.54,
+        108.16
+      ],
+      "center_xy": [
+        295.24,
+        98.59
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3339,
+      "bbox_xyxy": [
+        316.39,
+        86.14,
+        333.81,
+        101.38
+      ],
+      "center_xy": [
+        325.1,
+        93.76
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3275,
+      "bbox_xyxy": [
+        92.44,
+        187.37,
+        108.32,
+        218.61
+      ],
+      "center_xy": [
+        100.38,
+        202.99
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2813,
+      "bbox_xyxy": [
+        89.06,
+        171.24,
+        108.93,
+        198.68
+      ],
+      "center_xy": [
+        99.0,
+        184.96
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2805,
+      "bbox_xyxy": [
+        148.96,
+        181.34,
+        176.77,
+        232.91
+      ],
+      "center_xy": [
+        162.87,
+        207.12
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

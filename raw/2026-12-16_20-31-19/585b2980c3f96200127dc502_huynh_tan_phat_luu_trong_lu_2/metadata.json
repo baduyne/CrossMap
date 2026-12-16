@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "585b2980c3f96200127dc502_huynh_tan_phat_luu_trong_lu_2",
+  "camera_id": "585b2980c3f96200127dc502",
+  "camera_name": "Huỳnh Tấn Phát - Lưu Trọng Lư 2",
+  "title": "TTH 37.2",
+  "code": "TTH 37.2",
+  "district": "Quận 7",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.755127675229,
+  "lng": 106.727993488312,
+  "ptz": false,
+  "angle": "225",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/585b2980c3f96200127dc502",
+  "video_url": "http://camera.thongtingiaothong.vn/s/585b2980c3f96200127dc502/index.m3u8",
+  "captured_at": "2026-12-16T20:31:35.666177+07:00",
+  "byte_size": 31637,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3951,
+      "bbox_xyxy": [
+        322.16,
+        85.3,
+        351.57,
+        116.88
+      ],
+      "center_xy": [
+        336.87,
+        101.09
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3753,
+      "bbox_xyxy": [
+        186.12,
+        97.16,
+        205.82,
+        130.59
+      ],
+      "center_xy": [
+        195.97,
+        113.88
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

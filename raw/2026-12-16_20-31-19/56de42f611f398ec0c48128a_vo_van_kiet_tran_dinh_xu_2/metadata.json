@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "56de42f611f398ec0c48128a_vo_van_kiet_tran_dinh_xu_2",
+  "camera_id": "56de42f611f398ec0c48128a",
+  "camera_name": "Võ Văn Kiệt - Trần Đình Xu 2",
+  "title": "TTH 8.2",
+  "code": "TTH 8.2",
+  "district": "Quận 1",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.7587798913611,
+  "lng": 106.692545413971,
+  "ptz": false,
+  "angle": "60",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56de42f611f398ec0c48128a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/56de42f611f398ec0c48128a/index.m3u8",
+  "captured_at": "2026-12-16T20:31:48.271516+07:00",
+  "byte_size": 43964,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8374,
+      "bbox_xyxy": [
+        0.15,
+        169.74,
+        81.11,
+        275.33
+      ],
+      "center_xy": [
+        40.63,
+        222.53
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5751,
+      "bbox_xyxy": [
+        0.6,
+        257.75,
+        100.91,
+        287.31
+      ],
+      "center_xy": [
+        50.75,
+        272.53
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3092,
+      "bbox_xyxy": [
+        60.17,
+        101.97,
+        69.37,
+        126.37
+      ],
+      "center_xy": [
+        64.77,
+        114.17
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

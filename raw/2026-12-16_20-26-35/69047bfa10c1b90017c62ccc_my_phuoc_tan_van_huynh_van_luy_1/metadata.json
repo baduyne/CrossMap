@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "69047bfa10c1b90017c62ccc_my_phuoc_tan_van_huynh_van_luy_1",
+  "camera_id": "69047bfa10c1b90017c62ccc",
+  "camera_name": "Mỹ Phước - Tân Vận - Huỳnh Văn Lũy (1)",
+  "title": "BD 2.1",
+  "code": "BD 2.1",
+  "district": "",
+  "cam_type": "generic",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 11.0027871174418,
+  "lng": 106.675293445587,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/69047bfa10c1b90017c62ccc",
+  "video_url": "http://camera.thongtingiaothong.vn/s/69047bfa10c1b90017c62ccc/index.m3u8",
+  "captured_at": "2026-12-16T20:26:50.838301+07:00",
+  "byte_size": 75279,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8859,
+      "bbox_xyxy": [
+        533.22,
+        198.91,
+        640.14,
+        255.86
+      ],
+      "center_xy": [
+        586.68,
+        227.38
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5783,
+      "bbox_xyxy": [
+        743.23,
+        295.46,
+        797.54,
+        346.74
+      ],
+      "center_xy": [
+        770.38,
+        321.1
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5251,
+      "bbox_xyxy": [
+        422.26,
+        154.87,
+        481.25,
+        185.6
+      ],
+      "center_xy": [
+        451.75,
+        170.24
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.482,
+      "bbox_xyxy": [
+        637.39,
+        166.98,
+        653.08,
+        199.11
+      ],
+      "center_xy": [
+        645.24,
+        183.05
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

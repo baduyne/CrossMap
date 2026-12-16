@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "649da495a6068200171a6cb6_mai_chi_tho_tran_quy_kien_3",
+  "camera_id": "649da495a6068200171a6cb6",
+  "camera_name": "Mai Chí Thọ - Trần Quý Kiên (3)",
+  "title": "TTH 230.3",
+  "code": "TTH 230.3",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7817936319045,
+  "lng": 106.740009784698,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/649da495a6068200171a6cb6",
+  "video_url": "http://camera.thongtingiaothong.vn/s/649da495a6068200171a6cb6/index.m3u8",
+  "captured_at": "2026-12-16T20:26:55.063829+07:00",
+  "byte_size": 37226,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 2,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4947,
+      "bbox_xyxy": [
+        437.89,
+        160.63,
+        484.51,
+        195.32
+      ],
+      "center_xy": [
+        461.2,
+        177.97
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4179,
+      "bbox_xyxy": [
+        6.75,
+        219.9,
+        55.06,
+        263.66
+      ],
+      "center_xy": [
+        30.91,
+        241.78
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2705,
+      "bbox_xyxy": [
+        4.05,
+        221.23,
+        55.91,
+        264.14
+      ],
+      "center_xy": [
+        29.98,
+        242.69
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

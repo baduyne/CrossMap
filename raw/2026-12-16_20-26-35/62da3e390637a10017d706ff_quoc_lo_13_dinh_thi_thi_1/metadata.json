@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "62da3e390637a10017d706ff_quoc_lo_13_dinh_thi_thi_1",
+  "camera_id": "62da3e390637a10017d706ff",
+  "camera_name": "Quốc Lộ 13 - Đinh Thị Thi 1",
+  "title": "TTH 268.1",
+  "code": "TTH 268.1",
+  "district": "",
+  "cam_type": "tth_axis",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8444440496827,
+  "lng": 106.718230247498,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/62da3e390637a10017d706ff",
+  "video_url": "http://camera.thongtingiaothong.vn/s/62da3e390637a10017d706ff/index.m3u8",
+  "captured_at": "2026-12-16T20:26:50.111611+07:00",
+  "byte_size": 41008,
+  "image_width": 800,
+  "image_height": 450,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3903,
+      "bbox_xyxy": [
+        213.58,
+        173.37,
+        313.8,
+        217.82
+      ],
+      "center_xy": [
+        263.69,
+        195.59
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

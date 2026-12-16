@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "58d7b5a7c1e33c00112b320a_nut_giao_cho_dem_1_ct_trung_luong_bui_thanh_khiet",
+  "camera_id": "58d7b5a7c1e33c00112b320a",
+  "camera_name": "Nút giao Chợ Đệm 1 (CT Trung Lương - Bùi Thanh Khiết)",
+  "title": "TTH 21.48",
+  "code": "TTH 21.48",
+  "district": "Huyện Bình Chánh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.6859643956044,
+  "lng": 106.576287746429,
+  "ptz": false,
+  "angle": "285",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/58d7b5a7c1e33c00112b320a",
+  "video_url": "http://camera.thongtingiaothong.vn/s/58d7b5a7c1e33c00112b320a/index.m3u8",
+  "captured_at": "2026-12-16T20:26:54.680668+07:00",
+  "byte_size": 79306,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.7487,
+      "bbox_xyxy": [
+        378.34,
+        84.15,
+        497.04,
+        150.65
+      ],
+      "center_xy": [
+        437.69,
+        117.4
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.4752,
+      "bbox_xyxy": [
+        140.89,
+        43.81,
+        258.86,
+        98.5
+      ],
+      "center_xy": [
+        199.88,
+        71.16
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3226,
+      "bbox_xyxy": [
+        144.87,
+        45.0,
+        258.74,
+        97.35
+      ],
+      "center_xy": [
+        201.81,
+        71.17
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.2919,
+      "bbox_xyxy": [
+        108.92,
+        46.27,
+        127.03,
+        57.85
+      ],
+      "center_xy": [
+        117.97,
+        52.06
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

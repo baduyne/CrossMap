@@ -1,0 +1,156 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "587ed91db807da0011e33d4e_phan_dang_luu_dinh_tien_hoang_2",
+  "camera_id": "587ed91db807da0011e33d4e",
+  "camera_name": "Phan Đăng Lưu - Đinh Tiên Hoàng 2",
+  "title": "TTH 44.5",
+  "code": "TTH 44.5",
+  "district": "Quận Bình Thạnh",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.8024818353159,
+  "lng": 106.697963476181,
+  "ptz": false,
+  "angle": "270",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/587ed91db807da0011e33d4e",
+  "video_url": "http://camera.thongtingiaothong.vn/s/587ed91db807da0011e33d4e/index.m3u8",
+  "captured_at": "2026-12-16T20:31:48.253186+07:00",
+  "byte_size": 43432,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 5,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 8,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.4255,
+      "bbox_xyxy": [
+        273.43,
+        130.85,
+        284.43,
+        153.17
+      ],
+      "center_xy": [
+        278.93,
+        142.01
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3922,
+      "bbox_xyxy": [
+        126.06,
+        138.73,
+        135.65,
+        162.83
+      ],
+      "center_xy": [
+        130.86,
+        150.78
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.3344,
+      "bbox_xyxy": [
+        103.41,
+        191.73,
+        121.49,
+        225.92
+      ],
+      "center_xy": [
+        112.45,
+        208.82
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.323,
+      "bbox_xyxy": [
+        342.93,
+        202.8,
+        367.83,
+        237.58
+      ],
+      "center_xy": [
+        355.38,
+        220.19
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2874,
+      "bbox_xyxy": [
+        146.37,
+        148.53,
+        154.96,
+        164.4
+      ],
+      "center_xy": [
+        150.67,
+        156.47
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2843,
+      "bbox_xyxy": [
+        165.87,
+        145.19,
+        185.73,
+        164.7
+      ],
+      "center_xy": [
+        175.8,
+        154.94
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.2816,
+      "bbox_xyxy": [
+        343.64,
+        202.71,
+        361.2,
+        233.13
+      ],
+      "center_xy": [
+        352.42,
+        217.92
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.28,
+      "bbox_xyxy": [
+        234.0,
+        127.31,
+        248.57,
+        153.55
+      ],
+      "center_xy": [
+        241.28,
+        140.43
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

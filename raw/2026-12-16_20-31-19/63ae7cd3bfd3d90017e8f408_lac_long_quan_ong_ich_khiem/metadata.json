@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "63ae7cd3bfd3d90017e8f408_lac_long_quan_ong_ich_khiem",
+  "camera_id": "63ae7cd3bfd3d90017e8f408",
+  "camera_name": "Lạc Long Quân - Ông Ích Khiêm",
+  "title": "TTH 204",
+  "code": "TTH 204",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7667007795163,
+  "lng": 106.64261341095,
+  "ptz": true,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/63ae7cd3bfd3d90017e8f408",
+  "video_url": "http://camera.thongtingiaothong.vn/s/63ae7cd3bfd3d90017e8f408/index.m3u8",
+  "captured_at": "2026-12-16T20:31:46.673282+07:00",
+  "byte_size": 32413,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 1,
+    "truck": 0
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7064,
+      "bbox_xyxy": [
+        70.66,
+        90.83,
+        164.39,
+        137.84
+      ],
+      "center_xy": [
+        117.52,
+        114.34
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.298,
+      "bbox_xyxy": [
+        480.97,
+        84.76,
+        508.09,
+        107.34
+      ],
+      "center_xy": [
+        494.53,
+        96.05
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.2528,
+      "bbox_xyxy": [
+        336.47,
+        55.42,
+        383.16,
+        78.86
+      ],
+      "center_xy": [
+        359.82,
+        67.14
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

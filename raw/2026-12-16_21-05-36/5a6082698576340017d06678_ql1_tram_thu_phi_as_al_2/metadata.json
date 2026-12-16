@@ -1,0 +1,96 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "5a6082698576340017d06678_ql1_tram_thu_phi_as_al_2",
+  "camera_id": "5a6082698576340017d06678",
+  "camera_name": "QL1 - Trạm thu phí AS-AL 2",
+  "title": "IDICO-QL1 16",
+  "code": "IDICO-QL1 16",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.7947673992211,
+  "lng": 106.59654378891,
+  "ptz": true,
+  "angle": "15",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/5a6082698576340017d06678",
+  "video_url": "http://camera.thongtingiaothong.vn/s/5a6082698576340017d06678/index.m3u8",
+  "captured_at": "2026-12-16T21:05:45.232771+07:00",
+  "byte_size": 39272,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 3,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 4,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4503,
+      "bbox_xyxy": [
+        472.89,
+        117.57,
+        511.8,
+        144.42
+      ],
+      "center_xy": [
+        492.35,
+        131.0
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4279,
+      "bbox_xyxy": [
+        0.01,
+        116.78,
+        14.26,
+        137.2
+      ],
+      "center_xy": [
+        7.13,
+        126.99
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3817,
+      "bbox_xyxy": [
+        353.26,
+        79.76,
+        396.26,
+        155.6
+      ],
+      "center_xy": [
+        374.76,
+        117.68
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.361,
+      "bbox_xyxy": [
+        413.39,
+        105.96,
+        436.26,
+        122.96
+      ],
+      "center_xy": [
+        424.82,
+        114.46
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

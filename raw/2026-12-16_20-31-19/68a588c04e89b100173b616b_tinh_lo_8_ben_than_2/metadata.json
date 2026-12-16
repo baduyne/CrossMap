@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-16_20-31-19",
+  "folder_name": "68a588c04e89b100173b616b_tinh_lo_8_ben_than_2",
+  "camera_id": "68a588c04e89b100173b616b",
+  "camera_name": "Tỉnh Lộ 8 - Bến Than (2)",
+  "title": "TTH 461.2",
+  "code": "TTH 461.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.979005766129,
+  "lng": 106.617078781128,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68a588c04e89b100173b616b",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68a588c04e89b100173b616b/index.m3u8",
+  "captured_at": "2026-12-16T20:31:41.625142+07:00",
+  "byte_size": 45820,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0
+  },
+  "traffic_participant_count": 1,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3312,
+      "bbox_xyxy": [
+        312.85,
+        97.1,
+        323.73,
+        140.35
+      ],
+      "center_xy": [
+        318.29,
+        118.72
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

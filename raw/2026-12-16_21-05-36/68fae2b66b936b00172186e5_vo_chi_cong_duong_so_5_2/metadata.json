@@ -1,0 +1,81 @@
+{
+  "batch_id": "2026-12-16_21-05-36",
+  "folder_name": "68fae2b66b936b00172186e5_vo_chi_cong_duong_so_5_2",
+  "camera_id": "68fae2b66b936b00172186e5",
+  "camera_name": "Võ Chí Công - đường số 5 (2)",
+  "title": "TTH 465.2",
+  "code": "TTH 465.2",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.775996885673,
+  "lng": 106.780489683151,
+  "ptz": false,
+  "angle": "225",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/68fae2b66b936b00172186e5",
+  "video_url": "http://camera.thongtingiaothong.vn/s/68fae2b66b936b00172186e5/index.m3u8",
+  "captured_at": "2026-12-16T21:06:00.474230+07:00",
+  "byte_size": 35175,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 1,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 2
+  },
+  "traffic_participant_count": 3,
+  "detections": [
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.5455,
+      "bbox_xyxy": [
+        318.6,
+        160.31,
+        362.44,
+        207.12
+      ],
+      "center_xy": [
+        340.52,
+        183.72
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3292,
+      "bbox_xyxy": [
+        480.18,
+        130.8,
+        490.27,
+        166.47
+      ],
+      "center_xy": [
+        485.23,
+        148.63
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3079,
+      "bbox_xyxy": [
+        283.56,
+        49.11,
+        311.05,
+        84.13
+      ],
+      "center_xy": [
+        297.31,
+        66.62
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

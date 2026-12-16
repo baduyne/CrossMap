@@ -1,0 +1,66 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "6922939144912200174bc80c_quoc_lo_51_duong_vao_cang_cai_mep",
+  "camera_id": "6922939144912200174bc80c",
+  "camera_name": "Quốc Lộ 51 - đường vào cảng Cái Mép",
+  "title": "BR 08",
+  "code": "BR 08",
+  "district": "",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "",
+  "lat": 10.563928386027,
+  "lng": 107.059192657471,
+  "ptz": false,
+  "angle": null,
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/6922939144912200174bc80c",
+  "video_url": "http://camera.thongtingiaothong.vn/s/6922939144912200174bc80c/index.m3u8",
+  "captured_at": "2026-12-16T20:26:43.138454+07:00",
+  "byte_size": 31772,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 0,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1
+  },
+  "traffic_participant_count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4411,
+      "bbox_xyxy": [
+        473.08,
+        68.69,
+        505.01,
+        92.11
+      ],
+      "center_xy": [
+        489.04,
+        80.4
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.3725,
+      "bbox_xyxy": [
+        193.43,
+        30.24,
+        312.16,
+        151.51
+      ],
+      "center_xy": [
+        252.8,
+        90.88
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}

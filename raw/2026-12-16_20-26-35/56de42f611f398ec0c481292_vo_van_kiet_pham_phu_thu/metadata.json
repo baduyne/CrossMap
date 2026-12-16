@@ -1,0 +1,216 @@
+{
+  "batch_id": "2026-12-16_20-26-35",
+  "folder_name": "56de42f611f398ec0c481292_vo_van_kiet_pham_phu_thu",
+  "camera_id": "56de42f611f398ec0c481292",
+  "camera_name": "Võ Văn Kiệt - Phạm Phú Thứ",
+  "title": "TTH 17.1",
+  "code": "TTH 17.1",
+  "district": "Quận 6",
+  "cam_type": "tth",
+  "cam_status": "UP",
+  "management_unit": "Management Center of Sai Gon River Tunnel",
+  "lat": 10.7413616378753,
+  "lng": 106.645520925522,
+  "ptz": false,
+  "angle": "75",
+  "source_url": "https://camera.thongtingiaothong.vn/api/snapshot/56de42f611f398ec0c481292",
+  "video_url": "http://camera.thongtingiaothong.vn/s/56de42f611f398ec0c481292/index.m3u8",
+  "captured_at": "2026-12-16T20:26:52.100643+07:00",
+  "byte_size": 48543,
+  "image_width": 512,
+  "image_height": 288,
+  "model_name": "yolo11n.pt",
+  "person_count": 5,
+  "vehicle_counts": {
+    "bicycle": 0,
+    "car": 1,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 1
+  },
+  "traffic_participant_count": 12,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.4709,
+      "bbox_xyxy": [
+        188.68,
+        93.59,
+        227.08,
+        143.1
+      ],
+      "center_xy": [
+        207.88,
+        118.34
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3912,
+      "bbox_xyxy": [
+        269.0,
+        181.43,
+        283.12,
+        207.61
+      ],
+      "center_xy": [
+        276.06,
+        194.52
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3587,
+      "bbox_xyxy": [
+        166.27,
+        205.33,
+        196.69,
+        234.64
+      ],
+      "center_xy": [
+        181.48,
+        219.99
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3574,
+      "bbox_xyxy": [
+        239.35,
+        172.5,
+        262.01,
+        199.09
+      ],
+      "center_xy": [
+        250.68,
+        185.8
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3512,
+      "bbox_xyxy": [
+        112.17,
+        203.17,
+        132.94,
+        237.32
+      ],
+      "center_xy": [
+        122.56,
+        220.25
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3476,
+      "bbox_xyxy": [
+        75.99,
+        222.14,
+        140.13,
+        265.21
+      ],
+      "center_xy": [
+        108.06,
+        243.67
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.314,
+      "bbox_xyxy": [
+        259.58,
+        191.8,
+        295.02,
+        218.07
+      ],
+      "center_xy": [
+        277.3,
+        204.94
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.3026,
+      "bbox_xyxy": [
+        418.93,
+        159.35,
+        445.82,
+        184.13
+      ],
+      "center_xy": [
+        432.38,
+        171.74
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.3003,
+      "bbox_xyxy": [
+        338.96,
+        145.95,
+        357.88,
+        170.17
+      ],
+      "center_xy": [
+        348.42,
+        158.06
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "confidence": 0.2817,
+      "bbox_xyxy": [
+        188.4,
+        93.37,
+        227.02,
+        143.64
+      ],
+      "center_xy": [
+        207.71,
+        118.5
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "confidence": 0.2776,
+      "bbox_xyxy": [
+        188.28,
+        93.18,
+        227.13,
+        143.13
+      ],
+      "center_xy": [
+        207.7,
+        118.16
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "confidence": 0.2749,
+      "bbox_xyxy": [
+        154.3,
+        217.71,
+        198.69,
+        243.45
+      ],
+      "center_xy": [
+        176.5,
+        230.58
+      ]
+    }
+  ],
+  "raw_image": "raw.jpg",
+  "annotated_image": "annotated.jpg"
+}
