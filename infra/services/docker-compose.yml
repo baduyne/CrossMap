@@ -1,0 +1,31 @@
+services:
+  yolo-detector:
+    container_name: crossmap-yolo-detector
+    build:
+      context: ../..
+      dockerfile: infra/services/yolo_detector/Dockerfile
+    ports:
+      - "8002:8002"
+    environment:
+      - CROSSMAP_YOLO_MODEL=yolo11n.pt
+      - CROSSMAP_YOLO_CONF=0.25
+    volumes:
+      - ../../raw:/app/raw
+    restart: unless-stopped
+
+  web-app:
+    container_name: crossmap-web-app
+    build:
+      context: ../..
+      dockerfile: app/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - CROSSMAP_RAW_DIR=/app/raw
+      - CROSSMAP_SERVICE_MODE=container
+      - CROSSMAP_YOLO_SERVICE_URL=http://yolo-detector:8002
+    volumes:
+      - ../../raw:/app/raw
+    depends_on:
+      - yolo-detector
+    restart: unless-stopped
