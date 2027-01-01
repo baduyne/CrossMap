@@ -1,6 +1,6 @@
-# CrossMap POC
+# CrossMap
 
-Hệ thống **CrossMap POC** thu thập ảnh chụp tức thời từ cổng camera giao thông TP.HCM (`giaothong.hochiminhcity.gov.vn`), nhận diện người tham gia giao thông (`person`) và phương tiện (`motorcycle`, `car`, `bus`, `truck`, `bicycle`) bằng mô hình **YOLO**, lưu trữ dữ liệu thô có cấu trúc theo từng đợt chụp, và trực quan hóa mật độ lên bản đồ web Leaflet thông qua **FastAPI**.
+Hệ thống thu thập ảnh camera giao thông TP.HCM (`giaothong.hochiminhcity.gov.vn`), lưu ảnh thô và metadata vào **RustFS** (S3-compatible) + **PostgreSQL** (`wal_level=logical`), đồng bộ thay đổi qua **Debezium (Kafka Connect) → Kafka**, và chạy **YOLO** độc lập để nhận diện người/phương tiện rồi ghi kết quả vào `camera_detections`.
 
 ---
 
@@ -8,113 +8,157 @@ Hệ thống **CrossMap POC** thu thập ảnh chụp tức thời từ cổng c
 
 ```text
 CrossMap/
-├── docs/
-│   ├── api_source_research.md     # Khảo sát API nguồn & cơ chế AjaxPro/Snapshot
-│   ├── plan.md                    # Kế hoạch kiến trúc & luồng dữ liệu POC
-│   └── edge_cases_and_audit.md    # Danh sách edge cases & báo cáo kiểm toán mã nguồn
-├── raw/                           # Tự tạo khi chạy pipeline
-│   └── <YYYY-MM-DD_HH-MM-SS>/
-│       └── <cam_id>_<slug_location>/
-│           ├── raw.jpg            # Ảnh snapshot gốc từ camera
-│           ├── annotated.jpg      # Ảnh đã vẽ bounding box YOLO
-│           └── metadata.json      # Tọa độ, số lượng người/phương tiện, detections
+├── .env                              # Toàn bộ biến môi trường cho các service
+├── docker-compose.yaml               # postgres, rustfs, kafka, kafka-ui, connection, ingestor, detector
+├── connection/
+│   └── postgres-connector.json       # Cấu hình Debezium connector nối PostgreSQL -> Kafka
+├── infra/
+│   ├── postgres/
+│   │   └── init.sql                  # Tạo role debezium, bảng (cameras, camera_captures, camera_detections), publication
+│   └── services/
+│       └── detector/
+│           ├── detector.py           # Core model YOLO (yolo11n.pt)
+│           ├── worker.py             # Kafka consumer worker -> tải ảnh RustFS -> inference -> ghi camera_detections
+│           └── Dockerfile
 ├── src/
-│   ├── services/                  # Tầng dịch vụ độc lập & container Docker
-│   │   ├── docker-compose.yml     # Khởi chạy camera-ingestor, yolo-detector, web-app
-│   │   ├── container_client.py    # Giao tiếp Docker CLI & HTTP endpoints
-│   │   ├── camera_ingestor/       # Fetcher AjaxPro + Snapshot API + FastAPI server
-│   │   └── yolo_detector/         # YOLO inference + vẽ nhãn + FastAPI server
-│   ├── orchestration/             # Điều phối pipeline & biến đổi tọa độ
-│   │   ├── client.py              # CrossMapServiceClient (chế độ local / container)
-│   │   ├── transformation.py      # Validate tọa độ TP.HCM, mật độ, CameraPerspectiveTransform
-│   │   └── pipeline.py            # Chạy trọn vòng Fetch -> Raw -> YOLO -> Map Payload
-│   └── app/                       # Web App FastAPI + Frontend Leaflet
-│       ├── main.py                # API routes & phục vụ giao diện bản đồ
-│       ├── schemas.py             # Pydantic v2 schemas
-│       └── static/                # HTML, CSS, JS bản đồ TP.HCM
-├── pyproject.toml                 # Khai báo thư viện quản lý bằng uv
-└── README.md
+│   ├── fetcher.py                    # Fetch danh sách camera & tải JPEG bytes thuần
+│   ├── ingestion.py                  # Vòng lặp 30s -> upload RustFS + ghi Postgres
+│   ├── Dockerfile
+│   └── clients/
+│       ├── kafka.py                  # KafkaConsumerClient (manual commit) & KafkaProducerClient
+│       ├── postgres.py               # PostgresClient (upsert_cameras, insert_captures, upsert_detection)
+│       └── rustfs.py                 # RustFSClient (put_bytes, put_json, get_bytes_by_uri)
+├── app/                              # Web UI cũ (POC)
+└── docs/                             # Tài liệu thiết kế & hướng dẫn chi tiết
 ```
 
 ---
 
-## 2. Cài Đặt Môi Trường (`uv`)
+## 2. Luồng Dữ Liệu
 
-Yêu cầu Python `>=3.11,<3.14` và `uv`.
-
-```powershell
-uv sync
-```
-
-Nếu cần dùng fallback Playwright trong trường hợp WAF cổng giao thông thay đổi chính sách cookie:
-
-```powershell
-uv run playwright install chromium
+```text
+API TP.HCM ──► [ingestor (30s/lần)] ──► RustFS (cameras.json, raw.jpg, metadata.json)
+                                    ──► PostgreSQL (cameras, camera_captures)
+                                                │
+                                          (Logical WAL)
+                                                ▼
+                                     [connection / Debezium]
+                                                │
+                                                ▼
+                              Kafka Topics:
+                                • crossmap.public.cameras
+                                • crossmap.public.camera_captures
+                                • crossmap.public.camera_detections
+                                                │
+                                                ▼
+                                   [detector / YOLO worker]
+                                   (tải raw.jpg từ RustFS -> inference ->
+                                    upload annotated.jpg -> upsert camera_detections)
 ```
 
 ---
 
-## 3. Chạy Pipeline Qua CLI
+## 3. Các Giao Diện & Cổng Truy Cập
 
-Chạy thu thập ảnh cho 8 camera hoạt động tại TP.HCM, chạy YOLO (`yolo11n.pt` mặc định) và lưu vào `raw/`:
-
-```powershell
-uv run python -m src.orchestration.pipeline --limit 8
-```
-
-Các tùy chọn bổ sung:
-
-- `--limit 12`: số lượng camera cần chụp và phân tích.
-- `--district "Quận 1"`: lọc camera theo quận/huyện.
-- `--search-key "Nguyễn Thị Minh Khai"`: tìm theo tên giao lộ.
-- `--mode local|container`: chọn chạy in-process (`local`) hoặc gọi microservice container (`container`).
-- `--model yolo11n.pt`: chỉ định trọng số YOLO (hoặc biến môi trường `CROSSMAP_YOLO_MODEL`).
-- `--conf 0.25`: ngưỡng tin cậy phát hiện đối tượng.
-
----
-
-## 4. Khởi Chạy Giao Diện Web FastAPI Trong VS Code
-
-```powershell
-uv run uvicorn src.app.main:app --reload --port 8000
-```
-
-Sau đó mở trình duyệt (hoặc tab Port Forward trong VS Code) tại:
-
-- Giao diện bản đồ: `http://127.0.0.1:8000`
-- Tài liệu Swagger API: `http://127.0.0.1:8000/docs`
-
-### Các Endpoint Chính
-
-| Method | Đường dẫn | Mô tả |
+| Service | Cổng / URL | Thông tin đăng nhập / ghi chú |
 | :--- | :--- | :--- |
-| `GET` | `/` | Trang dashboard bản đồ TP.HCM (Leaflet + Dark/Positron/OSM) |
-| `GET` | `/api/health` | Kiểm tra trạng thái hệ thống, chế độ chạy và Docker/container |
-| `GET` | `/api/cameras` | Lấy danh sách camera trực tiếp từ cổng giao thông TP.HCM |
-| `GET` | `/api/batches` | Liệt kê các đợt chụp đã lưu trong `raw/` |
-| `GET` | `/api/map-data` | Trả về dữ liệu bản đồ đã transform của batch mới nhất hoặc theo `batch_id` |
-| `POST` | `/api/pipeline/run` | Kích hoạt thu thập ảnh mới, chạy YOLO và cập nhật bản đồ |
+| **PostgreSQL** | `localhost:5432` | DB `crossmap` \| User `crossmap` / `crossmap_pass` |
+| **RustFS S3 API** | `http://localhost:9000` | Endpoint cho Python / Flink / Iceberg |
+| **RustFS Console UI** | `http://localhost:9001` | `rustfsadmin` / `rustfsadmin` (bucket `crossmap-raw`) |
+| **Kafka (internal)** | `kafka:9092` | Dùng giữa các container (`PLAINTEXT`) |
+| **Kafka (host)** | `localhost:29092` | Dùng khi test từ máy host (`PLAINTEXT`) |
+| **Kafka UI** | `http://localhost:8080` | Xem topics, messages, consumer lag, connectors |
+| **Debezium REST API** | `http://localhost:8083` | Container `crossmap-connection` |
 
 ---
 
-## 5. Triển Khai Microservice Bằng Docker (`src/services/`)
+## 4. Hướng Dẫn Setup Từng Bước (PowerShell)
 
-Hệ thống hỗ trợ tách 3 container độc lập (`camera-ingestor` cổng `8001`, `yolo-detector` cổng `8002`, `web-app` cổng `8000`) chia sẻ volume `raw/`:
+### Bước 1 — Kiểm tra file cấu hình `.env`
+File `.env` ở thư mục gốc đã chứa sẵn toàn bộ biến môi trường cho Postgres, RustFS, Kafka, Debezium, Ingestor và Detector. Nếu muốn đổi mật khẩu/port/limit camera, sửa trực tiếp trong `.env`.
 
+### Bước 2 — Khởi chạy toàn bộ container
 ```powershell
-docker compose -f src/services/docker-compose.yml up -d --build
+docker compose up -d --build
+```
+Kiểm tra trạng thái các container:
+```powershell
+docker compose ps
 ```
 
-Xem trạng thái container:
+### Bước 3 — Kiểm tra PostgreSQL (Logical WAL, bảng, role, publication)
+```powershell
+docker exec -it crossmap-postgres psql -U crossmap -d crossmap -c "SHOW wal_level;" -c "\dt" -c "SELECT rolname, rolreplication FROM pg_roles WHERE rolname = 'debezium';" -c "SELECT pubname, tablename FROM pg_publication_tables WHERE pubname = 'crossmap_pub';"
+```
+Kết quả đúng cần có:
+- `wal_level = logical`
+- Đủ 3 bảng: `cameras`, `camera_captures`, `camera_detections`
+- Role `debezium` có `rolreplication = t`
+- `crossmap_pub` chứa đủ 3 bảng trên
+
+### Bước 4 — Kiểm tra `ingestor` đã đổ dữ liệu vào RustFS & PostgreSQL
+Xem log ingestor:
+```powershell
+docker logs --tail 20 crossmap-ingestor
+```
+Kiểm tra số dòng trong Postgres:
+```powershell
+docker exec -it crossmap-postgres psql -U crossmap -d crossmap -c "SELECT count(*) AS cameras FROM cameras;" -c "SELECT count(*) AS captures FROM camera_captures;"
+```
+Và mở **RustFS Console** tại `http://localhost:9001` → bucket `crossmap-raw` để xem `cameras.json`, `raw.jpg`, `metadata.json`.
+
+### Bước 5 — Đăng ký Debezium Connector kết nối PostgreSQL → Kafka
+Container `connection` chỉ khởi động Kafka Connect runtime; bạn **bắt buộc** đăng ký connector bằng file `connection/postgres-connector.json` (chỉ cần chạy 1 lần, Kafka Connect tự lưu lại cấu hình trong topic `_debezium_configs`):
+
+1. Đợi REST API sẵn sàng (trả về `[]`):
+   ```powershell
+   curl.exe http://localhost:8083/connectors
+   ```
+2. Đăng ký connector:
+   ```powershell
+   curl.exe -X POST -H "Content-Type: application/json" --data "@connection/postgres-connector.json" http://localhost:8083/connectors
+   ```
+3. Kiểm tra trạng thái (cả `connector.state` và `tasks[0].state` phải là `RUNNING`):
+   ```powershell
+   curl.exe http://localhost:8083/connectors/crossmap-postgres-connector/status
+   ```
+4. *(Khi muốn cập nhật lại config connector về sau)*:
+   ```powershell
+   curl.exe -X DELETE http://localhost:8083/connectors/crossmap-postgres-connector
+   curl.exe -X POST -H "Content-Type: application/json" --data "@connection/postgres-connector.json" http://localhost:8083/connectors
+   ```
+
+### Bước 6 — Kiểm tra message trên Kafka & `detector` (YOLO)
+- Mở **Kafka UI** tại `http://localhost:8080` để xem các topic:
+  - `crossmap.public.cameras`
+  - `crossmap.public.camera_captures`
+  - `crossmap.public.camera_detections`
+- Hoặc đọc thử bằng CLI:
+  ```powershell
+  docker exec -it crossmap-kafka /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic crossmap.public.camera_captures --from-beginning --max-messages 3
+  ```
+- Xem log YOLO worker (`detector`):
+  ```powershell
+  docker logs -f crossmap-detector
+  ```
+- Kiểm tra checkpoint (offset / lag) của consumer group `crossmap-yolo-workers`:
+  ```powershell
+  docker exec -it crossmap-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --group crossmap-yolo-workers --describe
+  ```
+- Kiểm tra kết quả YOLO trong bảng `camera_detections`:
+  ```powershell
+  docker exec -it crossmap-postgres psql -U crossmap -d crossmap -c "SELECT detection_id, capture_id, cam_id, person_count, traffic_participant_count, density_level FROM camera_detections ORDER BY detection_id DESC LIMIT 10;"
+  ```
+
+---
+
+## 5. Lệnh Vận Hành Hữu Ích
 
 ```powershell
-docker compose -f src/services/docker-compose.yml ps
+docker compose logs -f ingestor
+docker compose logs -f connection
+docker compose logs -f detector
+docker compose down
+docker compose down -v
 ```
-
-Dừng các container:
-
-```powershell
-docker compose -f src/services/docker-compose.yml down
-```
-
-Khi chạy `web-app` ở chế độ kết nối sang container (`CROSSMAP_SERVICE_MODE=container`), `CrossMapServiceClient` tự động gọi HTTP sang `camera-ingestor` và `yolo-detector` thay vì chạy in-process.
+*(Lưu ý: `docker compose down -v` sẽ xóa toàn bộ volume dữ liệu Postgres, RustFS và Kafka.)*
